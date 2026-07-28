@@ -1,0 +1,16 @@
+
+# documentos administrativos, no van al sitio
+documentacion/*.doc
+
+# borrador administrativo, no va al sitio
+documentacion/Direccion de tesis.docx
+
+# Material de trabajo fuera de publicación
+*.bak
+*.bak.*
+*.bundle
+*.gcm
+*.local.json
+*.rdf.local
+**/privado/
+**/borradores/
