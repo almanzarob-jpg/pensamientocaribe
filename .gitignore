@@ -68,6 +68,9 @@ data/**/.respaldo-siembra/
 # confundía sobre el hosting. Retirada del repo el 17-sep-2026.
 .netlify/
 
+# Carpeta de trabajo para renders de comprobación: nunca se publica.
+.tmp-render/
+
 # Material de trabajo fuera de publicación
 *.bak
 *.bak.*
