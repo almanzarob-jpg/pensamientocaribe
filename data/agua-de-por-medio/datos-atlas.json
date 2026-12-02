@@ -3,9 +3,9 @@
     "titulo": "Con el agua de por medio",
     "subtitulo": "Atlas para una antropología archipiélica",
     "responsable": "Grupo de Investigación Pensamiento Caribe",
-    "version": "1.48.0",
-    "fecha": "2026-12-01",
-    "nota_version": "1.48.0 · Expediente E17 (01-12-2026): diecisiete obras de los lotes S32 y S33 reciben dictamen de corriente. C8 queda con las obras cuyo argumento es la creolización, la traducción o la articulación (Hall, Ortiz, Praeger, Walcott, la serie Creolizing); Carmichael y Gordon a C3, Pinto y Adeleke a C5, Mills (From Class to Race) a C4. Quedan en cola Jáuregui, sin texto completo, y cinco obras sin texto.",
+    "version": "1.49.0",
+    "fecha": "2026-12-02",
+    "nota_version": "1.49.0 · Expediente E18 (02-12-2026): Zapata Olivella, El árbol brujo de la libertad (C9, con C3 y C8), y Jáuregui, Canibalia (C8, con C1), reciben dictamen de corriente. Quedan en cola cuatro obras sin texto.",
     "registro_interno": {
       "proposito": "Protocolo revisado de resonancia y disonancia (22-09-2026). Las categorías públicas del atlas siguen siendo resonancia y disonancia; este registro es interno y orienta la revisión editorial. El campo apoyo no crea categorías públicas ni cambia la interfaz.",
       "apoyo": {
@@ -4999,10 +4999,32 @@
       "l": "cartagena",
       "tr": "hispano (Colombia)",
       "ap": "Africanía como categoría propia del Caribe colombiano, formulada en primera persona y desde dentro. Piensa el mestizaje sin disolver la herencia africana en él, que es la operación que la antropología nacional suele hacer.",
-      "recorrido": null,
-      "recorridos_sec": [],
+      "recorrido": "c9",
+      "recorridos_sec": [
+        "c3",
+        "c8"
+      ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente"
+      "estado_recorrido": "confirmado",
+      "revision": {
+        "estado": "confirmada",
+        "fundamento": "El título promete la libertad, pero lo que organiza el libro es el método con que la busca. En «Descolonización y concientización» lo declara: apartándose de la «pretendida objetividad» de los documentos de la conquista y la colonia, ha dado «mérito de certeza histórica a la tradición oral, mitos y leyendas», transmitidos a viva voz por quienes nunca fueron oídos «en las galeras de los barcos traficantes, en los socavones de las minas, en los palenques» (hoja 85). La «pedagogía desalienadora» parte de lo mismo: los relatos históricos son «la memoria de lo que hemos sido y somos», una «brújula propia» (hoja 84). La tradición oral y los orichas como archivo y como saber: C9. La libertad que ese archivo narra, del exilio africano a los palenques y las rebeliones, da C3; la presentación de William Mina Aragón lo resume como «una novedosa pedagogía de la autonomía en América desde los imaginarios afros de los Orichas» (hoja 17). El subtítulo y el análisis de los términos aculturación y transculturación como conflicto entre culturas en contacto (hoja 79) sostienen C8 como segunda secundaria.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E18, propuesta asistida)",
+        "fecha": "2026-12-02"
+      },
+      "propuesta_clasificacion": {
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "memorias_espiritualidades_archivos_vivos",
+        "nota": "Expediente E18 (2026-12-02). El título promete la libertad, pero lo que organiza el libro es el método con que la busca. En «Descolonización y concientización» lo declara: apartándose de la «pretendida objetividad» de los documentos de la conquista y la colonia, ha dado «mérito de certeza histórica a la tradición oral, mitos y leyendas», transmitidos a viva voz por quienes nunca fueron oídos «en las galeras de los barcos traficantes, en los socavones de las minas, en los palenques» (hoja 85). La «pedagogía desalienadora» parte de lo mismo: los relatos históricos son «la memoria de lo que hemos sido y somos», una «brújula propia» (hoja 84). La tradición oral y los orichas como archivo y como saber: C9. La libertad que ese archivo narra, del exilio africano a los palenques y las rebeliones, da C3; la presentación de William Mina Aragón lo resume como «una novedosa pedagogía de la autonomía en América desde los imaginarios afros de los Orichas» (hoja 17). El subtítulo y el análisis de los términos aculturación y transculturación como conflicto entre culturas en contacto (hoja 79) sostienen C8 como segunda secundaria.",
+        "corrientes_candidatas": [
+          "memorias_espiritualidades_archivos_vivos",
+          "fugas_cimarronajes_emancipaciones",
+          "creolizaciones_traducciones_opacidades"
+        ]
+      },
+      "fuente_recorrido": [
+        "expediente-corrientes-E18.md"
+      ]
     },
     {
       "id": "almanzaorilla",
@@ -23324,14 +23346,15 @@
         "c1"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E18.md"
       ],
       "lote_incorporacion": "S33-2026-11-15",
       "anclaje_cartografico": {
@@ -23379,9 +23402,17 @@
           "creolizaciones_traducciones_opacidades",
           "invasiones_mundos_indigenas"
         ],
-        "nota": "Propuesta editorial de la siembra S33 (2026-11-15), sin dictamen. Genealogía del caníbal y de Calibán como tropos latinoamericanos. Categorías (c8), mundos indígenas como secundaria (c1)."
+        "nota": "Expediente E18 (2026-12-02). «Siendo Canibalia un estudio tropológico sobre la retórica de la colonialidad que el canibalismo articula» (p. 22), el libro examina «el papel del tropo caníbal en la formación de la Modernidad colonial y del ego conquiro» (p. 24) y lo sigue después por el calibanismo, el arielismo, la antropofagia brasileña y el consumo. Lo que organiza el argumento es la vida de un tropo que se traduce y se reapropia de siglo en siglo: C8. Su origen en la conquista y en la alteridad indígena que el tropo fabrica da C1 secundaria.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "«Siendo Canibalia un estudio tropológico sobre la retórica de la colonialidad que el canibalismo articula» (p. 22), el libro examina «el papel del tropo caníbal en la formación de la Modernidad colonial y del ego conquiro» (p. 24) y lo sigue después por el calibanismo, el arielismo, la antropofagia brasileña y el consumo. Lo que organiza el argumento es la vida de un tropo que se traduce y se reapropia de siglo en siglo: C8. Su origen en la conquista y en la alteridad indígena que el tropo fabrica da C1 secundaria.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E18, propuesta asistida)",
+        "fecha": "2026-12-02"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S33; clasificación pendiente de adjudicación académica",
