@@ -3,9 +3,9 @@
     "titulo": "Con el agua de por medio",
     "subtitulo": "Atlas para una antropología archipiélica",
     "responsable": "Grupo de Investigación Pensamiento Caribe",
-    "version": "1.47.0",
+    "version": "1.48.0",
     "fecha": "2026-12-01",
-    "nota_version": "1.47.0 · Expediente E16 (01-12-2026): catorce obras de los lotes S32 y S33 y Tinsley reciben dictamen de corriente. Con el criterio de que una obra sin territorio puede tener corriente principal, el grupo de filosofía política negra deja C8: Mills y Sekyi-Otu a C7, Gordon a C3, Maldonado-Torres a C1; Stein pasa a C5.",
+    "nota_version": "1.48.0 · Expediente E17 (01-12-2026): diecisiete obras de los lotes S32 y S33 reciben dictamen de corriente. C8 queda con las obras cuyo argumento es la creolización, la traducción o la articulación (Hall, Ortiz, Praeger, Walcott, la serie Creolizing); Carmichael y Gordon a C3, Pinto y Adeleke a C5, Mills (From Class to Race) a C4. Quedan en cola Jáuregui, sin texto completo, y cinco obras sin texto.",
     "registro_interno": {
       "proposito": "Protocolo revisado de resonancia y disonancia (22-09-2026). Las categorías públicas del atlas siguen siendo resonancia y disonancia; este registro es interno y orienta la revisión editorial. El campo apoyo no crea categorías públicas ni cambia la interfaz.",
       "apoyo": {
@@ -22775,19 +22775,20 @@
     },
     {
       "k": "obra",
-      "recorrido": "c7",
+      "recorrido": "c3",
       "recorridos_sec": [
-        "c9"
+        "c5"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -22836,9 +22837,17 @@
           "soberanias_fronteras_ocupaciones",
           "memorias_espiritualidades_archivos_vivos"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Testimonio del panafricanismo con eje caribeño, registro admitido el 30-sep. Soberanías (c7), memoria (c9)."
+        "nota": "Expediente E17 (2026-12-01). La autobiografía se cuenta como el relato de un pueblo («more than anything else, this is an account of my people», hoja 17), y el prólogo de Thelwell dice cuál fue la meta que persiguió en Mississippi y luego en el África recién descolonizada: la libertad, con la advertencia de que «if you confer upon someone else the power to free you, you are also granting them the power to enslave» (hoja 19). La libertad que no se recibe organiza el libro: C3. El viaje de Trinidad a Harlem, al Sur y a Guinea, y el panafricanismo de su madurez, dan C5 secundaria. C7 era la otra lectura posible, por el Black Power como proyecto de autodeterminación.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "fugas_cimarronajes_emancipaciones"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "La autobiografía se cuenta como el relato de un pueblo («more than anything else, this is an account of my people», hoja 17), y el prólogo de Thelwell dice cuál fue la meta que persiguió en Mississippi y luego en el África recién descolonizada: la libertad, con la advertencia de que «if you confer upon someone else the power to free you, you are also granting them the power to enslave» (hoja 19). La libertad que no se recibe organiza el libro: C3. El viaje de Trinidad a Harlem, al Sur y a Guinea, y el panafricanismo de su madurez, dan C5 secundaria. C7 era la otra lectura posible, por el Black Power como proyecto de autodeterminación.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -23008,16 +23017,19 @@
     {
       "k": "obra",
       "recorrido": "c8",
-      "recorridos_sec": [],
+      "recorridos_sec": [
+        "c4"
+      ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -23059,9 +23071,17 @@
         "corrientes_candidatas": [
           "creolizaciones_traducciones_opacidades"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Segunda obra de Hall tras Sin garantías, incluida por la decisión del 3-oct. Teoría (c8). Cita a Marx, Gramsci y Althusser; del corpus, solo a Gilroy en nota."
+        "nota": "Expediente E17 (2026-12-01). El volumen existe para decidir «how centrally the designation \"Marxist thinker\" should be placed» en la obra de Hall (hoja 12), y Hall lee la *Introducción* de 1857 de Marx desde su propia problemática (hoja 31). Lo que el marxismo de Hall aporta al atlas es la articulación, el método con que leyó las formaciones sociales caribeñas: C8. La propuesta lo dejaba sin secundaria; añado C4 porque la clase y el trabajo son el objeto de ese marxismo.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "El volumen existe para decidir «how centrally the designation \"Marxist thinker\" should be placed» en la obra de Hall (hoja 12), y Hall lee la *Introducción* de 1857 de Marx desde su propia problemática (hoja 31). Lo que el marxismo de Hall aporta al atlas es la articulación, el método con que leyó las formaciones sociales caribeñas: C8. La propuesta lo dejaba sin secundaria; añado C4 porque la clase y el trabajo son el objeto de ese marxismo.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -23072,18 +23092,17 @@
     {
       "k": "obra",
       "recorrido": "c8",
-      "recorridos_sec": [
-        "c2"
-      ],
+      "recorridos_sec": [],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -23126,9 +23145,17 @@
           "creolizaciones_traducciones_opacidades",
           "trata_esclavizacion_plantacion"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Crítica del concepto de raza. Categorías (c8), con la herencia esclavista como secundaria (c2). Tercera obra de Ortiz en el corpus."
+        "nota": "Expediente E17 (2026-12-01). El horizonte del libro es «la desracialización o desracificación de la humanidad» (texto por OCR, sin paginación fiable). El argumento desmonta el concepto científico de raza para sostener la mezcla como condición humana, la continuidad de su transculturación: C8. Quito la secundaria C2, porque la esclavitud no organiza este libro. Es la decisión menos firme: el texto disponible es corto y de mala calidad, y convendría volver a pasarlo por OCR.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "El horizonte del libro es «la desracialización o desracificación de la humanidad» (texto por OCR, sin paginación fiable). El argumento desmonta el concepto científico de raza para sostener la mezcla como condición humana, la continuidad de su transculturación: C8. Quito la secundaria C2, porque la esclavitud no organiza este libro. Es la decisión menos firme: el texto disponible es corto y de mala calidad, y convendría volver a pasarlo por OCR.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -23138,19 +23165,20 @@
     },
     {
       "k": "obra",
-      "recorrido": "c8",
+      "recorrido": "c4",
       "recorridos_sec": [
-        "c4"
+        "c7"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S33-2026-11-15",
       "anclaje_cartografico": {
@@ -23194,9 +23222,17 @@
           "creolizaciones_traducciones_opacidades",
           "postplantacion_trabajo_desposesion"
         ],
-        "nota": "Propuesta editorial de la siembra S33 (2026-11-15), sin dictamen. Del marxismo blanco al radicalismo negro. Categorías (c8), capitalismo y trabajo como secundaria (c4)."
+        "nota": "Expediente E17 (2026-12-01). El libro se divide en «Marxism in Theory and Practice», «Race and Class» y «Critical Race Theory» (hoja 14), y el argumento va de la teoría de clase al reconocimiento de la raza como estructura. Coherente con el E16, donde sus otras dos obras fueron a C7: aquí el centro es la economía política, el paso de la clase a la raza, y por eso C4, con C7 secundaria por la crítica del Estado racial.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "postplantacion_trabajo_desposesion"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "El libro se divide en «Marxism in Theory and Practice», «Race and Class» y «Critical Race Theory» (hoja 14), y el argumento va de la teoría de clase al reconocimiento de la raza como estructura. Coherente con el E16, donde sus otras dos obras fueron a C7: aquí el centro es la economía política, el paso de la clase a la raza, y por eso C4, con C7 secundaria por la crítica del Estado racial.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S33; clasificación pendiente de adjudicación académica",
@@ -23206,19 +23242,20 @@
     },
     {
       "k": "obra",
-      "recorrido": "c8",
+      "recorrido": "c3",
       "recorridos_sec": [
         "c9"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S33-2026-11-15",
       "anclaje_cartografico": {
@@ -23262,9 +23299,17 @@
           "creolizaciones_traducciones_opacidades",
           "memorias_espiritualidades_archivos_vivos"
         ],
-        "nota": "Propuesta editorial de la siembra S33 (2026-11-15), sin dictamen. Antología de textos de Gordon editada por terceros. Filosofía (c8), memoria (c9)."
+        "nota": "Expediente E17 (2026-12-01). Los editores presentan el volumen como un recorrido por las contribuciones de Gordon a «Black existentialism and decolonizing knowledge» (hoja 18). Para no partir la obra de Gordon, sigue a *Freedom, Justice, and Decolonization*: C3. La descolonización del conocimiento da C9 secundaria.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "fugas_cimarronajes_emancipaciones"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "Los editores presentan el volumen como un recorrido por las contribuciones de Gordon a «Black existentialism and decolonizing knowledge» (hoja 18). Para no partir la obra de Gordon, sigue a *Freedom, Justice, and Decolonization*: C3. La descolonización del conocimiento da C9 secundaria.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S33; clasificación pendiente de adjudicación académica",
@@ -23351,14 +23396,15 @@
         "c9"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S33-2026-11-15",
       "anclaje_cartografico": {
@@ -23410,9 +23456,17 @@
           "creolizaciones_traducciones_opacidades",
           "memorias_espiritualidades_archivos_vivos"
         ],
-        "nota": "Propuesta editorial de la siembra S33 (2026-11-15), sin dictamen. El Caribe imaginado desde Europa frente al imaginario caribeño. Opacidades (c8), memoria como secundaria (c9)."
+        "nota": "Expediente E17 (2026-12-01). Uno de los objetivos es seguir el viaje que hacen los escritores caribeños entre la representación y el símbolo (hoja 16), y el libro muestra los puntos ciegos del psicoanálisis aplicado a la familia caribeña y cómo un discurso antropológico caribeño puede «scramble the master's discourse» (hoja 19). Traducción y desplazamiento del discurso: C8. C9 por el imaginario como saber transmitido.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "Uno de los objetivos es seguir el viaje que hacen los escritores caribeños entre la representación y el símbolo (hoja 16), y el libro muestra los puntos ciegos del psicoanálisis aplicado a la familia caribeña y cómo un discurso antropológico caribeño puede «scramble the master's discourse» (hoja 19). Traducción y desplazamiento del discurso: C8. C9 por el imaginario como saber transmitido.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S33; clasificación pendiente de adjudicación académica",
@@ -23422,19 +23476,20 @@
     },
     {
       "k": "obra",
-      "recorrido": "c10",
+      "recorrido": "c5",
       "recorridos_sec": [
-        "c5"
+        "c10"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S33-2026-11-15",
       "anclaje_cartografico": {
@@ -23487,9 +23542,17 @@
           "cuerpos_parentescos_eroticas",
           "rutas_diasporas_territorios_acuosos"
         ],
-        "nota": "Propuesta editorial de la siembra S33 (2026-11-15), sin dictamen. Estética feminista y diáspora difícil. Cuerpos y género (c10), rutas como secundaria (c5)."
+        "nota": "Expediente E17 (2026-12-01). «This book is the first comparative study of black women writers across the Black Atlantic to demonstrate the crucial role of literary aesthetics in defining the relationship between race, gender, and diaspora» (hoja 16), con la apuesta por el potencial de esa escritura para «designing, defining, and disordering diaspora» (misma hoja). Lo que se redefine es la diáspora: C5. El género, C10 secundaria. La propuesta lo tenía al revés.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "rutas_diasporas_territorios_acuosos"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "«This book is the first comparative study of black women writers across the Black Atlantic to demonstrate the crucial role of literary aesthetics in defining the relationship between race, gender, and diaspora» (hoja 16), con la apuesta por el potencial de esa escritura para «designing, defining, and disordering diaspora» (misma hoja). Lo que se redefine es la diáspora: C5. El género, C10 secundaria. La propuesta lo tenía al revés.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S33; clasificación pendiente de adjudicación académica",
@@ -23504,14 +23567,15 @@
         "c9"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S33-2026-11-15",
       "anclaje_cartografico": {
@@ -23555,9 +23619,17 @@
           "creolizaciones_traducciones_opacidades",
           "memorias_espiritualidades_archivos_vivos"
         ],
-        "nota": "Propuesta editorial de la siembra S33 (2026-11-15), sin dictamen. Recepción clásica en Walcott. Crítica literaria admitida porque lee once obras del corpus (Glissant, Ortiz, Brathwaite, la créolité, Scott, Patterson, Sharpe, Henry). Traducción y creolización (c8), memoria (c9)."
+        "nota": "Expediente E17 (2026-12-01). Muestra que el trato de Walcott con la Antigüedad clásica se relaciona con la idea de que el tiempo debe condensarse «so that eras are seen as happening simultaneously», de modo que la distancia entre la Grecia antigua y el Caribe contemporáneo «is confronted and immediately closed» (hoja 17). Traducción de un canon: C8. El tiempo y la historia, C9.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "Muestra que el trato de Walcott con la Antigüedad clásica se relaciona con la idea de que el tiempo debe condensarse «so that eras are seen as happening simultaneously», de modo que la distancia entre la Grecia antigua y el Caribe contemporáneo «is confronted and immediately closed» (hoja 17). Traducción de un canon: C8. El tiempo y la historia, C9.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S33; clasificación pendiente de adjudicación académica",
@@ -23572,14 +23644,15 @@
         "c7"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S33-2026-11-15",
       "anclaje_cartografico": {
@@ -23622,9 +23695,17 @@
           "creolizaciones_traducciones_opacidades",
           "soberanias_fronteras_ocupaciones"
         ],
-        "nota": "Propuesta editorial de la siembra S33 (2026-11-15), sin dictamen. La política de la poética de Walcott. Crítica literaria que lee cuatro obras del corpus, la créolité en el cuerpo. Creolización (c8), soberanías (c7)."
+        "nota": "Expediente E17 (2026-12-01). Estudio temático de toda la obra, atado a *La tempestad* y a la isla como lugar de cultura (hojas 10-11); su clave es el «I-an-I» rastafari, que rehúsa una frontera fija entre el yo y el otro (hoja 37). C8. La política del imperio y la descolonización, C7.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "Estudio temático de toda la obra, atado a *La tempestad* y a la isla como lugar de cultura (hojas 10-11); su clave es el «I-an-I» rastafari, que rehúsa una frontera fija entre el yo y el otro (hoja 37). C8. La política del imperio y la descolonización, C7.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S33; clasificación pendiente de adjudicación académica",
@@ -23634,19 +23715,20 @@
     },
     {
       "k": "obra",
-      "recorrido": "c7",
+      "recorrido": "c5",
       "recorridos_sec": [
-        "c3"
+        "c7"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S33-2026-11-15",
       "anclaje_cartografico": {
@@ -23699,9 +23781,17 @@
           "soberanias_fronteras_ocupaciones",
           "fugas_cimarronajes_emancipaciones"
         ],
-        "nota": "Propuesta editorial de la siembra S33 (2026-11-15), sin dictamen. Panafricanismo con eje caribeño: dos de sus tres protagonistas son caribeños. El descarte del 31-oct confundía este libro con otro del mismo autor. Soberanías (c7), emancipación (c3)."
+        "nota": "Expediente E17 (2026-12-01). «This study therefore is about their African consciousness and the obligatory historical burden they assumed», la obligación de validar África que asumieron Malcolm X, Carmichael y otros (sección Ch0101). El objeto es la relación de la diáspora con África: C5, no C7. La política de liberación queda como C7 secundaria.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "rutas_diasporas_territorios_acuosos"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "«This study therefore is about their African consciousness and the obligatory historical burden they assumed», la obligación de validar África que asumieron Malcolm X, Carmichael y otros (sección Ch0101). El objeto es la relación de la diáspora con África: C5, no C7. La política de liberación queda como C7 secundaria.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S33; clasificación pendiente de adjudicación académica",
@@ -23716,14 +23806,15 @@
         "c7"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S33-2026-11-15",
       "anclaje_cartografico": {
@@ -23771,9 +23862,17 @@
           "creolizaciones_traducciones_opacidades",
           "soberanias_fronteras_ocupaciones"
         ],
-        "nota": "Propuesta editorial de la siembra S33 (2026-11-15), sin dictamen. Volumen de la serie Creolizing the Canon. Monahan (Creolizing Practices), Sealey (Creolizing the Nation) y Creolizing Critical Theory ya están en el corpus, de modo que el descarte de Creolizing Hegel no pudo ser por la serie. Creolización (c8), soberanías (c7)."
+        "nota": "Expediente E17 (2026-12-01). El volumen ilumina «the strong resonance of Rousseau in Caribbean thought and politics» mediante «a creolizing method of reading» (hoja 9), y la creolización se propone como método equivalente a una voluntad general (hoja 36). C8 con C7.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "El volumen ilumina «the strong resonance of Rousseau in Caribbean thought and politics» mediante «a creolizing method of reading» (hoja 9), y la creolización se propone como método equivalente a una voluntad general (hoja 36). C8 con C7.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S33; clasificación pendiente de adjudicación académica",
@@ -23788,14 +23887,15 @@
         "c7"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S33-2026-11-15",
       "anclaje_cartografico": {
@@ -23844,9 +23944,17 @@
           "creolizaciones_traducciones_opacidades",
           "soberanias_fronteras_ocupaciones"
         ],
-        "nota": "Propuesta editorial de la siembra S33 (2026-11-15), sin dictamen. Propone la creolización como método de la teoría política. Categoría (c8), soberanías (c7)."
+        "nota": "Expediente E17 (2026-12-01). «This book is an exploration of creolization as opposed to its alternatives», leído a través de lo que Rousseau llamó generalidad (hoja 25); la creolización ofrece modelos para estructuras y discursos políticos más ricos (hoja 19). C8 con C7.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "«This book is an exploration of creolization as opposed to its alternatives», leído a través de lo que Rousseau llamó generalidad (hoja 25); la creolización ofrece modelos para estructuras y discursos políticos más ricos (hoja 19). C8 con C7.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S33; clasificación pendiente de adjudicación académica",
@@ -23861,14 +23969,15 @@
         "c7"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S33-2026-11-15",
       "anclaje_cartografico": {
@@ -23911,9 +24020,17 @@
           "creolizaciones_traducciones_opacidades",
           "soberanias_fronteras_ocupaciones"
         ],
-        "nota": "Propuesta editorial de la siembra S33 (2026-11-15), sin dictamen. Mismo argumento de serie que creolizingrousseau. Cita dieciocho títulos catalogados, el máximo de los diecinueve archivos medidos el 31-oct. Creolización (c8), soberanías (c7)."
+        "nota": "Expediente E17 (2026-12-01). Los capítulos discuten cómo provincializar a Arendt y reconocen que «Arendt might seem a difficult figure for creolizing thinking» por su tratamiento del imperialismo y la raza (hoja 46). C8 con C7.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "Los capítulos discuten cómo provincializar a Arendt y reconocen que «Arendt might seem a difficult figure for creolizing thinking» por su tratamiento del imperialismo y la raza (hoja 46). C8 con C7.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S33; clasificación pendiente de adjudicación académica",
@@ -23928,14 +24045,15 @@
         "c2"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S33-2026-11-15",
       "anclaje_cartografico": {
@@ -23982,9 +24100,17 @@
           "huracanes_ecologias_materialidades_vivas",
           "trata_esclavizacion_plantacion"
         ],
-        "nota": "Propuesta editorial de la siembra S33 (2026-11-15), sin dictamen. Geología, raza y Antropoceno. Ecologías y materialidades (c6), plantación como secundaria (c2)."
+        "nota": "Expediente E17 (2026-12-01). Pregunta cómo se reelabora la geología en el Antropoceno sin olvidar «its histories of oppression and dispossession» (hoja 15), y su objetivo es una narración que rehúse la tierra y sus sujetos «as units of economic extraction» (hoja 22). C6, con C2 por la extracción esclavista que funda esa geología.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "huracanes_ecologias_materialidades_vivas"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "Pregunta cómo se reelabora la geología en el Antropoceno sin olvidar «its histories of oppression and dispossession» (hoja 15), y su objetivo es una narración que rehúse la tierra y sus sujetos «as units of economic extraction» (hoja 22). C6, con C2 por la extracción esclavista que funda esa geología.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S33; clasificación pendiente de adjudicación académica",
@@ -23999,14 +24125,15 @@
         "c8"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S33-2026-11-15",
       "anclaje_cartografico": {
@@ -24050,9 +24177,17 @@
           "invasiones_mundos_indigenas",
           "creolizaciones_traducciones_opacidades"
         ],
-        "nota": "Propuesta editorial de la siembra S33 (2026-11-15), sin dictamen. Pasajes medios entre negritud e indigeneidad. Mundos indígenas (c1), creolización (c8). Llegó a la carpeta el 14-nov."
+        "nota": "Expediente E17 (2026-12-01). La dialéctica entre trabajo y labor, «initiated at conquest», alinea a los negros con el trabajo productivo y a los pueblos indígenas con otra posición (hoja 15); el *middle/passage* se propone como método para leer «the perpetual entanglement of blackness and indigeneity» (hoja 17). Conquista y mundos indígenas: C1. El entrelazamiento, C8.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "invasiones_mundos_indigenas"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "La dialéctica entre trabajo y labor, «initiated at conquest», alinea a los negros con el trabajo productivo y a los pueblos indígenas con otra posición (hoja 15); el *middle/passage* se propone como método para leer «the perpetual entanglement of blackness and indigeneity» (hoja 17). Conquista y mundos indígenas: C1. El entrelazamiento, C8.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S33; clasificación pendiente de adjudicación académica",
@@ -24067,14 +24202,15 @@
         "c7"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S33-2026-11-15",
       "anclaje_cartografico": {
@@ -24122,9 +24258,17 @@
           "invasiones_mundos_indigenas",
           "soberanias_fronteras_ocupaciones"
         ],
-        "nota": "Propuesta editorial de la siembra S33 (2026-11-15), sin dictamen. Fuente primaria editada (registro admitido el 30-sep). El reconocimiento militar de una costa que la Corona no controlaba y donde vivían los cuna. Mundos indígenas (c1), soberanías y fronteras (c7)."
+        "nota": "Expediente E17 (2026-12-01). El estudio lee el diario de Arévalo como «geo-grafía colonial» de un territorio marginado «incluso por las historias imperiales» (hoja 20). El reconocimiento militar de un istmo indígena insumiso es invasión y despojo: C1. El control imperial del territorio, C7.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "invasiones_mundos_indigenas"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "El estudio lee el diario de Arévalo como «geo-grafía colonial» de un territorio marginado «incluso por las historias imperiales» (hoja 20). El reconocimiento militar de un istmo indígena insumiso es invasión y despojo: C1. El control imperial del territorio, C7.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S33; clasificación pendiente de adjudicación académica",
@@ -24139,14 +24283,15 @@
         "c7"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S33-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E17.md"
       ],
       "lote_incorporacion": "S33-2026-11-15",
       "anclaje_cartografico": {
@@ -24190,9 +24335,17 @@
           "creolizaciones_traducciones_opacidades",
           "soberanias_fronteras_ocupaciones"
         ],
-        "nota": "Propuesta editorial de la siembra S33 (2026-11-15), sin dictamen. Las conferencias Du Bois de Harvard (1994). Tercera obra de Hall, por la decisión del 3-oct. Categorías (c8), nación y soberanía (c7)."
+        "nota": "Expediente E17 (2026-12-01). Las conferencias Du Bois parten de trabajos anteriores que «sentó las bases del modo relacional en el que Hall siempre ha conceptualizado la raza, la etnia y la nación» (hoja 30). Raza y etnia como articulaciones: C8. La nación, el tercer vértice, C7.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "Las conferencias Du Bois parten de trabajos anteriores que «sentó las bases del modo relacional en el que Hall siempre ha conceptualizado la raza, la etnia y la nación» (hoja 30). Raza y etnia como articulaciones: C8. La nación, el tercer vértice, C7.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E17, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S33; clasificación pendiente de adjudicación académica",
