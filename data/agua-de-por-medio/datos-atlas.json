@@ -3,9 +3,9 @@
     "titulo": "Con el agua de por medio",
     "subtitulo": "Atlas para una antropología archipiélica",
     "responsable": "Grupo de Investigación Pensamiento Caribe",
-    "version": "1.46.0",
+    "version": "1.47.0",
     "fecha": "2026-12-01",
-    "nota_version": "1.46.0 · Expedientes E15 y D01 (01-12-2026): siete obras de los lotes S32 y S33 reciben dictamen de corriente (Gilroy, Turits, Yingling, Taber y Yingling, Daniel, Stanley Niaah y Murphy; Taber y Yingling pasa de C3 a C7). Entran dos disonancias documentadas (Allen frente a Ortiz; Quintero frente al Éloge de la créolité) y una resonancia automática pasa a disonancia porque su pasaje la contradecía (Creolizing Critical Theory frente a Black Metamorphosis).",
+    "nota_version": "1.47.0 · Expediente E16 (01-12-2026): catorce obras de los lotes S32 y S33 y Tinsley reciben dictamen de corriente. Con el criterio de que una obra sin territorio puede tener corriente principal, el grupo de filosofía política negra deja C8: Mills y Sekyi-Otu a C7, Gordon a C3, Maldonado-Torres a C1; Stein pasa a C5.",
     "registro_interno": {
       "proposito": "Protocolo revisado de resonancia y disonancia (22-09-2026). Las categorías públicas del atlas siguen siendo resonancia y disonancia; este registro es interno y orienta la revisión editorial. El campo apoyo no crea categorías públicas ni cambia la interfaz.",
       "apoyo": {
@@ -2542,10 +2542,30 @@
       "l": "haiti",
       "tr": "anglófono (EE.UU./Caribe)",
       "ap": "Ezili, la lwa del amor y el deseo, como espejo para imaginar géneros negros queer a través del vodou haitiano.",
-      "recorrido": null,
-      "recorridos_sec": [],
+      "recorrido": "c10",
+      "recorridos_sec": [
+        "c9"
+      ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "sin_evaluar"
+      "estado_recorrido": "confirmado",
+      "revision": {
+        "estado": "confirmada",
+        "fundamento": "Buscando ficción queer caribeña, encontró que casi ningún autor escribía sobre «queers» pero casi todos escribían sobre los lwa, «the spirit forces of the Haitian religion Vodou» (hoja 16). La pregunta del libro es por qué novelistas, performers y cineastas eligen «to mediate their reflections on gender and sexuality through the epistemology of this spiritual practice» (hoja 21). El objeto es el género y la sexualidad negra queer: C10. El vodou es la epistemología desde la que se piensan: C9 secundaria.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E16, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "propuesta_clasificacion": {
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "cuerpos_parentescos_eroticas",
+        "nota": "Expediente E16 (2026-12-01). Buscando ficción queer caribeña, encontró que casi ningún autor escribía sobre «queers» pero casi todos escribían sobre los lwa, «the spirit forces of the Haitian religion Vodou» (hoja 16). La pregunta del libro es por qué novelistas, performers y cineastas eligen «to mediate their reflections on gender and sexuality through the epistemology of this spiritual practice» (hoja 21). El objeto es el género y la sexualidad negra queer: C10. El vodou es la epistemología desde la que se piensan: C9 secundaria.",
+        "corrientes_candidatas": [
+          "cuerpos_parentescos_eroticas",
+          "memorias_espiritualidades_archivos_vivos"
+        ]
+      },
+      "fuente_recorrido": [
+        "expediente-corrientes-E16.md"
+      ]
     },
     {
       "id": "alexander",
@@ -21789,14 +21809,15 @@
         "c8"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E16.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -21850,9 +21871,17 @@
           "memorias_espiritualidades_archivos_vivos",
           "creolizaciones_traducciones_opacidades"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Manual académico que lee las religiones caribeñas como creolizaciones. Espiritualidades (c9) con creolización como secundaria (c8). La autoría corrige el nombre del archivo, que atribuía el libro a Murphy."
+        "nota": "Expediente E16 (2026-12-01). «This book traces the historical-cultural origins of the major Creole religions and spiritual practices of the region—Vodou, Santería, Obeah, Espiritismo—and describes their current-day expression» (hoja 18). C9. Las religiones se leen como formas nacidas de «blends and clashes between different cultural, political, and spiritual practices» (misma hoja): C8 secundaria.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "memorias_espiritualidades_archivos_vivos"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "«This book traces the historical-cultural origins of the major Creole religions and spiritual practices of the region—Vodou, Santería, Obeah, Espiritismo—and describes their current-day expression» (hoja 18). C9. Las religiones se leen como formas nacidas de «blends and clashes between different cultural, political, and spiritual practices» (misma hoja): C8 secundaria.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E16, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -21867,14 +21896,15 @@
         "c10"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E16.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -21925,9 +21955,17 @@
           "creolizaciones_traducciones_opacidades",
           "cuerpos_parentescos_eroticas"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. La máscara le interesa como problema de opacidad: cita a Glissant siete veces y el Éloge de la créolité cinco. Mismo lugar que coopernoises (c8, sec. c10)."
+        "nota": "Expediente E16 (2026-12-01). El argumento es el enmascaramiento como forma de ver y de no ver: «ways of seeing and masking are fundamentally socioeconomic and ethical concerns» (hoja 14), y propone valorar las manifestaciones «partly hidden» de las culturas caribeñas como «lower-frequency politics» (hoja 30). Opacidad como política: C8. La secundaria C10, por el cuerpo del carnaval, está en la propuesta pero el texto no la desarrolla en las hojas leídas; es la más débil del bloque.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "El argumento es el enmascaramiento como forma de ver y de no ver: «ways of seeing and masking are fundamentally socioeconomic and ethical concerns» (hoja 14), y propone valorar las manifestaciones «partly hidden» de las culturas caribeñas como «lower-frequency politics» (hoja 30). Opacidad como política: C8. La secundaria C10, por el cuerpo del carnaval, está en la propuesta pero el texto no la desarrolla en las hojas leídas; es la más débil del bloque.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E16, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -21937,19 +21975,20 @@
     },
     {
       "k": "obra",
-      "recorrido": "c8",
+      "recorrido": "c7",
       "recorridos_sec": [
         "c2"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E16.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -21993,9 +22032,17 @@
           "creolizaciones_traducciones_opacidades",
           "trata_esclavizacion_plantacion"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Filosofía de la raza que lee el contrato social como contrato racial. Categorías y opacidades (c8); la plantación y la conquista, como secundaria (c2)."
+        "nota": "Expediente E16 (2026-12-01). «My claim is that the model of the Racial Contract shows us that we need another alternative, another way of theorizing about and critiquing the state: the racial, or white-supremacist, state» (sección part0005). El objeto es la forma política de la supremacía blanca, el Estado y quién pertenece a él: C7. La secundaria C2 porque el contrato racial se funda históricamente en la conquista, la trata y la esclavización que el libro recorre.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "soberanias_fronteras_ocupaciones"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "«My claim is that the model of the Racial Contract shows us that we need another alternative, another way of theorizing about and critiquing the state: the racial, or white-supremacist, state» (sección part0005). El objeto es la forma política de la supremacía blanca, el Estado y quién pertenece a él: C7. La secundaria C2 porque el contrato racial se funda históricamente en la conquista, la trata y la esclavización que el libro recorre.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E16, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -22005,19 +22052,18 @@
     },
     {
       "k": "obra",
-      "recorrido": "c8",
-      "recorridos_sec": [
-        "c7"
-      ],
+      "recorrido": "c7",
+      "recorridos_sec": [],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E16.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -22060,9 +22106,17 @@
           "creolizaciones_traducciones_opacidades",
           "soberanias_fronteras_ocupaciones"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Crítica del liberalismo racial; secundaria en soberanías (c7) porque discute derechos, propiedad y ciudadanía."
+        "nota": "Expediente E16 (2026-12-01). El programa es deracializar el liberalismo: «I argue that this project can only be accomplished through a color-conscious investigative genealogy and reconstruction» (hoja 18), con la segunda parte dedicada a Rawls y a la filosofía política blanca (hoja 20). Teoría de la justicia y del orden político: C7. No le encuentro secundaria que el argumento organice.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "soberanias_fronteras_ocupaciones"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "El programa es deracializar el liberalismo: «I argue that this project can only be accomplished through a color-conscious investigative genealogy and reconstruction» (hoja 18), con la segunda parte dedicada a Rawls y a la filosofía política blanca (hoja 20). Teoría de la justicia y del orden político: C7. No le encuentro secundaria que el argumento organice.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E16, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -22072,19 +22126,20 @@
     },
     {
       "k": "obra",
-      "recorrido": "c8",
+      "recorrido": "c3",
       "recorridos_sec": [
         "c7"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E16.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -22133,9 +22188,17 @@
           "creolizaciones_traducciones_opacidades",
           "soberanias_fronteras_ocupaciones"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Ensayos sobre libertad, justicia y descolonización. Filosofía (c8) con soberanías como secundaria (c7)."
+        "nota": "Expediente E16 (2026-12-01). «This book is, thus, to some extent, reflections on freedom, justice, and decolonization from the perspective of Black existentialism» (hoja 11). La libertad es el eje: C3, que en el atlas nombra las emancipaciones y no solo las fugas. La descolonización como problema político da la secundaria C7.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "fugas_cimarronajes_emancipaciones"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "«This book is, thus, to some extent, reflections on freedom, justice, and decolonization from the perspective of Black existentialism» (hoja 11). La libertad es el eje: C3, que en el atlas nombra las emancipaciones y no solo las fugas. La descolonización como problema político da la secundaria C7.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E16, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -22145,19 +22208,20 @@
     },
     {
       "k": "obra",
-      "recorrido": "c8",
+      "recorrido": "c3",
       "recorridos_sec": [
-        "c9"
+        "c10"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E16.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -22201,9 +22265,17 @@
           "creolizaciones_traducciones_opacidades",
           "memorias_espiritualidades_archivos_vivos"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Conciencia negra como problema filosófico y político; memoria como secundaria (c9) por el trabajo sobre la historia de esa conciencia."
+        "nota": "Expediente E16 (2026-12-01). «This book is an exploration of black consciousness and Black consciousness», la primera afectada y casi inmóvil, la segunda «effective and always active», y las dos temidas «in antiblack societies» (hoja 25). Propongo C3 porque la distinción que organiza el libro es entre una conciencia sometida y otra que actúa, y C10 porque buena parte del argumento pasa por el cuerpo y la psique en la sociedad antinegra. Es la decisión menos firme del bloque: C7 o C9 son alternativas defendibles.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "fugas_cimarronajes_emancipaciones"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "«This book is an exploration of black consciousness and Black consciousness», la primera afectada y casi inmóvil, la segunda «effective and always active», y las dos temidas «in antiblack societies» (hoja 25). Propongo C3 porque la distinción que organiza el libro es entre una conciencia sometida y otra que actúa, y C10 porque buena parte del argumento pasa por el cuerpo y la psique en la sociedad antinegra. Es la decisión menos firme del bloque: C7 o C9 son alternativas defendibles.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E16, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -22213,19 +22285,20 @@
     },
     {
       "k": "obra",
-      "recorrido": "c8",
+      "recorrido": "c1",
       "recorridos_sec": [
         "c7"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E16.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -22268,9 +22341,17 @@
           "creolizaciones_traducciones_opacidades",
           "soberanias_fronteras_ocupaciones"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Elabora la colonialidad del ser y la ética descolonial. Categorías (c8) con violencias y soberanías como secundaria (c7)."
+        "nota": "Expediente E16 (2026-12-01). «This book is a theoretical analysis of what could be considered as the darkest side of Western modernity, which is found in the naturalization of war» (hoja 12): la suspensión de la ética en las relaciones entre quienes parecen destinados a sobrevivir y quienes la narrativa de la modernidad declara «biologically or culturally decrepit» (hoja 13). En su obra esa guerra naturalizada nace con la conquista de América; despojo y colonialidad del ser: C1. C7 secundaria por el paradigma de guerra como forma de orden político.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "invasiones_mundos_indigenas"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "«This book is a theoretical analysis of what could be considered as the darkest side of Western modernity, which is found in the naturalization of war» (hoja 12): la suspensión de la ética en las relaciones entre quienes parecen destinados a sobrevivir y quienes la narrativa de la modernidad declara «biologically or culturally decrepit» (hoja 13). En su obra esa guerra naturalizada nace con la conquista de América; despojo y colonialidad del ser: C1. C7 secundaria por el paradigma de guerra como forma de orden político.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E16, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -22280,17 +22361,20 @@
     },
     {
       "k": "obra",
-      "recorrido": "c8",
-      "recorridos_sec": [],
+      "recorrido": "c7",
+      "recorridos_sec": [
+        "c3"
+      ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E16.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -22338,9 +22422,17 @@
         "corrientes_candidatas": [
           "creolizaciones_traducciones_opacidades"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Una lectura de Fanon como pensador de la experiencia. Opacidades y categorías (c8), sin secundaria clara."
+        "nota": "Expediente E16 (2026-12-01). Lee a Fanon contra las lecturas posmodernas que «excise the critical normative, yes, revolutionary humanist vision which informs his account of the colonial condition and its aftermath», porque esas lecturas nos dejan sin armas ante «the urgent questions of the postindependence world» (hoja 16). La condición colonial y la poscolonia como orden político: C7. La visión humanista revolucionaria, C3 secundaria.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "soberanias_fronteras_ocupaciones"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "Lee a Fanon contra las lecturas posmodernas que «excise the critical normative, yes, revolutionary humanist vision which informs his account of the colonial condition and its aftermath», porque esas lecturas nos dejan sin armas ante «the urgent questions of the postindependence world» (hoja 16). La condición colonial y la poscolonia como orden político: C7. La visión humanista revolucionaria, C3 secundaria.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E16, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -22352,17 +22444,18 @@
       "k": "obra",
       "recorrido": "c8",
       "recorridos_sec": [
-        "c9"
+        "c3"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E16.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -22411,9 +22504,17 @@
           "creolizaciones_traducciones_opacidades",
           "memorias_espiritualidades_archivos_vivos"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Négritude y vitalismo. Categorías (c8), memoria como secundaria (c9)."
+        "nota": "Expediente E16 (2026-12-01). «The main argument of this book is that one cannot understand twentieth-century vitalism separately from its implication in racial and anti-Semitic discourses and that we cannot understand some of the dominant models of emancipation within black thought except through» él (hoja 13); la Négritude fundó la cultura negra de oposición en el vitalismo y eso pide más crítica de la que ha recibido (hoja 14). La traducción del vitalismo europeo a la Négritude es el objeto: C8. La secundaria pasa de C9 a C3 porque lo que se discute son «models of emancipation».",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "«The main argument of this book is that one cannot understand twentieth-century vitalism separately from its implication in racial and anti-Semitic discourses and that we cannot understand some of the dominant models of emancipation within black thought except through» él (hoja 13); la Négritude fundó la cultura negra de oposición en el vitalismo y eso pide más crítica de la que ha recibido (hoja 14). La traducción del vitalismo europeo a la Négritude es el objeto: C8. La secundaria pasa de C9 a C3 porque lo que se discute son «models of emancipation».",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E16, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -22428,14 +22529,15 @@
         "c5"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E16.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -22492,9 +22594,17 @@
           "trata_esclavizacion_plantacion",
           "rutas_diasporas_territorios_acuosos"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Historia atlántica de la esclavitud: trata y plantación (c2), rutas como secundaria (c5). Segunda obra de Araujo en el corpus."
+        "nota": "Expediente E16 (2026-12-01). «My main claim is that Brazil, the Luso-Brazilian slave trade, and its African contexts are central to fully understand the long and painful history of the Atlantic slave trade and slavery in the Americas» (sección 0007). C2, con C5 por la escala atlántica.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "trata_esclavizacion_plantacion"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "«My main claim is that Brazil, the Luso-Brazilian slave trade, and its African contexts are central to fully understand the long and painful history of the Atlantic slave trade and slavery in the Americas» (sección 0007). C2, con C5 por la escala atlántica.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E16, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -22506,17 +22616,18 @@
       "k": "obra",
       "recorrido": "c2",
       "recorridos_sec": [
-        "c7"
+        "c1"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E16.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -22564,9 +22675,17 @@
           "trata_esclavizacion_plantacion",
           "soberanias_fronteras_ocupaciones"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Esclavitud y colonialismo de asentamiento en el siglo XVII. Trata y plantación (c2), soberanías como secundaria (c7)."
+        "nota": "Expediente E16 (2026-12-01). Uno de los temas del libro es cómo «enslaving colonialism forged \"whiteness\" and a Pan-European concord in order to overawe rebellious Africans and indigenes» (sección part0004). C2. La secundaria pasa de C7 a C1: el colonialismo de asentamiento que da título al libro es despojo de tierra indígena, y el texto pone a los «indigenes» junto a los africanos.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "trata_esclavizacion_plantacion"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "Uno de los temas del libro es cómo «enslaving colonialism forged \"whiteness\" and a Pan-European concord in order to overawe rebellious Africans and indigenes» (sección part0004). C2. La secundaria pasa de C7 a C1: el colonialismo de asentamiento que da título al libro es despojo de tierra indígena, y el texto pone a los «indigenes» junto a los africanos.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E16, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -22581,14 +22700,15 @@
         "c4"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E16.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -22635,9 +22755,17 @@
           "memorias_espiritualidades_archivos_vivos",
           "postplantacion_trabajo_desposesion"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Trauma y violencia banal en la literatura caribeña. Memorias (c9), postplantación como secundaria (c4)."
+        "nota": "Expediente E16 (2026-12-01). El libro trata la violencia banal y el trauma en el discurso caribeño, y sus capítulos finales la violencia y los traumas «induced by the outworking of structural inequities» (hoja 14): el *child-shifting*, el alcoholismo y la pobreza (hoja 34). La memoria del trauma organiza el libro: C9. La desigualdad estructural de la postplantación, C4 secundaria.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "memorias_espiritualidades_archivos_vivos"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "El libro trata la violencia banal y el trauma en el discurso caribeño, y sus capítulos finales la violencia y los traumas «induced by the outworking of structural inequities» (hoja 14): el *child-shifting*, el alcoholismo y la pobreza (hoja 34). La memoria del trauma organiza el libro: C9. La desigualdad estructural de la postplantación, C4 secundaria.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E16, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -22720,19 +22848,20 @@
     },
     {
       "k": "obra",
-      "recorrido": "c7",
+      "recorrido": "c5",
       "recorridos_sec": [
         "c4"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E16.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -22775,9 +22904,17 @@
           "soberanias_fronteras_ocupaciones",
           "postplantacion_trabajo_desposesion"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Garveyismo leído desde la clase. Soberanías (c7), trabajo como secundaria (c4)."
+        "nota": "Expediente E16 (2026-12-01). La conclusión dice lo que el libro sostuvo: «the geography of black modernism was the best predictor of the actual map of Garveyism», fuerte en las ciudades del norte de Estados Unidos y débil en África occidental (Conclusión). Una geografía diaspórica es la tesis: C5, no C7. El subtítulo y la nota de fuentes («Afro-American history transcends race and racism») sostienen C4 secundaria, la clase.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "rutas_diasporas_territorios_acuosos"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "La conclusión dice lo que el libro sostuvo: «the geography of black modernism was the best predictor of the actual map of Garveyism», fuerte en las ciudades del norte de Estados Unidos y débil en África occidental (Conclusión). Una geografía diaspórica es la tesis: C5, no C7. El subtítulo y la nota de fuentes («Afro-American history transcends race and racism») sostienen C4 secundaria, la clase.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E16, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
