@@ -3,9 +3,9 @@
     "titulo": "Con el agua de por medio",
     "subtitulo": "Atlas para una antropología archipiélica",
     "responsable": "Grupo de Investigación Pensamiento Caribe",
-    "version": "1.45.0",
-    "fecha": "2026-11-15",
-    "nota_version": "1.45.0 · Lotes S32 y S33 (15-11-2026): entran 38 obras de la carpeta de bibliografía —el lote S32 aprobado el 31-10-2026 sin Trouillot Remixed, sin el Price francés y sin Padmore, más quince obras no descartadas que quedaban en cola— y 499 relaciones verificadas por título catalogado, en las dos direcciones: lo que citan las obras nuevas y las obras del corpus que las citan a ellas. Todas son resonancias con apoyo documentado; el aspecto de las relaciones automáticas es de localización y la lectura de cada pasaje queda pendiente. Las 38 entran con la clasificación pendiente de expediente tipo E.",
+    "version": "1.46.0",
+    "fecha": "2026-12-01",
+    "nota_version": "1.46.0 · Expedientes E15 y D01 (01-12-2026): siete obras de los lotes S32 y S33 reciben dictamen de corriente (Gilroy, Turits, Yingling, Taber y Yingling, Daniel, Stanley Niaah y Murphy; Taber y Yingling pasa de C3 a C7). Entran dos disonancias documentadas (Allen frente a Ortiz; Quintero frente al Éloge de la créolité) y una resonancia automática pasa a disonancia porque su pasaje la contradecía (Creolizing Critical Theory frente a Black Metamorphosis).",
     "registro_interno": {
       "proposito": "Protocolo revisado de resonancia y disonancia (22-09-2026). Las categorías públicas del atlas siguen siendo resonancia y disonancia; este registro es interno y orienta la revisión editorial. El campo apoyo no crea categorías públicas ni cambia la interfaz.",
       "apoyo": {
@@ -21297,14 +21297,15 @@
         "c7"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E15.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -21347,9 +21348,17 @@
           "postplantacion_trabajo_desposesion",
           "soberanias_fronteras_ocupaciones"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Lo que organiza el libro es el campesinado: el trujillato aparece como la forma política que toma el reparto de tierras. Sigue el precedente de peasantscapital (c4, sec. c7)."
+        "nota": "Expediente E15 (2026-12-01). La pregunta del libro es política: cómo «power sustains itself in such nondemocratic systems», y su tesis es que el apoyo campesino al trujillato fue ambivalente y respondía a «contradictory sentiments regarding the Trujillo state's intervention into long-standing contests over modernity» (hoja 21). Pero la respuesta se busca en la tierra: el índice va de «Freedom in el Monte: From Slaves to Independent Peasants» a «Peasant-State Compromise and Rural Transformation» (hoja 15). Se mantiene C4 con C7, como en `peasantscapital`. El reparo: si el atlas lee la obra por la pregunta y no por el material, el orden se invierte, y el capítulo sobre la masacre de 1937 («Bordering the Nation», hoja 15) empujaría también hacia C7.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "postplantacion_trabajo_desposesion"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "La pregunta del libro es política: cómo «power sustains itself in such nondemocratic systems», y su tesis es que el apoyo campesino al trujillato fue ambivalente y respondía a «contradictory sentiments regarding the Trujillo state's intervention into long-standing contests over modernity» (hoja 21). Pero la respuesta se busca en la tierra: el índice va de «Freedom in el Monte: From Slaves to Independent Peasants» a «Peasant-State Compromise and Rural Transformation» (hoja 15). Se mantiene C4 con C7, como en `peasantscapital`. El reparo: si el atlas lee la obra por la pregunta y no por el material, el orden se invierte, y el capítulo sobre la masacre de 1937 («Bordering the Nation», hoja 15) empujaría también hacia C7.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E15, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -21364,14 +21373,15 @@
         "c3"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E15.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -21415,9 +21425,17 @@
           "soberanias_fronteras_ocupaciones",
           "fugas_cimarronajes_emancipaciones"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. La pregunta es cómo dominicanos y haitianos compartieron, entre 1789 y 1844, un mismo proceso revolucionario que la historiografía nacional separó después. Soberanías y fronteras (c7) con emancipación como secundaria (c3)."
+        "nota": "Expediente E15 (2026-12-01). El libro declara dos objetivos: devolver la colaboración entre dominicanos y haitianos en la era revolucionaria, que culmina en la «welcome of multiethnic citizens on an integrated, liberated island», y aclarar «the origins of Dominican anti-Haitian sentiment and action, which developed and solidified in response to revolution» (hoja 16). Frontera, unificación y relato nacional: C7. C3 por el proceso revolucionario compartido. Hay una alternativa razonable a la secundaria, C9, porque el blanco del libro son las «selective memories of the Age of Revolutions» (hoja 16) que sostienen el antihaitianismo.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "soberanias_fronteras_ocupaciones"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "El libro declara dos objetivos: devolver la colaboración entre dominicanos y haitianos en la era revolucionaria, que culmina en la «welcome of multiethnic citizens on an integrated, liberated island», y aclarar «the origins of Dominican anti-Haitian sentiment and action, which developed and solidified in response to revolution» (hoja 16). Frontera, unificación y relato nacional: C7. C3 por el proceso revolucionario compartido. Hay una alternativa razonable a la secundaria, C9, porque el blanco del libro son las «selective memories of the Age of Revolutions» (hoja 16) que sostienen el antihaitianismo.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E15, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -21427,19 +21445,20 @@
     },
     {
       "k": "obra",
-      "recorrido": "c3",
+      "recorrido": "c7",
       "recorridos_sec": [
-        "c7"
+        "c3"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E15.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -21490,9 +21509,17 @@
           "fugas_cimarronajes_emancipaciones",
           "soberanias_fronteras_ocupaciones"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Volumen colectivo sobre las gentes de color libres en la era revolucionaria: rebeldes, realistas y republicanos. La emancipación es el problema (c3); el reparto imperial de lealtades, la secundaria (c7)."
+        "nota": "Expediente E15 (2026-12-01). Aquí la propuesta del S32 leyó el volumen al revés. La introducción discute justamente la lectura emancipatoria: la historiografía de las gentes de color libres se centró en «mobility and resilience», y esos temas «mask as much as they reveal», porque la resiliencia «elides efforts by some free people of color to secure the benefits of the slave economy» (sección 07_chapter1). Los editores sostienen que esas figuras «utilized but embraced and embodied European imperial, religious, economic, and cultural norms, all the while subverting those norms» (misma sección), y la contracubierta fija el problema en cómo sus ambiciones «shaped the decline of empires and the formation of new states» (sección 01_halftitle). Lealtades imperiales y formación de Estados: C7 principal. La emancipación sigue presente como objeto discutido, no como marco: C3 secundaria.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "soberanias_fronteras_ocupaciones"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "Aquí la propuesta del S32 leyó el volumen al revés. La introducción discute justamente la lectura emancipatoria: la historiografía de las gentes de color libres se centró en «mobility and resilience», y esos temas «mask as much as they reveal», porque la resiliencia «elides efforts by some free people of color to secure the benefits of the slave economy» (sección 07_chapter1). Los editores sostienen que esas figuras «utilized but embraced and embodied European imperial, religious, economic, and cultural norms, all the while subverting those norms» (misma sección), y la contracubierta fija el problema en cómo sus ambiciones «shaped the decline of empires and the formation of new states» (sección 01_halftitle). Lealtades imperiales y formación de Estados: C7 principal. La emancipación sigue presente como objeto discutido, no como marco: C3 secundaria.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E15, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -21507,14 +21534,15 @@
         "c9"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E15.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -21569,9 +21597,17 @@
           "cuerpos_parentescos_eroticas",
           "memorias_espiritualidades_archivos_vivos"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. La danza como práctica de cuerpo y como archivo vivo. Cuerpos y eróticas (c10), memorias y espiritualidades como secundaria (c9)."
+        "nota": "Expediente E15 (2026-12-01). El título promete ciudadanía y el libro la busca en el cuerpo que baila; la dedicatoria a Katherine Dunham habla de «the beauty and citizenship of African Diaspora dance» (hoja 6). C10. C9 secundaria por la transmisión de las danzas rituales y sociales. Un dato que conviene tener a la vista: el prefacio declara un propósito didáctico, «to support teachers and beginning students in their Caribbean dance practice» (hoja 16). No cambia la corriente, pero hace de la obra una candidata natural para las Travesías de «Aprender con el atlas».",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "cuerpos_parentescos_eroticas"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "El título promete ciudadanía y el libro la busca en el cuerpo que baila; la dedicatoria a Katherine Dunham habla de «the beauty and citizenship of African Diaspora dance» (hoja 6). C10. C9 secundaria por la transmisión de las danzas rituales y sociales. Un dato que conviene tener a la vista: el prefacio declara un propósito didáctico, «to support teachers and beginning students in their Caribbean dance practice» (hoja 16). No cambia la corriente, pero hace de la obra una candidata natural para las Travesías de «Aprender con el atlas».",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E15, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -21586,14 +21622,15 @@
         "c4"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E15.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -21637,9 +21674,17 @@
           "cuerpos_parentescos_eroticas",
           "postplantacion_trabajo_desposesion"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. El dancehall como geografía de la performance negra. Cuerpos (c10) y, como secundaria, la economía urbana de la postplantación (c4)."
+        "nota": "Expediente E15 (2026-12-01). El índice ordena el argumento: «One Dancehall from Slave Ship to Ghetto», «Introducing Performance Geography», «A Performance Geography of the City», «Select Citizenry, Select Spatiality» (hoja 5). El cuerpo en escena es el objeto: C10. La línea del barco al gueto sostiene C4 como secundaria: la vida urbana de Kingston leída como continuación de la plantación. La autora advierte que no es un estudio definitivo y que solo deja «signposts for the next traveller on the research route» (hoja 17).",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "cuerpos_parentescos_eroticas"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "El índice ordena el argumento: «One Dancehall from Slave Ship to Ghetto», «Introducing Performance Geography», «A Performance Geography of the City», «Select Citizenry, Select Spatiality» (hoja 5). El cuerpo en escena es el objeto: C10. La línea del barco al gueto sostiene C4 como secundaria: la vida urbana de Kingston leída como continuación de la plantación. La autora advierte que no es un estudio definitivo y que solo deja «signposts for the next traveller on the research route» (hoja 17).",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E15, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -21654,14 +21699,15 @@
         "c10"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E15.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -21718,9 +21764,17 @@
           "memorias_espiritualidades_archivos_vivos",
           "cuerpos_parentescos_eroticas"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Ceremonias de la diáspora como archivos vivos (c9); el trabajo del espíritu pasa por el cuerpo, de ahí la secundaria (c10)."
+        "nota": "Expediente E15 (2026-12-01). «This book is an attempt to understand a spiritual tradition from the outside in», con la premisa de «a distinctive spirituality that can be identified and appreciated in a variety of cultural settings throughout the Americas» (sección page_1). C9 sin duda. La secundaria C10 se apoya en la idea de que el espíritu «se trabaja» en la ceremonia, pero el texto la desarrolla como carisma y comunidad (sección page_127) más que como cuerpo. Es la secundaria más floja del bloque.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "memorias_espiritualidades_archivos_vivos"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "«This book is an attempt to understand a spiritual tradition from the outside in», con la premisa de «a distinctive spirituality that can be identified and appreciated in a variety of cultural settings throughout the Americas» (sección page_1). C9 sin duda. La secundaria C10 se apoya en la idea de que el espíritu «se trabaja» en la ceremonia, pero el texto la desarrolla como carisma y comunidad (sección page_127) más que como cuerpo. Es la secundaria más floja del bloque.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E15, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -22738,14 +22792,15 @@
         "c8"
       ],
       "arquitectura_recorrido": null,
-      "estado_recorrido": "pendiente",
+      "estado_recorrido": "confirmado",
       "procedencia": "siembra nueva",
       "procedencia_verificada": true,
       "proceso": [
         "siembra"
       ],
       "fuente_recorrido": [
-        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente"
+        "Lote S32-2026-11-15: verificación bibliográfica y de citas; clasificación pendiente",
+        "expediente-corrientes-E15.md"
       ],
       "lote_incorporacion": "S32-2026-11-15",
       "anclaje_cartografico": {
@@ -22795,9 +22850,17 @@
           "rutas_diasporas_territorios_acuosos",
           "creolizaciones_traducciones_opacidades"
         ],
-        "nota": "Propuesta editorial de la siembra S32 (2026-11-15), sin dictamen. Lo que organiza el libro es la ruta: el barco como unidad de análisis en movimiento. Rutas (c5), creolización como secundaria (c8)."
+        "nota": "Expediente E15 (2026-12-01). El propio autor elige el barco como forma del libro: «Me he decidido por la imagen de los barcos en movimiento a través de los espacios entre Europa, América, África y el Caribe como símbolo organizador central» (hoja 13), y lo define como «un sistema micropolítico y microcultural vivo y en movimiento». La ruta es la unidad de análisis, no un tema entre otros: C5. La secundaria la da el prefacio, que presenta la obra como «un ensayo sobre el hibridismo ineludible y la mixtura de ideas» contra «las peligrosas obsesiones con la pureza \"racial\"» (hoja 7): C8.",
+        "estado": "resuelta por dictamen",
+        "corriente_confirmada": "rutas_diasporas_territorios_acuosos"
       },
       "revision": {
+        "estado": "confirmada",
+        "fundamento": "El propio autor elige el barco como forma del libro: «Me he decidido por la imagen de los barcos en movimiento a través de los espacios entre Europa, América, África y el Caribe como símbolo organizador central» (hoja 13), y lo define como «un sistema micropolítico y microcultural vivo y en movimiento». La ruta es la unidad de análisis, no un tema entre otros: C5. La secundaria la da el prefacio, que presenta la obra como «un ensayo sobre el hibridismo ineludible y la mixtura de ideas» contra «las peligrosas obsesiones con la pureza \"racial\"» (hoja 7): C8.",
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente E15, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "revision_previa": {
         "estado": "pendiente_revision_con_texto",
         "alcance": "Verificación de metadatos contra el ejemplar y de citas por título catalogado; la clasificación espera expediente tipo E.",
         "responsable": "Preparación asistida del lote S32; clasificación pendiente de adjudicación académica",
@@ -41487,20 +41550,26 @@
     {
       "a": "creolizingcritical",
       "b": "wynterblackmetamorphosis",
-      "tipo": "resonancia",
+      "tipo": "disonancia",
       "estado": "corroborada",
       "friccion": {
         "hay": false
       },
-      "fuente": "Verificada en el texto. Benjamin P. Davis y Kris F. Sealey (eds.), Creolizing Critical Theory, 2024 (PDF, hoja 6): «I close with a brief discussion of culture and critique in Wynter 2 following her work on the unpublished manuscript “Black Metamorphosis: New Natives in a New World».",
+      "fuente": "Verificada en el texto. Benjamin P. Davis y Kris F. Sealey (eds.), Creolizing Critical Theory, 2024 (PDF, hoja 6): «I close with a brief discussion of culture and critique in Wynter 2 following her work on the unpublished manuscript “Black Metamorphosis: New Natives in a New World». En el capítulo 1, «Sylvia Wynter’s Caribbean Critical Theory», Romy Opperman continúa: «I suggest that from the vantage of Wynter 1’s challenging Caribbean Critical Theory, the project of Wynter 2 (that a growing number of us are involved in celebrating and furthering) looks worryingly close to what she called Creole criticism» (capítulo 1, introducción).",
       "id_lote": "S27-R170",
       "lote_incorporacion": "S27-2026-10-03",
       "apoyo": "documentada",
-      "aspecto": "El manuscrito de Wynter como fuente del capítulo 1.",
-      "limite": "Ninguno.",
+      "aspecto": "Opperman lee el proyecto de Black Metamorphosis desde la teoría crítica temprana de Wynter y lo encuentra peligrosamente cerca de la crítica criolla que Wynter rechazaba.",
+      "limite": "La disonancia es de una autora del volumen, no de los editores, y opone dos etapas de la obra de Wynter; no impugna el manuscrito como fuente.",
       "revision_interna": {
-        "responsable": "Preparación asistida del lote S27; clasificación pendiente de adjudicación académica",
-        "fecha": "2026-10-03"
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente D01, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "tipo_previo": "resonancia",
+      "objeto_disonancia": {
+        "texto": "La deriva del proyecto de Black Metamorphosis frente a la crítica que la propia Wynter hizo de la «Creole criticism»: Opperman la lee como una advertencia contra el progreso fácil.",
+        "estado": "establecido",
+        "fecha": "2026-12-01"
       }
     },
     {
@@ -54341,7 +54410,7 @@
       "lote_incorporacion": "S33-2026-11-15",
       "apoyo": "documentada",
       "aspecto": "Jackson registra «Atlántico negro» en su bibliografía.",
-      "limite": "La obra figura en la bibliografía; el pasaje no permite precisar qué uso hace el texto de ella. El texto cita la obra en otra lengua o edición («the black atlantic modernity and double consciousness», normalizado); el corpus la cataloga como «Atlántico negro: modernidad y doble conciencia»: la paginación no es equivalente (criterio del 28-10-2026).",
+      "limite": "La obra figura en la bibliografía; el pasaje no permite precisar qué uso hace el texto de ella. El texto cita la obra en otra lengua o edición («the black atlantic modernity and double consciousness», normalizado); el corpus la cataloga como «Atlántico negro: modernidad y doble conciencia»: la paginación no es equivalente (criterio del 28-10-2026). Tensión por leer (expediente D01-4, 2026-12-01): Jackson expone las objeciones de Brady Smith y Zeleza a The Black Atlantic (hojas 118-119) para desbordar el marco atlántico desde la indigeneidad; falta decidir si las suscribe.",
       "revision_interna": {
         "responsable": "Preparación asistida del lote S33; aspecto de localización, lectura del pasaje pendiente",
         "fecha": "2026-11-15"
@@ -55828,6 +55897,54 @@
         "responsable": "Preparación asistida del lote S33; aspecto de localización, lectura del pasaje pendiente",
         "fecha": "2026-11-15"
       }
+    },
+    {
+      "a": "allenvenceremos",
+      "b": "ortiz",
+      "tipo": "disonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Jafari S. Allen, ¡Venceremos? The Erotics of Black Self-Making in Cuba, 2011 (PDF, hojas 51 y 53). Allen reconoce que «Ortiz includes Africans and their descendants as important constituents of Cuban culture; rather, what is at issue here is the characterization of the quality of that participation» (hoja 51). Frente a la lectura de Coronil, que rescata Cuban Counterpoint como crítica del occidentalismo, advierte que esa operación permite «re-recover the European inheritance of real whiteness» y recuerda que «the civilization that Cubans needed, according to Ortiz, was European» (hoja 53).",
+      "apoyo": "documentada",
+      "objeto_disonancia": {
+        "texto": "El lugar de lo negro en la transculturación: Allen objeta cómo Ortiz caracteriza la participación africana en la cultura cubana y el horizonte europeo de su idea de civilización (hojas 51 y 53).",
+        "estado": "establecido",
+        "fecha": "2026-12-01"
+      },
+      "aspecto": "Allen discute la transculturación orticiana y su recuperación por Coronil: la calidad que Ortiz atribuye a la participación negra.",
+      "limite": "Allen cita Cuban Counterpoint en la edición inglesa de 1995 con la introducción de Coronil; el corpus cataloga el Contrapunteo de 1940: la paginación no es equivalente (criterio del 28-10-2026). La objeción alcanza la lectura de lo negro en Ortiz, no el concepto de transculturación en su conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente D01, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "id_lote": "D01-1",
+      "lote_revision": "D01-2026-12-01"
+    },
+    {
+      "a": "quintero",
+      "b": "creolite",
+      "tipo": "disonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Ángel Quintero Rivera, Cuerpo y cultura: las músicas «mulatas» y la subversión del baile, 2009 (PDF, hoja 82, nota 25). Quintero explica por qué mantiene «mulatería» y no adopta créolité: el término «ha resultado igualmente problemático», y el Éloge de la créolité (1989) de Bernabé, Chamoiseau y Confiant, «manteniendo un paradigma \"racial\"», ha sido «duramente criticado».",
+      "apoyo": "documentada",
+      "objeto_disonancia": {
+        "texto": "El término créolité y su carga racial: Quintero lo descarta frente a «mulatería» (hoja 82, nota 25).",
+        "estado": "establecido",
+        "fecha": "2026-12-01"
+      },
+      "aspecto": "Quintero rechaza el término créolité para nombrar la mezcla caribeña y explica por qué conserva «mulatería».",
+      "limite": "La objeción es terminológica y se apoya en críticos externos (Giraud, Dash); no discute el programa estético del Éloge.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (expediente D01, propuesta asistida)",
+        "fecha": "2026-12-01"
+      },
+      "id_lote": "D01-2",
+      "lote_revision": "D01-2026-12-01"
     }
   ],
   "redirecciones": {
