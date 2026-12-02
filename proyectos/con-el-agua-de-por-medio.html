@@ -30,6 +30,7 @@
 <link rel="stylesheet" href="../css/capa-antirracismo.css?v=20261020">
 <link rel="stylesheet" href="../css/ficha-recorrido.css?v=20261015">
 <link rel="stylesheet" href="../css/leer-vinculo.css?v=20261117">
+<link rel="stylesheet" href="../css/sin-orilla.css?v=20261201">
 <link rel="stylesheet" href="../css/aprender-atlas.css?v=20261117">
 <script type="application/ld+json">
 {
@@ -3347,6 +3348,10 @@ document.addEventListener('keydown', ev=>{
   if(state.focusFen){ setFocusFen(state.focusFen); return; }
 });
 </script>
+<!-- OBRAS SIN ORILLA · 1-dic-2026: van justo después del mapa y no con las capas, para que
+     la primera vista ya tenga las obras en el agua y no salten de la isla al mar un segundo después. -->
+<script src="../data/agua-de-por-medio/sin-orilla.js?v=20261201"></script>
+<script src="../js/sin-orilla.js?v=20261201"></script>
 <!-- CAPAS DE LECTURA · 4-oct-2026: llegan después del mapa.
      «¿Qué Caribe?», la deriva y Antirracismo pesan unos 75 KB comprimidos que antes había que
      descargar y ejecutar antes de poder dibujar la primera obra. Ahora el mapa se pinta primero
@@ -3367,7 +3372,7 @@ window.CAPAS_ATLAS=(function(){
     '../js/ficha-recorrido.js?v=20261015',
     '../js/leer-vinculo.js?v=20261115b',
     '../js/libreta-atlas.js?v=20261115b',
-    '../js/aprender-atlas.js?v=20261115b',
+    '../js/aprender-atlas.js?v=20261201',
     '../js/busqueda-conceptos.js?v=20261015'
   ];
   let pedido=false, listo=false;

@@ -40,7 +40,7 @@
     get fric(){ return RELS.filter(r=>r.friccion&&r.friccion.hay===true).length; },
     get fricEval(){ return RELS.filter(r=>r.friccion&&typeof r.friccion==='object').length; },
     fen:f=>N.filter(o=>(o.f||[]).includes(f)).length,
-    lugaresFen:f=>new Set(N.filter(o=>(o.f||[]).includes(f)).map(o=>o.l)).size,
+    lugaresFen:f=>new Set(N.filter(o=>(o.f||[]).includes(f) && o.l!=='mar').map(o=>o.l)).size, /* «Mar adentro» (obras sin orilla) es de la interfaz, no un lugar */
     lengua:code=>N.filter(o=>{ let s; try{ s=tradCodes(o); }catch(e){ return false; } return code==='sin'? s.size===0 : s.has(code); }).length,
     get version(){ return (ATLAS.meta&&ATLAS.meta.version)||''; },
     get fecha(){ return (ATLAS.meta&&ATLAS.meta.fecha)||''; }
