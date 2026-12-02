@@ -153,6 +153,8 @@ A 1.23.0 el campo `apoyo` está poblado en las 841 relaciones —440 documentada
 
 **Y una revisión que no es opcional.** Antes de asociar resistencia, pertenencia, comunidad, continuidad, origen o intención política con vidas negras, hay que comprobar que las fuentes lo sostienen. Una afinidad o una diferencia formal entre dos obras no autoriza a atribuir ninguna de esas cosas. El inventario de los vínculos del corpus que usan ese vocabulario está en `documentacion/revision-atribucion-vidas-negras-2026-09-22.md`.
 
+**Citar no es coincidir** (regla del 1 de diciembre de 2026, expediente D01). Que una obra cite a otra prueba el contacto, no el sentido del contacto. Una relación que sale de un cruce automático por título no se declara resonancia hasta que alguien lea el pasaje: hasta entonces su `aspecto` es de localización y su `revision_interna` lo dice. Al leerlo, la pregunta es qué hace el texto con la obra citada, y la respuesta puede ser una disonancia. El caso que fijó la regla: `creolizingcritical — wynterblackmetamorphosis` llevaba en su fuente la frase anterior a un juicio crítico sobre *Black Metamorphosis* y había entrado como resonancia.
+
 **Criterio de cierre.** Una relación está lista para permanecer publicada cuando se puede explicar qué conecta o tensiona los dos elementos, localizar las fuentes pertinentes y señalar el alcance de la propia lectura. Quien visita el atlas sigue encontrando resonancias y disonancias en la interfaz de siempre; el registro interno es lo que garantiza que esa experiencia esté sostenida por una investigación revisable.
 
 ## 5. Qué pasa después de entregar un lote
