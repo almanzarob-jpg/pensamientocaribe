@@ -18,14 +18,14 @@
          conActivas:'Capas ({n} encendida)', conActivasP:'Capas ({n} encendidas)',
          qc:'Las definiciones del Caribe, una a una, sobre el mapa.',
          ar:'Casos de antirracismo y reparaciones en los lugares del atlas.',
-         as:'Cuántas relaciones cruzan entre cada par de orillas, y qué estrechos siguen sin sondear.',
+         as:'Dónde conversan las orillas del Caribe y dónde todavía no.',
          dv:'Cómo cambia cada lugar de una definición a otra, de 1945 a 2026.' },
     en:{ capas:'Layers', titulo:'Reading layers', abrirT:'Open the atlas reading layers',
          encendida:'On', apagar:'Turn off', apagarAria:'Turn off the {c} layer',
          conActivas:'Layers ({n} on)', conActivasP:'Layers ({n} on)',
          qc:'The definitions of the Caribbean, one by one, on the map.',
          ar:'Cases of antiracism and reparations in the places of the atlas.',
-         as:'How many relations cross between each pair of shores, and which straits remain unsounded.',
+         as:'Where the Caribbean’s shores talk to each other, and where they still don’t.',
          dv:'How each place shifts from one definition to the next, 1945 to 2026.' }
   };
   const lang=()=> (typeof LANG!=='undefined' && LANG==='en') ? 'en' : 'es';

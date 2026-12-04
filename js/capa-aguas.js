@@ -25,32 +25,34 @@
   const AI={
     es:{ btn:'Aguas sin sondear', btnTitle:'Abrir la capa de aguas sin sondear',
          titulo:'Aguas sin sondear',
-         resumen:(p,z)=>p+' pares de orillas · '+z+(z===1?' sin sondear':' sin sondear'),
+         intro:'Las líneas claras unen orillas cuyas obras dialogan: cuanto más gruesas, más diálogos. El cero en coral marca un tramo de mar que nadie ha cruzado todavía. No es un vacío del Caribe: es una pregunta pendiente.',
+         resumen:(p,z)=>z+(z===1?' tramo sin cruzar':' tramos sin cruzar')+' entre '+p+' pares de orillas',
          como:'Cómo se lee esta capa',
-         comoP:'Cada travesía entre dos orillas lleva el número de relaciones del atlas que la cruzan, como las sondas de una carta náutica. Donde dos orillas con obra suficiente no comparten ninguna relación, el agua queda sin sondear, en coral discontinuo. La orilla de una obra es su lugar de anclaje en el mapa, que el atlas declara anclaje visual y no delimitación del territorio estudiado. Solo cuentan las relaciones entre orillas distintas. Las obras que el atlas deja mar adentro, sin orilla, tampoco cuentan: piensan la región entera y no cruzan de una orilla a otra.',
-         umbral:'Orillas con al menos {n} obras', orilla:'Ver una orilla', todo:'Todo el mar',
+         comoP:'Toca una orilla para ver con quién conversa, cuántas veces, y con quién no. La barra elige qué orillas entran en la cuenta: solo las que tienen bastantes obras, para que un silencio signifique algo. Las obras que piensan el Caribe entero, sin anclarse en una orilla, no se cuentan.',
+         umbral:'Solo orillas con {n} obras o más', orilla:'Ver una orilla', todo:'Todo el mar',
          cerrar:'Cerrar panel', cerrarT:'Cierra el panel y deja la capa encendida',
          desactivar:'Desactivar capa', desactivarT:'Retira las sondas del mapa y restablece la vista del atlas',
-         silTit:'Estrechos sin sondear', silNota:'Ordenados por el tamaño de las dos orillas: arriba, los silencios más inesperados.',
-         ninguno:'Con este umbral no queda ningún estrecho sin sondear.',
-         obras:'obras', internas:'relaciones internas', desde:'Sin sondear desde aquí', hondas:'Aguas más hondas',
-         someras:'Aguas someras (1 o 2)', bajo:'Por debajo del umbral de {n} obras', sinObra:'Lugar del mapa sin ninguna obra',
+         silTit:'Tramos sin cruzar', silNota:'Arriba, los silencios más llamativos: los de orillas con más obras.',
+         ninguno:'Con esta cuenta no queda ningún tramo sin cruzar.',
+         obras:'obras', internas:'diálogos entre sus propias obras', desde:'Sin cruzar desde aquí', hondas:'Con quién más conversa',
+         someras:'Apenas un diálogo o dos', bajo:'Tiene menos de {n} obras: no entra en la cuenta', sinObra:'Lugar del mapa sin ninguna obra',
          verOrilla:'Ver la orilla en el mapa',
-         anuncio:'{p} pares de orillas comparables, {z} sin sondear.', anuncioO:'{o}: {z} estrechos sin sondear.' },
+         anuncio:'{z} tramos sin cruzar entre {p} pares de orillas.', anuncioO:'{o}: {z} tramos sin cruzar.' },
     en:{ btn:'Unsounded waters', btnTitle:'Open the unsounded waters layer',
          titulo:'Unsounded waters',
-         resumen:(p,z)=>p+' pairs of shores · '+z+' unsounded',
+         intro:'Light lines join shores whose works are in dialogue: the thicker the line, the more dialogues. A coral zero marks a stretch of sea no one has crossed yet. It is not an emptiness in the Caribbean: it is a question still open.',
+         resumen:(p,z)=>z+(z===1?' uncrossed stretch':' uncrossed stretches')+' among '+p+' pairs of shores',
          como:'How to read this layer',
-         comoP:'Each passage between two shores carries the number of atlas relations that cross it, like the soundings of a nautical chart. Where two shores with enough works share no relation at all, the water is left unsounded, in dashed coral. A work’s shore is its anchor place on the map, which the atlas declares a visual anchor and not a boundary of the territory studied. Only relations between different shores are counted. Works the atlas leaves in the inner sea, without a shore, are not counted either: they think the region as a whole and do not cross from one shore to another.',
-         umbral:'Shores with at least {n} works', orilla:'Show one shore', todo:'The whole sea',
+         comoP:'Tap a shore to see whom it talks with, how often, and whom it doesn’t. The slider chooses which shores are counted: only those with enough works, so that a silence means something. Works that think the whole Caribbean, without anchoring in one shore, are not counted.',
+         umbral:'Only shores with {n} or more works', orilla:'Show one shore', todo:'The whole sea',
          cerrar:'Close panel', cerrarT:'Closes the panel and leaves the layer on',
          desactivar:'Turn off layer', desactivarT:'Removes the soundings and restores the atlas view',
-         silTit:'Unsounded straits', silNota:'Ranked by the size of both shores: the most unexpected silences come first.',
-         ninguno:'At this threshold no strait is left unsounded.',
-         obras:'works', internas:'internal relations', desde:'Unsounded from here', hondas:'Deepest waters',
-         someras:'Shallow waters (1 or 2)', bajo:'Below the {n}-work threshold', sinObra:'Place on the map with no works',
+         silTit:'Uncrossed stretches', silNota:'The most striking silences come first: those between shores with more works.',
+         ninguno:'With this count, no stretch is left uncrossed.',
+         obras:'works', internas:'dialogues among its own works', desde:'Uncrossed from here', hondas:'Talks most with',
+         someras:'Barely one or two dialogues', bajo:'Fewer than {n} works: not counted', sinObra:'Place on the map with no works',
          verOrilla:'Show the shore on the map',
-         anuncio:'{p} comparable pairs of shores, {z} unsounded.', anuncioO:'{o}: {z} unsounded straits.' }
+         anuncio:'{z} uncrossed stretches among {p} pairs of shores.', anuncioO:'{o}: {z} uncrossed stretches.' }
   };
   const lg=()=> (typeof LANG!=='undefined' && LANG==='en') ? 'en' : 'es';
   const at=k=> AI[lg()][k]!==undefined ? AI[lg()][k] : AI.es[k];
@@ -178,6 +180,7 @@
     const ops=lugares.slice().sort((a,b)=>OBRAS[b]-OBRAS[a]||corto(a).localeCompare(corto(b)));
     document.getElementById('asCab').innerHTML=
       '<h2 class="as-tit">'+esc(at('titulo'))+'</h2>'
+      +'<p class="as-intro">'+esc(at('intro'))+'</p>'
       +'<p class="as-resumen">'+esc(at('resumen')(e.length*(e.length-1)/2,z.length))+'</p>'
       +'<div class="as-acciones">'
         +'<button type="button" class="as-accion" id="asCerrar" title="'+esc(at('cerrarT'))+'">'+esc(at('cerrar'))+'</button>'
