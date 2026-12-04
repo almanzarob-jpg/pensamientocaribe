@@ -41,6 +41,7 @@
   -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 14px);mask-image:linear-gradient(to bottom,transparent 0,#000 14px)}
 
 #panelAguas .as-tit{font-family:var(--ff-display);font-size:25px;line-height:1.15;font-weight:700;color:var(--cream);margin:0 0 4px;letter-spacing:.2px}
+#panelAguas .as-intro{font-family:var(--ff-display);font-size:17.5px;line-height:1.42;color:var(--cream);margin:2px 0 10px;max-width:40ch}
 #panelAguas .as-resumen{font-family:var(--ff-mono);font-size:11px;letter-spacing:.4px;color:var(--gold);margin:0 0 12px}
 #panelAguas .as-acciones{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 #panelAguas .as-accion{background:transparent;border:1px solid var(--line);border-radius:3px;color:var(--gray);cursor:pointer;
@@ -83,6 +84,7 @@
   #panelAguas{position:fixed;left:0;right:0;bottom:0;top:auto;width:100%;max-width:none;height:50vh;
     border-radius:10px 10px 0 0;border-top:1px solid var(--line);box-shadow:0 -10px 30px rgba(0,0,0,.5)}
   #panelAguas .as-tit{font-size:21px}
+  #panelAguas .as-intro{font-size:16px;margin-bottom:8px}
   #panelAguas .as-accion{min-height:38px;padding:8px 12px}
   #panelAguas .as-sel{min-height:40px}
   #panelAguas .as-lista li{padding:8px 0}
