@@ -3,9 +3,9 @@
     "titulo": "Con el agua de por medio",
     "subtitulo": "Atlas para una antropología archipiélica",
     "responsable": "Grupo de Investigación Pensamiento Caribe",
-    "version": "1.49.0",
-    "fecha": "2026-12-02",
-    "nota_version": "1.49.0 · Expediente E18 (02-12-2026): Zapata Olivella, El árbol brujo de la libertad (C9, con C3 y C8), y Jáuregui, Canibalia (C8, con C1), reciben dictamen de corriente. Quedan en cola cuatro obras sin texto.",
+    "version": "1.50.0",
+    "fecha": "2026-12-04",
+    "nota_version": "1.50.0 · Barrido inverso BI01 (04-12-2026): quince relaciones nuevas con dictamen de la dirección académica, halladas al buscar en la Biliografia quién cita a Brathwaite, Wynter y Zapata Olivella, con Gilroy como control. Doce resonancias y tres disonancias con Atlántico negro: Lamming, Fischer y Khan.",
     "registro_interno": {
       "proposito": "Protocolo revisado de resonancia y disonancia (22-09-2026). Las categorías públicas del atlas siguen siendo resonancia y disonancia; este registro es interno y orienta la revisión editorial. El campo apoyo no crea categorías públicas ni cambia la interfaz.",
       "apoyo": {
@@ -56266,6 +56266,304 @@
       },
       "id_lote": "D01-2",
       "lote_revision": "D01-2026-12-01"
+    },
+    {
+      "a": "archipelagicthinking",
+      "b": "brathwaite",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Michelle Stephens y Yolanda Martínez-San Miguel (eds.), Contemporary Archipelagic Thinking: Towards New Comparative Methodologies and Disciplinary Formations, 2020 (EPUB, sección 10): «…new world to make new words and we to overstand how modern ancient is” (50). Brathwaite’s coinage of “overstand” rather than “understand” switches out the prefix in a way analogous to his coinage of “interlapping” rather than “overlapping.” The talk on which History of the Voice is based was given at the 1976 Carifesta in Jamaica (Brathwaite 1984, 49). 26 . On catachresis and notions of multi-island cohesions, see Roberts and Stephens 2017, 30–31. REFERENCES “Archipelago.”…».",
+      "id_lote": "BI01-R01",
+      "lote_incorporacion": "BI01-2026-12-04",
+      "apoyo": "documentada",
+      "aspecto": "La introducción del volumen lee a Brathwaite como teórico de la cohesión entre islas: comenta sus neologismos («overstand», «interlapping») y sitúa History of the Voice en Carifesta 1976.",
+      "limite": "En el EPUB el número es la sección del archivo, no la página; falta precisar el capítulo y su autoría dentro del volumen colectivo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen del barrido inverso BI01, propuesta asistida)",
+        "fecha": "2026-12-04"
+      }
+    },
+    {
+      "a": "brownetropic",
+      "b": "brathwaite",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Kevin Adonis Browne, Tropic Tendencies: Rhetoric, Popular Culture, and the Anglophone Caribbean, 2013 (PDF, hojas 190, 207): «…like Froude. In Froudacity (1889), Thomas systematically refutes Froude’s claims. 13. Thomas, Theory and Practice of Creole Grammar, iv. 14. Rickford, Dimensions of a Creole Continuum, 2. 15. Alleyne, “Caribbean Linguistic Perspectives,” 158. 16. Brathwaite, History of the Voice, 262. 17. Rickford, Dimensions of a Creole Continuum, 3. 18. For more on the Creole Bible Translation Project, see the organization’s website, accessed March 5, 2013, http://jamaicanbible.org. 19. Devon Dick, “God Under…».",
+      "id_lote": "BI01-R02",
+      "lote_incorporacion": "BI01-2026-12-04",
+      "apoyo": "documentada",
+      "aspecto": "Browne cita History of the Voice (p. 262) como autoridad en la discusión sobre el creole como lengua escrita, junto a Rickford y Alleyne.",
+      "limite": "La remisión está en una nota de referencia (nota 16); el texto no la discute en extenso.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen del barrido inverso BI01, propuesta asistida)",
+        "fecha": "2026-12-04"
+      }
+    },
+    {
+      "a": "coopernoises",
+      "b": "brathwaite",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el epígrafe y el cuerpo del texto. Carolyn Cooper, Noises in the Blood: Orality, Gender, and the “Vulgar” Body of Jamaican Popular Culture, 1995 (PDF, hojas 21, 24, 100, 106): «…en it is written, you lose the sound or the noise, and therefore you lose part of the meaning. Which is, again, why I have to have a tape recorder for this presentation. I want you to get the sound of it, rather than the sight of it. Edward Kamau Brathwaite, History of the Voice The linguistic trap (dominance) The oral — the written (the release of inhibitions) Edouard Glissant, Caribbean Discourse 2 Noises in the Blood ‘Well, you know what dey say “uh white man and uh nigger woman is de fr…».",
+      "id_lote": "BI01-R03",
+      "lote_incorporacion": "BI01-2026-12-04",
+      "apoyo": "documentada",
+      "aspecto": "History of the Voice es el epígrafe del capítulo «Noises in the Blood», que da título al libro, y vuelve en el desarrollo (hojas 24, 100 y 106).",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen del barrido inverso BI01, propuesta asistida)",
+        "fecha": "2026-12-04"
+      }
+    },
+    {
+      "a": "hillmandagostinocaribbean",
+      "b": "brathwaite",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Richard S. Hillman y Thomas J. D’Agostino (eds.), Understanding the Contemporary Caribbean, 2009 (PDF, hojas 373, 378): «…aribbean literature, an intensification of links with popular cultural forms. Walcott’s contemporary and peer, Kamau Brathwaite, has incorporated the faster rhythms of calypso as well as the slower Dread beats of reggae into his numerous volumes of poetry. In History of the Voice (1984), Brathwaite has theorized the practice of basing poetry on vernacular speech (including song), suggesting that the fundamental meter of Caribbean speech is dactylic in contrast to the iambic meter of British Engl…».",
+      "id_lote": "BI01-R04",
+      "lote_incorporacion": "BI01-2026-12-04",
+      "apoyo": "documentada",
+      "aspecto": "El capítulo expone la tesis de History of the Voice: la poesía caribeña se funda en el habla vernácula y su metro es dactílico, frente al yámbico inglés.",
+      "limite": "Es un resumen de manual: expone la tesis sin discutirla.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen del barrido inverso BI01, propuesta asistida)",
+        "fecha": "2026-12-04"
+      }
+    },
+    {
+      "a": "kamugishabeyond",
+      "b": "brathwaite",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Aaron Kamugisha, Beyond Coloniality: Citizenship and Freedom in the Caribbean Intellectual Tradition, 2019 (PDF, hojas 90, 171): «…lliams,” 850. This critical turn is due in no small measure to Rohlehr’s development during this time into the leading calypso critic in the postcolonial Caribbean. 176. Rohlehr, “Culture of Williams,” 857. On the term “nation language,” see Kamau Brathwaite, History of the Voice: The Development of Nation Language in Anglophone Caribbean Poetry (London: New Beacon Books, 1984). 177. Rohlehr, “Dilemma of the West Indian Academic,” 393. 178. Rohlehr, “Culture of Williams,” 866. On Lloyd Best’s “d…».",
+      "id_lote": "BI01-R05",
+      "lote_incorporacion": "BI01-2026-12-04",
+      "apoyo": "documentada",
+      "aspecto": "Kamugisha remite a History of the Voice para definir «nation language» en su lectura de Rohlehr.",
+      "limite": "La remisión está en una nota de definición; el texto no la discute en extenso.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen del barrido inverso BI01, propuesta asistida)",
+        "fecha": "2026-12-04"
+      }
+    },
+    {
+      "a": "meeks_postcolonial",
+      "b": "brathwaite",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Brian Meeks, After the Postcolonial Caribbean: Memory, Imagination, Hope, 2022 (EPUB, sección 5): «…Get It On , Tamla, Detroit, 1973. 30 The Wailers, Catch a Fire , Island and Tuff Gong, April 1973; and The Wailers, Burnin’ , Island and Tuff Gong, October 1973. 31 Meeks, Coup Clock Clicks , 44. 32 See, for instance, Edward Kamau Brathwaite, History of the Voice: The Development of Nation Language in Anglo-Caribbean Poetry , New Beacon, London, 1984; Velma Pollard, Dread Talk: The Language of Rastafari , Canoe, Kingston, 1994; Hubert Devonish, Language and Liberation , Karia,…».",
+      "id_lote": "BI01-R06",
+      "lote_incorporacion": "BI01-2026-12-04",
+      "apoyo": "documentada",
+      "aspecto": "Meeks remite a History of the Voice, con Pollard y Devonish, al tratar el lenguaje del reggae y de Rastafari.",
+      "limite": "Remisión de tipo «see, for instance» en una nota; en el EPUB el número es la sección del archivo, no la página.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen del barrido inverso BI01, propuesta asistida)",
+        "fecha": "2026-12-04"
+      }
+    },
+    {
+      "a": "deloughrey",
+      "b": "brathwaitearchipelago",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Elizabeth M. DeLoughrey, Allegories of the Anthropocene, 2019 (PDF, hoja 225): «…s in the Caribbean, ed. Orde Coombs [New York: Anchor-Doubleday, 1974], 1–27), and Edward Baugh’s “The West Indian Writer and His Quarrel with History” was published shortly after (Tapia, February 20, 1977, 6–7; February 27, 1977, 6–7, 11). Kamau Brathwaite, “Caribbean Man in Space and Time” Savacou, no. 2 (September 1974): 4. Wynter, “Novel and History,” 99. Wilson Harris, History, Fable, and Myth in the Caribbean and Guianas (Georgetown: National History and Arts Council, 1970), 17. Higman has traced a “…».",
+      "id_lote": "BI01-R07",
+      "lote_incorporacion": "BI01-2026-12-04",
+      "apoyo": "documentada",
+      "aspecto": "DeLoughrey cita «Caribbean Man in Space and Time» con página, junto a Wynter y Wilson Harris, en la genealogía de la historiografía caribeña de los setenta.",
+      "limite": "La remisión está en una nota de referencia; el texto no la discute en extenso.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen del barrido inverso BI01, propuesta asistida)",
+        "fecha": "2026-12-04"
+      }
+    },
+    {
+      "a": "scottirreparable",
+      "b": "brathwaitearchipelago",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. David Scott, Irreparable Evil: An Essay in Moral and Reparatory History, 2024 (PDF, hoja 374): «…1968): 57–59; and Ann Walmsley’s study, The Caribbean Artists Movement, 1966–1972: A Literary and Cultural History (London: New Beacon, 1992). Brathwaite, “Jamaican Slave Society,” 332. Brathwaite, “Jamaican Slave Society,” 333. See Edward Kamau Brathwaite, “Caribbean Man in Space and Time,” Savacou, nos. 11–12 (September 1975): 5–6. Goveia and Brathwaite were quite close. In the second issue of Savacou, she offers her disagreement with M. G. Smith’s pluralism in much the same 364 86. 87. 88. 89. 90.…».",
+      "id_lote": "BI01-R08",
+      "lote_incorporacion": "BI01-2026-12-04",
+      "apoyo": "documentada",
+      "aspecto": "Scott cita el ensayo (pp. 5–6) al reconstruir la cercanía intelectual entre Goveia y Brathwaite y su discusión con el pluralismo de M. G. Smith.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen del barrido inverso BI01, propuesta asistida)",
+        "fecha": "2026-12-04"
+      }
+    },
+    {
+      "a": "ferdinand",
+      "b": "wynterblackmetamorphosis",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Malcom Ferdinand, Une écologie décoloniale, 2019 (EPUB, sección 25): «…er, le Nègre Marron métamorphosé se découvre un corps capable de voler. De l’esclavage aux dominations et racismes contemporains, une même émancipation métamorphique anime les luttes protéiformes des Noirs de l’Atlantique, comme en témoigne Sylvia Wynter dans Black Metamorphosis 393 . Échapper à l’esclavage permet de retrouver une liberté de culte et de culture. Loin de la plantation et de son unique christianisme imposé, les Marrons explorent et pratiquent des cultes recomposés d’A…».",
+      "id_lote": "BI01-R09",
+      "lote_incorporacion": "BI01-2026-12-04",
+      "apoyo": "documentada",
+      "aspecto": "Ferdinand convoca Black Metamorphosis para leer la metamorfosis cimarrona como una emancipación que llega hasta los racismos contemporáneos (nota 393).",
+      "limite": "En el EPUB el número es la sección del archivo, no la página.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen del barrido inverso BI01, propuesta asistida)",
+        "fecha": "2026-12-04"
+      }
+    },
+    {
+      "a": "huttonlewis",
+      "b": "wynterblackmetamorphosis",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Clinton A. Hutton, Maziki Thame y Jermaine McCalpin (eds.), Caribbean Reasonings: Rupert Lewis and the Black Intellectual Tradition, 2018 (PDF, hoja 111): «…mining her work. Papers from the conference were published in 2006. 17. I would argue that this preoccupation about how the African slave became a ‘native’ dominates Wynter’s work right up until the 1970s and is best seen in her unpublished three volume work, Black Metamorphosis, initially written for the Institute of the Black World. 18. Sylvia Wynter, ‘Jonkonnu in Jamaica: Towards the Interpretation of Folk Dance and Cultural Process,’ Jamaica Journal 4, no. 2:3. 19. “The Dialectic of Defeat:…».",
+      "id_lote": "BI01-R10",
+      "lote_incorporacion": "BI01-2026-12-04",
+      "apoyo": "documentada",
+      "aspecto": "La nota sostiene que la pregunta por cómo el esclavo africano se volvió «nativo» domina la obra de Wynter hasta los setenta y que se ve mejor en Black Metamorphosis.",
+      "limite": "Volumen colectivo: falta precisar el capítulo y su autoría.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen del barrido inverso BI01, propuesta asistida)",
+        "fecha": "2026-12-04"
+      }
+    },
+    {
+      "a": "bogueslammingreader",
+      "b": "gilroyatlantico",
+      "tipo": "disonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto (entrevista). Anthony Bogues (ed.), The George Lamming Reader: The Aesthetics of Decolonisation, 2011 (PDF, hoja 320): «…I’m wondering if you would be comfortable with something that would push the Caribbean towards an Oceanic framework, to open up the region in ways that you’ve kind of suggested. GL: My answer is no to that. There’s a man called Paul Gilroy, who has written a book called The Black Atlantic. But The Black Atlantic is the equivalent, instead of staying within your region and so on, the Atlantic now becomes the arena. But the point is that my folks don’t live in the sea, my folks are on land.…».",
+      "id_lote": "BI01-R11",
+      "lote_incorporacion": "BI01-2026-12-04",
+      "apoyo": "documentada",
+      "aspecto": "Lamming rechaza el marco oceánico para pensar el Caribe y nombra a Gilroy: «my folks don’t live in the sea, my folks are on land».",
+      "limite": "Es una respuesta oral recogida en el Reader (p. 282 impresa), no un ensayo; la objeción es breve. El texto cita la obra en otra lengua o edición («The Black Atlantic: Modernity and Double Consciousness»); el corpus la cataloga como «Atlántico negro: modernidad y doble conciencia»: la paginación no es equivalente (criterio del 28-10-2026).",
+      "objeto_disonancia": {
+        "texto": "El Atlántico como arena del pensamiento caribeño: Lamming opone la tierra al mar de Gilroy (hoja 320, p. 282).",
+        "estado": "establecido",
+        "fecha": "2026-12-04"
+      },
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen del barrido inverso BI01, propuesta asistida)",
+        "fecha": "2026-12-04"
+      }
+    },
+    {
+      "a": "brownreaper",
+      "b": "gilroyatlantico",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Vincent Brown, The Reaper's Garden: Death and Power in the World of Atlantic Slavery, 2008 (PDF, hoja 347): «…th and the American Civil War (New York, 2008); Karla F. C. Holloway, Passed On: African American Mourning Stories, a Memorial (Durham, 2002); Kath Weston, Famulies We Choose: Lesbians, Gays, Kinship (New York, 1991). Notes to Pages 258-261 . Paul Gilroy, Black Atlantic: Modernity and Double Consciousness (Cambridge, Mass., 1993); Michael Saler, “Modernity and Enchantment: A His- toriographic Review,” American Historical Review 111, no. 3 (June 2006): 692-716. . Michel-Rolph Trouillo…».",
+      "id_lote": "BI01-R12",
+      "lote_incorporacion": "BI01-2026-12-04",
+      "apoyo": "documentada",
+      "aspecto": "Brown remite a The Black Atlantic al situar su lectura de la muerte en la esclavitud jamaicana en la conversación sobre modernidad negra (notas a las pp. 258–261).",
+      "limite": "La remisión está en una nota de referencia; el texto no la discute en extenso. El texto cita la obra en otra lengua o edición («The Black Atlantic: Modernity and Double Consciousness»); el corpus la cataloga como «Atlántico negro: modernidad y doble conciencia»: la paginación no es equivalente (criterio del 28-10-2026).",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen del barrido inverso BI01, propuesta asistida)",
+        "fecha": "2026-12-04"
+      }
+    },
+    {
+      "a": "deckmanfeminist",
+      "b": "gilroyatlantico",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Joshua R. Deckman, Feminist Spiritualities: Conjuring Resistance in the Afro-Caribbean and Its Diasporas, 2023 (PDF, hoja 164): «…147 not just in the Caribbean. Thus, creolization will be understood as a diasporic concept that encapsulates the process or the processes of cultural, spiritual, and linguistic fusion (smooth and violent) that characterize African diaspora histories. In The Black Atlantic, Paul Gilroy addresses the difficulty in theorizing creolization against a discourse of cultural nationalism and ethnic purity: “From the viewpoint of ethnic absolutism, this [theorizing of creolization] would be a lita…».",
+      "id_lote": "BI01-R13",
+      "lote_incorporacion": "BI01-2026-12-04",
+      "apoyo": "documentada",
+      "aspecto": "Deckman cita a Gilroy textualmente para pensar la criollización como concepto diaspórico frente al absolutismo étnico.",
+      "limite": "El texto cita la obra en otra lengua o edición («The Black Atlantic: Modernity and Double Consciousness»); el corpus la cataloga como «Atlántico negro: modernidad y doble conciencia»: la paginación no es equivalente (criterio del 28-10-2026).",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen del barrido inverso BI01, propuesta asistida)",
+        "fecha": "2026-12-04"
+      }
+    },
+    {
+      "a": "fischer",
+      "b": "gilroyatlantico",
+      "tipo": "disonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Sibylle Fischer, Modernity Disavowed: Haiti and the Cultures of Slavery in the Age of Revolution, 2004 (PDF, hojas 50, 51, 311, 317): «…describes well what we will see later in Cuba, Haiti, and the Dominican Republic, even though non-Anglophone areas of the black Atlantic are only nominally included in his study. Yet there is an odd silence in Gilroy’s Black Atlantic when it comes to the events that are at the core of the history of the black Atlantic. And this, I think, is no coincidence. The central move in Gilroy’s strategy for uncovering a modern, contestatory black Atlantic is a shift from history to memory.…».",
+      "id_lote": "BI01-R14",
+      "lote_incorporacion": "BI01-2026-12-04",
+      "apoyo": "documentada",
+      "aspecto": "Fischer reconoce la revisión de la modernidad que hace Gilroy y señala su «odd silence» sobre la Revolución haitiana y la inclusión solo nominal de las áreas no anglófonas.",
+      "limite": "Vuelve sobre Gilroy en las hojas 311 y 317. El texto cita la obra en otra lengua o edición («The Black Atlantic: Modernity and Double Consciousness»); el corpus la cataloga como «Atlántico negro: modernidad y doble conciencia»: la paginación no es equivalente (criterio del 28-10-2026).",
+      "objeto_disonancia": {
+        "texto": "El lugar de Haití y del Caribe no anglófono en el Atlántico negro: Fischer señala un silencio sobre la Revolución haitiana (hojas 50–51, pp. 34–35).",
+        "estado": "establecido",
+        "fecha": "2026-12-04"
+      },
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen del barrido inverso BI01, propuesta asistida)",
+        "fecha": "2026-12-04"
+      }
+    },
+    {
+      "a": "khanmecca",
+      "b": "gilroyatlantico",
+      "tipo": "disonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Aliyah Khan, Far from Mecca: Globalizing the Muslim Caribbean, 2020 (PDF, hoja 49): «…an articulation of modernity that places the slave trade as the beginning of history for the African diaspora in the Americas. Colin Dayan, citing African Islam, critiques the way in which, in Paul Gilroy’s seminal work on the Middle Passage that articulates the tropes of the Black Atlantic, Black Modernity, and the slave ship as chronotope, “the slave experience becomes an icon for modernity; and in a strangely magical way, the Middle Passage becomes a metaphor, anchored somewhere in a vanishing history.” That pre-Middle Passage history is not lost to the mists of time…».",
+      "id_lote": "BI01-R15",
+      "lote_incorporacion": "BI01-2026-12-04",
+      "apoyo": "documentada",
+      "aspecto": "Khan hace suya la crítica de Colin Dayan al Middle Passage como metáfora en Gilroy y la usa para sostener que la historia musulmana africana anterior a la trata no está perdida.",
+      "limite": "La crítica a Gilroy es de Colin Dayan; Khan la cita y la usa como premisa de su propio argumento. El texto cita la obra en otra lengua o edición («The Black Atlantic: Modernity and Double Consciousness»); el corpus la cataloga como «Atlántico negro: modernidad y doble conciencia»: la paginación no es equivalente (criterio del 28-10-2026).",
+      "objeto_disonancia": {
+        "texto": "La trata como comienzo de la historia diaspórica: Khan, con Dayan, objeta que Gilroy convierta el Middle Passage en metáfora (hoja 49).",
+        "estado": "establecido",
+        "fecha": "2026-12-04"
+      },
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen del barrido inverso BI01, propuesta asistida)",
+        "fecha": "2026-12-04"
+      }
     }
   ],
   "redirecciones": {
