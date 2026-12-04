@@ -8,7 +8,7 @@
    hay alguna activa. Se carga después de las tres capas. */
 (function(){
   const controls=document.querySelector('header .controls');
-  const ids=[['qc','caribesBtn'],['ar','antirracismoBtn'],['dv','derivaBtn']];
+  const ids=[['qc','caribesBtn'],['ar','antirracismoBtn'],['as','aguasBtn'],['dv','derivaBtn']];
   const presentes=ids.filter(([,id])=>document.getElementById(id));
   if(!controls || !presentes.length) return;
 
@@ -18,12 +18,14 @@
          conActivas:'Capas ({n} encendida)', conActivasP:'Capas ({n} encendidas)',
          qc:'Las definiciones del Caribe, una a una, sobre el mapa.',
          ar:'Casos de antirracismo y reparaciones en los lugares del atlas.',
+         as:'Cuántas relaciones cruzan entre cada par de orillas, y qué estrechos siguen sin sondear.',
          dv:'Cómo cambia cada lugar de una definición a otra, de 1945 a 2026.' },
     en:{ capas:'Layers', titulo:'Reading layers', abrirT:'Open the atlas reading layers',
          encendida:'On', apagar:'Turn off', apagarAria:'Turn off the {c} layer',
          conActivas:'Layers ({n} on)', conActivasP:'Layers ({n} on)',
          qc:'The definitions of the Caribbean, one by one, on the map.',
          ar:'Cases of antiracism and reparations in the places of the atlas.',
+         as:'How many relations cross between each pair of shores, and which straits remain unsounded.',
          dv:'How each place shifts from one definition to the next, 1945 to 2026.' }
   };
   const lang=()=> (typeof LANG!=='undefined' && LANG==='en') ? 'en' : 'es';
@@ -53,11 +55,13 @@
   const activa={
     qc:()=> !!(window.QC_ESTADO && window.QC_ESTADO.def) && !activa.dv(),
     ar:()=> !!(window.AR_ESTADO && window.AR_ESTADO.activa),
+    as:()=> !!(window.AS_ESTADO && window.AS_ESTADO.activa),
     dv:()=> !!(window.DV_ESTADO && window.DV_ESTADO.D && window.DV_ESTADO.D.abierta)
   };
   const apagar={
     qc:()=>{ if(window.QC_API) window.QC_API.quitar(); },
     ar:()=>{ if(window.AR_API) window.AR_API.desactivar(); },
+    as:()=>{ if(window.AS_API) window.AS_API.desactivar(); },
     dv:()=>{ const b=document.getElementById('derivaBtn'); if(b && activa.dv()) b.click(); }
   };
 

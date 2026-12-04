@@ -1,0 +1,89 @@
+/* ==========================================================================
+   Aguas sin sondear · estilos de la capa
+   Prefijo as-, y todo el panel bajo #panelAguas. Ningún color nuevo salvo el
+   oro apagado de las orillas por debajo del umbral (#7d6634), que es el mismo
+   oro del atlas a media luz: las travesías usan --corr, los silencios
+   --corr-diso, las orillas --gold, la orilla elegida --orange.
+   ========================================================================== */
+
+/* ---------------- capa sobre el mapa ---------------- */
+#stage.as-activa .node,#stage.as-activa .edge,#stage.as-activa .trama,#stage.as-activa .hilos{
+  opacity:.14;transition:opacity var(--mov-medio,.25s) var(--curva-llegada,cubic-bezier(.16,1,.3,1))}
+#stage.as-activa .node{pointer-events:none}
+
+.as-ruta{fill:none;stroke:var(--corr,#bcdcec);stroke-opacity:.30;stroke-linecap:round;vector-effect:non-scaling-stroke;pointer-events:none}
+.as-ruta.viva{stroke-opacity:.72}
+.as-muda{fill:none;stroke:var(--corr-diso,#ff9e94);stroke-opacity:.85;stroke-width:1.5;stroke-dasharray:5 5;
+  stroke-linecap:round;vector-effect:non-scaling-stroke;pointer-events:none}
+.as-sonda{fill:var(--cream,#f2ead8);font-family:var(--ff-display);font-weight:600;font-style:italic;text-anchor:middle;
+  font-variant-numeric:lining-nums;paint-order:stroke;stroke:var(--bg-deep,#050604);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+.as-sonda.as-cero{fill:var(--corr-diso,#ff9e94);font-family:var(--ff-body);font-style:normal;font-weight:600}
+
+.as-orilla{cursor:pointer}
+.as-orilla:focus{outline:none}
+.as-orilla .as-pt{fill:#7d6634;stroke:var(--bg-deep,#050604);stroke-width:1;vector-effect:non-scaling-stroke;
+  transition:fill var(--mov-rapido,.15s) var(--curva-llegada,cubic-bezier(.16,1,.3,1))}
+.as-orilla.eleg .as-pt{fill:var(--gold,#c9a24d)}
+.as-orilla:hover .as-pt,.as-orilla:focus-visible .as-pt{stroke:var(--cream,#f2ead8);stroke-width:1.4}
+.as-orilla.viva .as-pt{fill:var(--orange,#f07a16);stroke:var(--cream,#f2ead8);stroke-width:1.4}
+.as-orilla .as-pt-vacio{fill:none;stroke:#7d6634;stroke-width:1.2;stroke-dasharray:2 2;vector-effect:non-scaling-stroke}
+.as-orilla .as-rot{fill:var(--cream,#f2ead8);font-family:var(--ff-body);font-weight:500;letter-spacing:.2px;
+  paint-order:stroke;stroke:var(--bg-deep,#050604);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+.as-orilla.vacia .as-rot{fill:var(--gray,#9a9686);font-style:italic}
+.as-orilla.viva .as-rot{fill:var(--orange,#f07a16);font-weight:600}
+
+/* ---------------- panel ---------------- */
+#panelAguas{width:clamp(380px,32vw,440px);max-width:calc(100vw - 32px);display:flex;flex-direction:column;overflow:hidden}
+/* Igual que en Antirracismo: el display:flex de id le gana a [hidden]. */
+#panelAguas[hidden]{display:none}
+#panelAguas .as-cab{flex:0 0 auto;padding-bottom:12px;border-bottom:1px solid var(--line)}
+#panelAguas .as-cuerpo{flex:1 1 auto;min-height:0;overflow-y:auto;padding-top:12px;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 14px);mask-image:linear-gradient(to bottom,transparent 0,#000 14px)}
+
+#panelAguas .as-tit{font-family:var(--ff-display);font-size:25px;line-height:1.15;font-weight:700;color:var(--cream);margin:0 0 4px;letter-spacing:.2px}
+#panelAguas .as-resumen{font-family:var(--ff-mono);font-size:11px;letter-spacing:.4px;color:var(--gold);margin:0 0 12px}
+#panelAguas .as-acciones{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+#panelAguas .as-accion{background:transparent;border:1px solid var(--line);border-radius:3px;color:var(--gray);cursor:pointer;
+  font-family:var(--ff-body);font-size:12px;padding:5px 10px;transition:var(--mov-rapido,.15s) var(--curva-llegada,cubic-bezier(.16,1,.3,1))}
+#panelAguas .as-accion:hover{color:var(--cream);border-color:var(--gold-d)}
+#panelAguas .as-accion-off{border-style:dashed}
+#panelAguas .as-accion-off:hover{border-color:var(--red)}
+
+#panelAguas .as-como{margin-bottom:12px}
+#panelAguas .as-como summary{cursor:pointer;font-family:var(--ff-body);font-size:12.5px;color:var(--gold);padding:4px 0;
+  list-style:none;display:flex;align-items:center;gap:6px}
+#panelAguas .as-como summary::-webkit-details-marker{display:none}
+#panelAguas .as-como summary::before{content:"＋";font-family:var(--ff-mono);font-size:11px;color:var(--gold-d)}
+#panelAguas .as-como[open] summary::before{content:"－"}
+#panelAguas .as-como summary:hover{color:var(--cream)}
+#panelAguas .as-como p{margin:4px 0 0;font-size:14px;line-height:1.62;color:var(--gray);max-width:46ch}
+
+#panelAguas .as-lbl{display:block;font-family:var(--ff-mono);font-size:10.5px;letter-spacing:.7px;text-transform:uppercase;color:var(--gold-d);margin:8px 0 5px}
+#panelAguas .as-umbral{width:100%;accent-color:var(--gold);margin:0 0 4px}
+#panelAguas .as-sel{width:100%;background:var(--bg-deep);border:1px solid var(--line);border-radius:3px;color:var(--cream);
+  font-family:var(--ff-body);font-size:14px;padding:7px 9px}
+#panelAguas .as-sel:focus-visible,#panelAguas .as-umbral:focus-visible{outline:1px solid var(--gold);outline-offset:2px}
+
+#panelAguas .as-cuerpo h3{font-family:var(--ff-mono);font-size:11px;letter-spacing:.9px;text-transform:uppercase;color:var(--corr-diso);margin:0 0 6px}
+#panelAguas .as-cuerpo h3.as-orilla{font-family:var(--ff-display);font-size:22px;letter-spacing:.2px;text-transform:none;color:var(--orange);font-weight:700}
+#panelAguas .as-cuerpo h4{font-family:var(--ff-mono);font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;color:var(--gray);
+  margin:16px 0 6px;padding-bottom:5px;border-bottom:1px solid var(--line)}
+#panelAguas .as-nota{margin:0 0 10px;font-size:13.5px;line-height:1.55;color:var(--gray);max-width:46ch}
+#panelAguas .as-lista{list-style:none;margin:0;padding:0}
+#panelAguas .as-lista li{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:5px 0;
+  border-bottom:1px dotted rgba(245,237,221,.09);font-family:var(--ff-display);font-size:17px;color:var(--cream)}
+#panelAguas .as-lista li b{font-family:var(--ff-body);font-size:13px;font-weight:600;color:var(--corr);font-variant-numeric:tabular-nums lining-nums}
+#panelAguas .as-lista li.z b{color:var(--corr-diso)}
+#panelAguas .as-ir{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left;
+  text-decoration:underline;text-decoration-color:rgba(201,162,77,.35);text-underline-offset:3px}
+#panelAguas .as-ir:hover,#panelAguas .as-ir:focus-visible{color:var(--gold);text-decoration-color:var(--gold);outline:none}
+
+/* ---------------- teléfono: hoja inferior ---------------- */
+@media (max-width:780px){
+  #panelAguas{position:fixed;left:0;right:0;bottom:0;top:auto;width:100%;max-width:none;height:50vh;
+    border-radius:10px 10px 0 0;border-top:1px solid var(--line);box-shadow:0 -10px 30px rgba(0,0,0,.5)}
+  #panelAguas .as-tit{font-size:21px}
+  #panelAguas .as-accion{min-height:38px;padding:8px 12px}
+  #panelAguas .as-sel{min-height:40px}
+  #panelAguas .as-lista li{padding:8px 0}
+}
