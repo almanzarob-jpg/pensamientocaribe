@@ -3,9 +3,9 @@
     "titulo": "Con el agua de por medio",
     "subtitulo": "Atlas para una antropología archipiélica",
     "responsable": "Grupo de Investigación Pensamiento Caribe",
-    "version": "1.51.1",
+    "version": "1.52.0",
     "fecha": "2026-12-06",
-    "nota_version": "1.51.1 · Localizadores del lote FP01 (06-12-2026): 43 relaciones que remiten a The Development of Creole Society, Contradictory Omens o «Unsettling the Coloniality» citaban la hoja del ejemplar digital y ahora indican también la página impresa, que es la que ve el lector. Sin cambios en obras ni relaciones. 1.51.0 · Fichas pendientes FP01 (06-12-2026): cuatro obras nuevas con dictamen de la dirección académica, que ponen en el atlas el debate entre sociedad criolla y sociedad plural: The Development of Creole Society in Jamaica y Contradictory Omens, de Kamau Brathwaite; «Unsettling the Coloniality of Being/Power/Truth/Freedom», de Sylvia Wynter, y «Pluralismo, raza y clase en la sociedad caribeña», de Stuart Hall. Setenta y cinco relaciones con pasaje, cuatro de ellas disonancias: Brathwaite contra M. G. Smith en 1971 y en 1974, Brathwaite contra Patterson y Hall contra Smith. Cuarenta y siete citas que solo aparecen en bibliografías quedan aplazadas.",
+    "nota_version": "1.52.0 · Ficha pendiente FP02 (06-12-2026): entra El negro en Costa Rica (1972), de Carlos Meléndez Chaverri y Quince Duncan, el primer libro sobre la comunidad antillana de Limón escrito desde Costa Rica, con 6 relaciones con pasaje. Dos son disonancias: Bourgois discute la imagen de los trabajadores antillanos como dóciles y Harpelle el papel que el libro da a Figueres en 1948. Queda aplazada una relación que solo consta en una bibliografía (Chambers). 1.51.1 · Localizadores del lote FP01 (06-12-2026): 43 relaciones que remiten a The Development of Creole Society, Contradictory Omens o «Unsettling the Coloniality» citaban la hoja del ejemplar digital y ahora indican también la página impresa, que es la que ve el lector. Sin cambios en obras ni relaciones. 1.51.0 · Fichas pendientes FP01 (06-12-2026): cuatro obras nuevas con dictamen de la dirección académica, que ponen en el atlas el debate entre sociedad criolla y sociedad plural: The Development of Creole Society in Jamaica y Contradictory Omens, de Kamau Brathwaite; «Unsettling the Coloniality of Being/Power/Truth/Freedom», de Sylvia Wynter, y «Pluralismo, raza y clase en la sociedad caribeña», de Stuart Hall. Setenta y cinco relaciones con pasaje, cuatro de ellas disonancias: Brathwaite contra M. G. Smith en 1971 y en 1974, Brathwaite contra Patterson y Hall contra Smith. Cuarenta y siete citas que solo aparecen en bibliografías quedan aplazadas.",
     "registro_interno": {
       "proposito": "Protocolo revisado de resonancia y disonancia (22-09-2026). Las categorías públicas del atlas siguen siendo resonancia y disonancia; este registro es interno y orienta la revisión editorial. El campo apoyo no crea categorías públicas ni cambia la interfaz.",
       "apoyo": {
@@ -24704,6 +24704,88 @@
         "fecha": "2026-12-06"
       },
       "nota_bibliografica": "Rob lo incorporó a la Biliografia el 6-dic-2026 dentro de la compilación Discurso y poder. La edición original es de 1977; la traducción de la UNESCO, de 1978."
+    },
+    {
+      "k": "obra",
+      "arquitectura_recorrido": null,
+      "estado_recorrido": "confirmado",
+      "procedencia": "siembra nueva",
+      "procedencia_verificada": true,
+      "proceso": [
+        "siembra"
+      ],
+      "fuente_recorrido": [
+        "Lote FP02-2026-12-06: fichas pendientes del barrido inverso",
+        "expediente-FP02.md"
+      ],
+      "lote_incorporacion": "FP02-2026-12-06",
+      "id": "melendezduncannegro",
+      "t": "El negro en Costa Rica",
+      "a": "Carlos Meléndez Chaverri y Quince Duncan",
+      "y": "1972",
+      "y0": 1972,
+      "f": [
+        "capitalismo_racial",
+        "colonialidad",
+        "memoria"
+      ],
+      "l": "costarica",
+      "tr": "hispano (Costa Rica)",
+      "ap": "El primer libro que se propuso, en palabras de sus autores, una comprensión del negro en Costa Rica. Lo escribieron un historiador del Valle Central y un escritor afrocostarricense criado en Limón para el centenario del primer barco de Kingston a Limón (1872), y distingue dos oleadas: los africanos esclavizados de la Colonia, absorbidos en el mestizaje, y los antillanos que llegaron para el ferrocarril y la bananera. Duncan narra la segunda desde dentro: la lengua criolla, la escuela en inglés, las logias, Garvey, la tradición oral de Anansi y el tardío reconocimiento de 1948. Es el texto fundador del campo y, por eso mismo, el que la historiografía posterior discute: Bourgois le reprocha el mito de la docilidad, Harpelle el papel que le da a Figueres, Putnam la Limón respetable que deja fuera a las mujeres de la calle.",
+      "recorrido": "c5",
+      "recorridos_sec": [
+        "c2",
+        "c4"
+      ],
+      "ed": "Editorial Costa Rica",
+      "edicion_consultada": "7.ª edición, Editorial Costa Rica, San José, 2013, con prólogo de Quince Duncan y ensayos añadidos después de 1972; ISBN 978-9968-684-19-4. Edición electrónica, sin paginación impresa.",
+      "isbn": "9789968684194",
+      "lenguas_publicacion": [
+        "español"
+      ],
+      "operaciones": [
+        "reconstruir un archivo",
+        "seguir una ruta",
+        "preservar una memoria"
+      ],
+      "orillas": [
+        {
+          "lugar": "costarica",
+          "funcion": "territorio estudiado"
+        },
+        {
+          "lugar": "jamaica",
+          "funcion": "espacio diaspórico"
+        }
+      ],
+      "anclaje_cartografico": {
+        "funcion": "anclaje visual, no delimitación del territorio estudiado",
+        "fundamento": "Anclaje en Limón, puerto de llegada de la inmigración jamaicana y centro de la segunda parte del libro; la primera parte trata de la Costa Rica colonial."
+      },
+      "propuesta_clasificacion": {
+        "estado": "resuelta por dictamen",
+        "corrientes_candidatas": [
+          "rutas_diasporas_territorios_acuosos",
+          "trata_esclavizacion_plantacion",
+          "postplantacion_trabajo_desposesion"
+        ],
+        "nota": "Expediente FP02 (6-dic-2026). El eje del libro es la ruta Kingston–Limón y la comunidad que formó (C5). La primera parte, de Meléndez, trata de la esclavitud colonial (C2), y la inmigración se explica por el ferrocarril y la bananera (C4). Propongo C5 como principal, C2 y C4 como secundarias.",
+        "corriente_confirmada": "rutas_diasporas_territorios_acuosos"
+      },
+      "revision_previa": {
+        "estado": "pendiente_revision_con_texto",
+        "alcance": "Lectura focal: palabras a la primera edición (1972), prólogo a la 7.ª edición (2013), capítulos I («El negro en Costa Rica durante la Colonia»), II («Aspectos sobre la inmigración jamaicana») y III («El negro antillano: inmigración y presencia»), índice de la antología. Barrido de los títulos del corpus en todo el texto. La edición electrónica no conserva páginas: los otros libros lo citan por las páginas de 1972, 1981 y 1989.",
+        "responsable": "Preparación asistida del lote FP02; pendiente de dictamen de la dirección académica",
+        "fecha": "2026-12-06",
+        "fundamento": "Las palabras a la primera edición (20 de octubre de 1972) declaran el propósito y las dos oleadas; el capítulo II documenta la llegada de 1872 y la vida del ferrocarril; el capítulo III, de Duncan, narra la comunidad antillana hasta 1972."
+      },
+      "nota_bibliografica": "Ejemplar en la Biliografia de Rob (edición electrónica de la 7.ª edición). Primera edición: Editorial Costa Rica, 1972.",
+      "revision": {
+        "estado": "confirmada",
+        "fundamento": "Las palabras a la primera edición (20 de octubre de 1972) declaran el propósito y las dos oleadas; el capítulo II documenta la llegada de 1872 y la vida del ferrocarril; el capítulo III, de Duncan, narra la comunidad antillana hasta 1972.",
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
     }
   ],
   "relaciones": [
@@ -58336,6 +58418,136 @@
       "limite": "La relación la establece el editor del volumen, no Hall. El texto cita el ensayo en inglés (1978); la edición consultada es la española.",
       "revision_interna": {
         "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "bourgoisethnicity",
+      "b": "melendezduncannegro",
+      "tipo": "disonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": true,
+        "clase": "crítica explícita",
+        "argumento": "Bourgois cita la frase de la pasividad (Meléndez y Duncan 1981: 77) como ejemplo del «mito» de la docilidad negra y lo refuta con huelgas y motines documentados (Ethnicity at Work, pp. 52–53)."
+      },
+      "fuente": "Verificada en el cuerpo del texto. Philippe Bourgois, Ethnicity at Work: Divided Labor on a Central American Banana Plantation, 1989 (PDF, hoja 74 (p. 52)): «Costa Rican scholars have cited this kind of documentation and argue that West Indians were docile workers who did not engage in strikes or work stoppages. For example, most historical accounts of the construction of the Costa Rican interoceanic railroad report that, when Minor Keith (the contractor) ran out of financing in 1874, several hundred Jamaicans continued to work for him for eight months without receiving their pay (cf. Duncan and Meléndez 1981: 104; Fallas Monge 1983 : 218). Jamaicans supposedly suffered from an ideological complex rendering them peculiarly susceptible to Keith’s charisma. For example, “they identified themselves spiritually with their contractor, Mr. Keith, in his effort to finish the project. . . . The blacks from Jamaica tolerated the crisis with passivity and cooperated in order to finish constructing the railroad” (Duncan and Meléndez 1981:77).». También (PDF, hoja 75 (p. 53)): «Closer scrutiny of the available primary source material, however, refutes the myth that blacks were passive at the turn of the century.».",
+      "id_lote": "FP02-R01",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Bourgois toma el libro como representante de la historiografía costarricense que pintó a los antillanos como trabajadores dóciles, leales a Minor Keith, y lo refuta con el archivo: huelgas, motines y organización sindical en Limón y Bocas del Toro. Cita El negro en Costa Rica por la 8.ª edición (1981), pp. 77, 78 y 104, y en otras partes del libro lo usa como fuente (pp. 48, 51, 94).",
+      "limite": "La crítica simplifica. El propio capítulo de Meléndez añade, justo después de la frase de la pasividad, que «en modo alguno» actuaron «con una total pasividad», y documenta los motines de 1887, que Bourgois cita en la p. 53. No pude cotejar si esa salvedad ya estaba en la edición de 1981 que leyó Bourgois.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      },
+      "objeto_disonancia": {
+        "texto": "Si los trabajadores antillanos del ferrocarril y la bananera fueron dóciles y leales a la compañía o protagonistas de una resistencia que la historiografía nacional dejó fuera.",
+        "estado": "establecido",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "harpellecostarica",
+      "b": "melendezduncannegro",
+      "tipo": "disonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": true,
+        "clase": "objeción documentada",
+        "argumento": "Harpelle presenta el relato de Figueres como «the traditional view» y cita El negro en Costa Rica como su formulación típica (The West Indians of Costa Rica, pp. 167, 216); su libro documenta una integración anterior a 1948."
+      },
+      "fuente": "Verificada en el cuerpo del texto y las notas. Ronald N. Harpelle, The West Indians of Costa Rica: Race, Class, and the Integration of an Ethnic Minority, 2001 (PDF, hoja 187 (p. 167)): «The traditional view of the emergence of Afro-Costa Ricans in the country’s mainstream casts José Figueres in the leading role because he is the man credited with bringing people of African descent into the political process.17». También (PDF, hoja 236 (p. 216)): «17 See Meléndez Chaverri, El Negro, 134–6, for the typical understanding of the role played by Figueres.».",
+      "id_lote": "FP02-R02",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Harpelle llama «visión tradicional» a la que hace de José Figueres el que incorporó a los afrocostarricenses a la vida política en 1948, y remite a El negro en Costa Rica (pp. 134–136 de su edición) como la versión típica. Su libro sostiene que la integración había empezado antes. Lo usa además como fuente en una decena de notas (esclavitud colonial, inmigración, cédulas, participación política).",
+      "limite": "Es una disonancia que el libro acabó por recoger: en la 7.ª edición (2013) Duncan añade una nota que dice que «recientes estudios» muestran que la integración empezó antes de los años cuarenta y que Figueres fue un catalizador, y remite a Harpelle. Ver la relación inversa, que propongo no incorporar.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      },
+      "objeto_disonancia": {
+        "texto": "Si la incorporación de los afrocostarricenses a la nación empezó con Figueres en 1948 o venía de antes, empujada por la propia comunidad antillana.",
+        "estado": "establecido",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "putnamcompany",
+      "b": "melendezduncannegro",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": true,
+        "clase": "desestabilización de una categoría",
+        "argumento": "Putnam cita el libro como ejemplo de la memoria escrita que consagró la respetabilidad antillana y borró a las mujeres y los jóvenes de la calle (The Company They Kept, p. 171, nota 107)."
+      },
+      "fuente": "Verificada en el cuerpo del texto y las notas. Lara Putnam, The Company They Kept: Migrants and the Politics of Gender in Caribbean Costa Rica, 1870-1960, 2002 (PDF, hoja 184 (p. 171)): «Public memory and written histories would enshrine the white dresses and lodge meetings, the quadrille dances and Universal Negro Improvement Association chapters, and erase the stories of facety public women like Martha Darling or shoeshine boys whose language could make a sailor blush.107». También (PDF, hoja 277 (p. 264)): «107. For example, see Carlos Meléndez Chaverri and Quince Duncan, El negro en Costa Rica, 8th ed. (San José: Editorial Costa Rica, 1981).». También (PDF, hoja 248 (p. 235)): «14. Murillo Chaverri, Identidades, chaps. 3 and 4; Carlos Meléndez Chaverri, ‘‘Aspectos sobre la inmigración jamaicana,’’ in Carlos Meléndez Chaverri and Quince Duncan, El negro en Costa Rica, 8th ed. (San José: Editorial Costa Rica, 1981), 74.».",
+      "id_lote": "FP02-R03",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Putnam usa el capítulo de Meléndez sobre la inmigración jamaicana como fuente para la política migratoria de 1862–1875 (notas 14, 19, 21 del capítulo 1). En el capítulo sobre las «facety women» pone el libro como ejemplo de las historias que consagraron la Limón respetable (logias, cuadrillas, la UNIA) y borraron a las mujeres públicas y a los limpiabotas.",
+      "limite": "Cita en nota, pero con una crítica explícita de género y clase. Es la pregunta abierta del lote: ¿resonancia con fricción o disonancia?",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "chomskyunitedfruit",
+      "b": "melendezduncannegro",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto y las notas. Aviva Chomsky, West Indian Workers and the United Fruit Company in Costa Rica, 1870-1940, 1996 (PDF, hoja 48 (p. 26)): «Meléndez and Duncan mention several occasions when black workers too rebelled against their situation: in Moin, in 1887, a gang of workers struck when they were not paid on time; in Reventazon on the same day a group of black workers attacked two overseers with machetes and were repelled with bullets, and a “disorder which seemed to take on larger proportions” ensued. The scarcity of documentation at this time […] makes it surprising that any record at all of such actions has survived.».",
+      "id_lote": "FP02-R04",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Chomsky usa el libro como fuente principal para la llegada de los trabajadores antillanos y la política migratoria (notas con páginas 67, 69, 71–81, 84–85) y, a diferencia de Bourgois, lo lee como registro de la rebeldía: Meléndez y Duncan documentan la huelga de Moín y el ataque de Reventazón en 1887.",
+      "limite": "Se lee mejor junto a la disonancia de Bourgois: el mismo pasaje sirve a uno para acusar al libro de pintar trabajadores pasivos y a la otra para mostrar que ya registraba su resistencia.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "eliascaromigraciones",
+      "b": "melendezduncannegro",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Jorge Enrique Elías-Caro y Consuelo Naranjo Orovio (eds.), Migraciones antillanas: trabajo, desigualdad y xenofobia, 2021 (PDF, hoja 201 (p. 201)): «Al referirse a este período, Meléndez y Duncan (1972) señalan: “El Estado levantó la prohibición de la inmigración negra y china, decretada en 1862, porque pensaba que, una vez concluida la obra del ferrocarril, estos inmigrantes ocasionales saldrían hacia otra parte” (p. 76).».",
+      "id_lote": "FP02-R05",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Elías Caro cita textualmente el libro (p. 76 de su edición) para explicar por qué el Estado costarricense levantó la prohibición de la inmigración negra y china: pensaba que los trabajadores del ferrocarril se irían al terminar la obra. Lo usa dentro de su lectura de los circuitos migratorios antillanos en el Gran Caribe entre 1870 y 1920.",
+      "limite": "Cotejado: la frase está en el capítulo II, «Aspectos sobre la inmigración jamaicana», de Meléndez.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "hallethnicities",
+      "b": "melendezduncannegro",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Gwendolyn Midlo Hall, Slavery and African Ethnicities in the Americas: Restoring the Links, 2005 (PDF, hoja 216): «Cáceres Gómez, Negros, mulatos, esclavos y libertos. . Duncan and Meléndez, El negro en Costa Rica».",
+      "id_lote": "FP02-R06",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Gwendolyn Midlo Hall remite al libro en una nota del capítulo sobre las etnias africanas de la trata hacia Hispanoamérica, junto a los estudios sobre México y Centroamérica. Usa el capítulo de Meléndez sobre la esclavitud colonial en Costa Rica.",
+      "limite": "Cita en nota. La capa de texto del PDF perdió los números (de nota y de página), así que no hay localizador impreso.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
         "fecha": "2026-12-06"
       }
     }
