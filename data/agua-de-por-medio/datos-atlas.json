@@ -3,9 +3,9 @@
     "titulo": "Con el agua de por medio",
     "subtitulo": "Atlas para una antropología archipiélica",
     "responsable": "Grupo de Investigación Pensamiento Caribe",
-    "version": "1.50.0",
-    "fecha": "2026-12-04",
-    "nota_version": "1.50.0 · Barrido inverso BI01 (04-12-2026): quince relaciones nuevas con dictamen de la dirección académica, halladas al buscar en la Biliografia quién cita a Brathwaite, Wynter y Zapata Olivella, con Gilroy como control. Doce resonancias y tres disonancias con Atlántico negro: Lamming, Fischer y Khan.",
+    "version": "1.51.0",
+    "fecha": "2026-12-06",
+    "nota_version": "1.51.0 · Fichas pendientes FP01 (06-12-2026): cuatro obras nuevas con dictamen de la dirección académica, que ponen en el atlas el debate entre sociedad criolla y sociedad plural: The Development of Creole Society in Jamaica y Contradictory Omens, de Kamau Brathwaite; «Unsettling the Coloniality of Being/Power/Truth/Freedom», de Sylvia Wynter, y «Pluralismo, raza y clase en la sociedad caribeña», de Stuart Hall. Setenta y cinco relaciones con pasaje, cuatro de ellas disonancias: Brathwaite contra M. G. Smith en 1971 y en 1974, Brathwaite contra Patterson y Hall contra Smith. Cuarenta y siete citas que solo aparecen en bibliografías quedan aplazadas.",
     "registro_interno": {
       "proposito": "Protocolo revisado de resonancia y disonancia (22-09-2026). Las categorías públicas del atlas siguen siendo resonancia y disonancia; este registro es interno y orienta la revisión editorial. El campo apoyo no crea categorías públicas ni cambia la interfaz.",
       "apoyo": {
@@ -24383,6 +24383,327 @@
         "fecha": "2026-11-15",
         "fundamento": "Las conferencias Du Bois de Harvard (1994). Tercera obra de Hall, por la decisión del 3-oct. Categorías (c8), nación y soberanía (c7)."
       }
+    },
+    {
+      "k": "obra",
+      "arquitectura_recorrido": null,
+      "estado_recorrido": "confirmado",
+      "procedencia": "siembra nueva",
+      "procedencia_verificada": true,
+      "proceso": [
+        "siembra"
+      ],
+      "fuente_recorrido": [
+        "Lote FP01-2026-12-06: fichas pendientes del barrido inverso",
+        "expediente-FP01.md"
+      ],
+      "lote_incorporacion": "FP01-2026-12-06",
+      "id": "brathwaitecreolesociety",
+      "t": "The Development of Creole Society in Jamaica, 1770–1820",
+      "a": "Kamau Brathwaite",
+      "y": "1971",
+      "f": [
+        "creolizacion",
+        "colonialidad",
+        "memoria"
+      ],
+      "l": "jamaica",
+      "tr": "anglófono (Jamaica)",
+      "ap": "La tesis doctoral de Brathwaite hecha libro: Jamaica entre 1770 y 1820 leída no como un archipiélago de plantaciones sino como una sociedad que se hace a sí misma. Amos y esclavizados, atados a una relación de superioridad e inferioridad, se adaptan al lugar y el uno al otro, y de esa fricción, cruel pero también creadora, sale una cultura propia. La conclusión discute de frente la sociedad plural de M. G. Smith y propone en su lugar un continuo con cuatro orientaciones: europea, euro-criolla, afro-criolla y antillana. Es el libro que hizo de «criollo» una categoría interpretativa y no solo descriptiva, y el más citado de la biblioteca entre las obras que el atlas no tenía: 62 archivos lo mencionan.",
+      "recorrido": "c8",
+      "recorridos_sec": [
+        "c2"
+      ],
+      "ed": "Clarendon Press",
+      "edicion_consultada": "Ian Randle Publishers, Kingston y Miami, 2005, con introducción de B. W. Higman (edición digital de 2013); ISBN 978-976-637-813-4. PDF con capa de texto. Conserva la paginación de Clarendon, Oxford, 1971.",
+      "isbn": "9789766378134",
+      "lenguas_publicacion": [
+        "inglés"
+      ],
+      "operaciones": [
+        "reconstruir un archivo",
+        "elaborar un concepto",
+        "confrontar una categoría"
+      ],
+      "orillas": [
+        {
+          "lugar": "jamaica",
+          "funcion": "territorio estudiado"
+        }
+      ],
+      "anclaje_cartografico": {
+        "funcion": "anclaje visual, no delimitación del territorio estudiado",
+        "fundamento": "Anclaje en Jamaica, que es el objeto del libro."
+      },
+      "propuesta_clasificacion": {
+        "estado": "resuelta por dictamen",
+        "corrientes_candidatas": [
+          "creolizaciones_traducciones_opacidades",
+          "trata_esclavizacion_plantacion"
+        ],
+        "nota": "Expediente FP01 (6-dic-2026). El libro reconstruye una sociedad esclavista desde sus archivos (C2), pero su aporte es el concepto de criollización como teoría cultural, con el que discute el modelo plural (C8). Propongo C8 como principal y C2 como secundaria.",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
+      },
+      "revision": {
+        "estado": "confirmada",
+        "fundamento": "El capítulo 19 abre con la definición de la criollización como «cultural action — material, psychological and spiritual» (p. 296); la conclusión discute a M. G. Smith por título y página (pp. 309–310).",
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      },
+      "revision_previa": {
+        "estado": "pendiente_revision_con_texto",
+        "alcance": "Lectura focal: índice, prefacio, introducción de Brathwaite, capítulos 19 («Creolization») y 20 («Conclusion»); barrido de los títulos del corpus en todo el texto. Nota de paginación: los romanos de la introducción de Brathwaite se desplazan 16 lugares respecto de 1971 (la p. xv de 1971 es la xxxi de esta edición).",
+        "responsable": "Preparación asistida del lote FP01; pendiente de dictamen de la dirección académica",
+        "fecha": "2026-12-06",
+        "fundamento": "El capítulo 19 abre con la definición de la criollización como «cultural action — material, psychological and spiritual» (p. 296); la conclusión discute a M. G. Smith por título y página (pp. 309–310)."
+      }
+    },
+    {
+      "k": "obra",
+      "arquitectura_recorrido": null,
+      "estado_recorrido": "confirmado",
+      "procedencia": "siembra nueva",
+      "procedencia_verificada": true,
+      "proceso": [
+        "siembra"
+      ],
+      "fuente_recorrido": [
+        "Lote FP01-2026-12-06: fichas pendientes del barrido inverso",
+        "expediente-FP01.md"
+      ],
+      "lote_incorporacion": "FP01-2026-12-06",
+      "id": "brathwaiteomens",
+      "t": "Contradictory Omens: Cultural Diversity and Integration in the Caribbean",
+      "a": "Kamau Brathwaite",
+      "y": "1974",
+      "f": [
+        "creolizacion",
+        "colonialidad",
+        "postplantacion"
+      ],
+      "l": "jamaica",
+      "tr": "anglófono (Jamaica / Caribe anglófono)",
+      "ap": "El ensayo con que Savacou abrió su serie de monografías. Brathwaite saca de Jamaica la criollización de su libro de 1971 y la piensa para todo el Caribe anglófono: define la palabra, separa aculturación de interculturación y ordena las sociedades de plantación en plenas, parciales, en desarrollo, en declive y sin plantación. Discute con Sylvia Wynter: donde ella separa criollización (imitación) de indigenización (resistencia), él ve una sola ambivalencia creadora. Y vuelve a enfrentar el modelo plural de M. G. Smith. Termina con la frase que el atlas lleva dentro: «the unity is submarine».",
+      "recorrido": "c8",
+      "recorridos_sec": [
+        "c4"
+      ],
+      "ed": "Savacou Publications (Savacou Monograph 1)",
+      "edicion_consultada": "Traducción parcial al español: «La criollización en las Antillas de lengua inglesa», en Félix Valdés García (ed.), Antología del pensamiento crítico caribeño contemporáneo: West Indies, Antillas Francesas y Antillas Holandesas, CLACSO, Buenos Aires, 2017, pp. 253–275; tomada de Casa de las Américas, n.º 96, 1978, pp. 19–32. PDF de JSTOR con capa de texto.",
+      "lenguas_publicacion": [
+        "inglés",
+        "español"
+      ],
+      "nota_bibliografica": "La antología no nombra Contradictory Omens. La identificación es muy probable por cuatro razones: el texto se presenta como parte de una «monografía» cuya «Parte 2» trata de los indios orientales; reproduce pasajes que Kamugisha señala como repetidos de Creole Society en Contradictory Omens (la sátira de la p. 303 y la definición de la p. 296); su título traduce el de la primera parte del ensayo («Creolization in the English-speaking Caribbean»), y cita obras de 1972 que el libro de 1971 no podía citar. Faltan las primeras páginas (el «inter-lapping» de la p. 5) y el final («the unity is submarine», p. 64). Conviene confirmar con el original de Savacou.",
+      "operaciones": [
+        "elaborar un concepto",
+        "confrontar una categoría",
+        "comparar orillas"
+      ],
+      "orillas": [
+        {
+          "lugar": "jamaica",
+          "funcion": "territorio estudiado"
+        },
+        {
+          "lugar": "barbados",
+          "funcion": "territorio comparado"
+        },
+        {
+          "lugar": "trinidad",
+          "funcion": "territorio comparado"
+        },
+        {
+          "lugar": "guyana",
+          "funcion": "territorio comparado"
+        }
+      ],
+      "anclaje_cartografico": {
+        "funcion": "anclaje visual, no delimitación del territorio estudiado",
+        "fundamento": "Anclaje en Jamaica, desde donde se publica (Mona) y de donde sale el modelo; el ensayo compara con Barbados, Trinidad y Guyana."
+      },
+      "propuesta_clasificacion": {
+        "estado": "resuelta por dictamen",
+        "corrientes_candidatas": [
+          "creolizaciones_traducciones_opacidades",
+          "rutas_diasporas_territorios_acuosos"
+        ],
+        "nota": "Expediente FP01 (6-dic-2026). El cuerpo es teoría de la criollización (C8). La frase final, «the unity is submarine», lo acerca a los territorios acuosos (C5), pero no está en la traducción consultada. Propongo C8 como principal y C4 como secundaria por la tipología de sociedades de plantación.",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
+      },
+      "revision": {
+        "estado": "confirmada",
+        "fundamento": "El ensayo discute a Wynter («Jonkonnu in Jamaica», p. 261) y a M. G. Smith (p. 274), y remite a Creole Society para la interculturación (nota 12, p. 255).",
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      },
+      "revision_previa": {
+        "estado": "pendiente_revision_con_texto",
+        "alcance": "Lectura completa de la traducción parcial (secciones I–III y el modelo de orientación); barrido de los títulos del corpus.",
+        "responsable": "Preparación asistida del lote FP01; pendiente de dictamen de la dirección académica",
+        "fecha": "2026-12-06",
+        "fundamento": "El ensayo discute a Wynter («Jonkonnu in Jamaica», p. 261) y a M. G. Smith (p. 274), y remite a Creole Society para la interculturación (nota 12, p. 255)."
+      }
+    },
+    {
+      "k": "obra",
+      "arquitectura_recorrido": null,
+      "estado_recorrido": "confirmado",
+      "procedencia": "siembra nueva",
+      "procedencia_verificada": true,
+      "proceso": [
+        "siembra"
+      ],
+      "fuente_recorrido": [
+        "Lote FP01-2026-12-06: fichas pendientes del barrido inverso",
+        "expediente-FP01.md"
+      ],
+      "lote_incorporacion": "FP01-2026-12-06",
+      "id": "wynterunsettling",
+      "t": "Unsettling the Coloniality of Being/Power/Truth/Freedom: Towards the Human, After Man, Its Overrepresentation—An Argument",
+      "a": "Sylvia Wynter",
+      "y": "2003",
+      "f": [
+        "colonialidad",
+        "capitalismo_racial"
+      ],
+      "l": "jamaica",
+      "tr": "anglófono (Jamaica / Estados Unidos)",
+      "ap": "El ensayo en que Wynter reúne treinta años de trabajo en un argumento. Occidente inventó dos figuras del Hombre: la primera, racional y política, en el Renacimiento; la segunda, biológica y económica, con Darwin y la economía política. Las dos se presentan como lo humano a secas, y esa sobrerrepresentación necesita a sus otros: primero el indio y el negro, después los pobres y los desempleados del mundo. Parte de la colonialidad del poder de Quijano y cierra con Césaire y Fanon: la tarea es una ciencia de la palabra que muestre que esos códigos los escribimos nosotros. Es la obra de Wynter más citada de la biblioteca: 37 archivos.",
+      "recorrido": "c8",
+      "recorridos_sec": [
+        "c7"
+      ],
+      "ed": "CR: The New Centennial Review 3, n.º 3 (Michigan State University Press)",
+      "edicion_consultada": "CR: The New Centennial Review 3, n.º 3, otoño de 2003, pp. 257–337. PDF de Project MUSE con capa de texto.",
+      "doi": "10.1353/ncr.2004.0015",
+      "lenguas_publicacion": [
+        "inglés"
+      ],
+      "operaciones": [
+        "teorizar",
+        "confrontar una categoría",
+        "elaborar un concepto"
+      ],
+      "orillas": [
+        {
+          "lugar": "jamaica",
+          "funcion": "lugar de producción intelectual"
+        },
+        {
+          "tipo": "región",
+          "label": "Estados Unidos",
+          "funcion": "espacio diaspórico"
+        }
+      ],
+      "anclaje_cartografico": {
+        "funcion": "anclaje visual, no delimitación del territorio estudiado",
+        "fundamento": "Anclaje en Jamaica por la procedencia de la autora, como Black Metamorphosis. El ensayo se escribió en Stanford y su objeto es la modernidad occidental entera."
+      },
+      "propuesta_clasificacion": {
+        "estado": "resuelta por dictamen",
+        "corrientes_candidatas": [
+          "creolizaciones_traducciones_opacidades",
+          "soberanias_fronteras_ocupaciones",
+          "invasiones_mundos_indigenas"
+        ],
+        "nota": "Expediente FP01 (6-dic-2026). Sigo el criterio con que se clasificaron las obras sobre Wynter (mckittrickwynter y boguesafterman, ambas en C8). El argumento sobre el indio como primer Otro lo acerca también a C1, donde está Maldonado-Torres.",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
+      },
+      "revision": {
+        "estado": "confirmada",
+        "fundamento": "Las tesis centrales (Man1, Man2, la sobrerrepresentación) están en las pp. 260–261 y 287–288; las relaciones con Césaire y Fanon, en las pp. 327 y 331.",
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      },
+      "revision_previa": {
+        "estado": "pendiente_revision_con_texto",
+        "alcance": "Lectura focal: introducción, epígrafes, la sección final sobre Césaire y Fanon (pp. 327–331), notas y referencias; barrido de los títulos del corpus. Nota de paginación: la hoja del PDF más 256 da la página impresa.",
+        "responsable": "Preparación asistida del lote FP01; pendiente de dictamen de la dirección académica",
+        "fecha": "2026-12-06",
+        "fundamento": "Las tesis centrales (Man1, Man2, la sobrerrepresentación) están en las pp. 260–261 y 287–288; las relaciones con Césaire y Fanon, en las pp. 327 y 331."
+      }
+    },
+    {
+      "k": "obra",
+      "arquitectura_recorrido": null,
+      "estado_recorrido": "confirmado",
+      "procedencia": "siembra nueva",
+      "procedencia_verificada": true,
+      "proceso": [
+        "siembra"
+      ],
+      "fuente_recorrido": [
+        "Lote FP01-2026-12-06: fichas pendientes del barrido inverso",
+        "expediente-FP01.md"
+      ],
+      "lote_incorporacion": "FP01-2026-12-06",
+      "id": "hallpluralismo",
+      "t": "Pluralismo, raza y clase en la sociedad caribeña (Pluralism, Race and Class in Caribbean Society)",
+      "a": "Stuart Hall",
+      "y": "1977 / ed. esp. 2013",
+      "y0": 1977,
+      "f": [
+        "creolizacion",
+        "colonialidad",
+        "capitalismo_racial"
+      ],
+      "l": "jamaica",
+      "tr": "anglófono (Jamaica / Caribe no hispánico)",
+      "ap": "Hall pone a prueba la sociedad plural de M. G. Smith. Acepta que en el Caribe no hispánico hay pluralismo cultural, pero niega que eso haga de estas sociedades «sociedades plurales» partidas en secciones con culturas distintas: el mundo del barracón y el de la casa grande son partes diferenciadas de un mismo sistema, ordenado a la vez por raza, color y clase. La alternativa más honda a la dominación cultural, escribe, es la criollización. Es el Hall jamaiquino pensando su propia orilla, y la tercera voz que faltaba en el debate entre Brathwaite y Smith.",
+      "recorrido": "c8",
+      "recorridos_sec": [
+        "c7"
+      ],
+      "ed": "UNESCO (Race and Class in Post-Colonial Society)",
+      "edicion_consultada": "«Pluralismo, raza y clase en la sociedad Caribe», en Stuart Hall, Discurso y poder, ed. de Ricardo Soto Sulca, Huancayo, 2013, pp. 113–149; traducción de la UNESCO (1978) del original en Race and Class in Post-Colonial Society, París, UNESCO, 1977. PDF con capa de texto.",
+      "lenguas_publicacion": [
+        "inglés",
+        "español"
+      ],
+      "operaciones": [
+        "teorizar",
+        "confrontar una categoría",
+        "comparar orillas"
+      ],
+      "orillas": [
+        {
+          "lugar": "jamaica",
+          "funcion": "territorio estudiado"
+        },
+        {
+          "lugar": "trinidad",
+          "funcion": "territorio comparado"
+        },
+        {
+          "lugar": "guyana",
+          "funcion": "territorio comparado"
+        },
+        {
+          "lugar": "barbados",
+          "funcion": "territorio comparado"
+        }
+      ],
+      "anclaje_cartografico": {
+        "funcion": "anclaje visual, no delimitación del territorio estudiado",
+        "fundamento": "Anclaje en Jamaica, como las otras obras de Hall; el ensayo compara Jamaica con Trinidad, Guyana y Barbados."
+      },
+      "propuesta_clasificacion": {
+        "estado": "resuelta por dictamen",
+        "corrientes_candidatas": [
+          "creolizaciones_traducciones_opacidades",
+          "soberanias_fronteras_ocupaciones"
+        ],
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades",
+        "nota": "Expediente FP01 (6-dic-2026). Discute la sociedad plural y propone la criollización como alternativa a la dominación cultural (C8), como El triángulo funesto."
+      },
+      "revision": {
+        "estado": "confirmada",
+        "fundamento": "El ensayo discute a M. G. Smith por título y año (pp. 116, 128) y define la criollización como «la alternativa cultural más profunda a la dominación cultural» (p. 129).",
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      },
+      "nota_bibliografica": "Rob lo incorporó a la Biliografia el 6-dic-2026 dentro de la compilación Discurso y poder. La edición original es de 1977; la traducción de la UNESCO, de 1978."
     }
   ],
   "relaciones": [
@@ -56563,6 +56884,1459 @@
       "revision_interna": {
         "responsable": "Dirección académica de Pensamiento Caribe (dictamen del barrido inverso BI01, propuesta asistida)",
         "fecha": "2026-12-04"
+      }
+    },
+    {
+      "a": "brathwaitecreolesociety",
+      "b": "james",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Kamau Brathwaite, The Development of Creole Society in Jamaica, 1770–1820, 1971 (Ian Randle, 2005; PDF, p. 245): «…2 vols. (Paris, 1929); La colonisation francaise pendant la revolution 1789-1799, 2 vols (Paris, 1930); La colonisation francaise pendant la période napoléonienne, 1799-1815 (Paris, 1931); C. L. R. James, The Black Jacobins; Toussaint U Ouvertüre and the San Domingo Revolution (London, 1938); Betty Russell, The Influence of the French Revolu».",
+      "id_lote": "FP01-R001",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota del capítulo sobre la revolución humanitaria: The Black Jacobins entre las fuentes sobre la Revolución francesa en el Caribe.",
+      "limite": "Cita en nota, sin comentario.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "brathwaitecreolesociety",
+      "b": "williamscapitalismo",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Kamau Brathwaite, The Development of Creole Society in Jamaica, 1770–1820, 1971 (Ian Randle, 2005; PDF, p. 245): «…kind and emphasis, stemming from the French Revolution with its propositions, violently expressed, of liberty, fraternity, and equality for all men.3 Under this impetus, slavery was abolished in Guadeloupe in 1794, confirmed by local 1 a See D. J. Murray, op. cit., p. 10. See Eric Williams, Capitalism and Slavery (University of North Carolina Press, 1944), New York ed., 1961, pp. 126-77. 3 See, J. Saintoyant, La colonisation franc».",
+      "id_lote": "FP01-R002",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con localizador (pp. 126–77) sobre las causas económicas de la abolición, en el capítulo sobre la revolución humanitaria.",
+      "limite": "Cita en nota. El libro cita la edición inglesa (1944, ed. de Nueva York de 1961); el corpus cataloga la española: la paginación no es equivalente.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "brathwaitecreolesociety",
+      "b": "fanon",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Kamau Brathwaite, The Development of Creole Society in Jamaica, 1770–1820, 1971 (Ian Randle, 2005; PDF, p. 107): «…This love/hate relationship, which is a feature of the colonial situation, has been discussed by O. Mannoni in Psychologie de la Colonisation (Paris, 1950), trans. Prospero and Caliban (New York, 1956), and is revealed, from the colonial's point of view, in Franz Fanón, Peau Noire, Masques Blancs (Paris, 1952). For details of Walpole's ambivalence, see A.». También en la p. 309: «…21-40. » For this, in their different ways, see J. J. Thomas, Froudacity: West Indian Fables by James Anthony Froudet Explained... (London, 1889); Philosophy and Opinions of Marcus Garvey, 2 vols., ed. Amy Jacques-Garvey (New York, 1923,1926); Fanón, op. cit; George Lamming, The Pleasures of Exile (London, 1960), esp. pp. 9-50. s Leo A. Despres,».",
+      "id_lote": "FP01-R003",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "En una nota sobre la ambivalencia del gobernador Walpole, Brathwaite remite a Mannoni y a Fanon como los que revelaron la estructura psíquica de la situación colonial. Vuelve a citarlo en la conclusión (p. 309), junto a Lamming.",
+      "limite": "Cita en nota. El libro cita Peau noire, masques blancs (1952); el corpus cataloga la traducción española: la paginación no es equivalente (criterio del 28-10-2026).",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "brathwaitecreolesociety",
+      "b": "mgsmithplural",
+      "tipo": "disonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": true,
+        "clase": "crítica explícita",
+        "argumento": "Brathwaite responde por escrito a la tesis de la negación de M. G. Smith y opone al paradigma plural, basado en la polaridad, un continuo criollo con cuatro orientaciones (Creole Society, pp. 309–310)."
+      },
+      "fuente": "Verificada en el cuerpo del texto y las notas. Kamau Brathwaite, The Development of Creole Society in Jamaica, 1770–1820, 1971 (Ian Randle, 2005; PDF, p. 310): «…far more essential and effective than is its opposite; hence the characteristic appeal of negativism within this society, and its prevalence.1 If 'negativism' is in fact a prevalent feature of contemporary Jamaican life, it can certainly not be predicted from the kind of sociohistorical record set out in this study. My own reading of contemporary Jamaica, likewise, returns a much more positive signal than Smith's. The difference, perhaps, lies in the conceptual models being used. The classic plural society paradigm is based on an apprehension of cultural polarity, on an 'either/or5 principle, on the idea of people sharing common divisions instead of increasingly common…». También en la p. 310: «…om Smith and absorbed into the bloodstream of West Indian * M. G. Smith, The Plural Society, p. 175. For other contributions to the plural…».",
+      "id_lote": "FP01-R004",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "En la conclusión Brathwaite cita a Smith sobre la «negación» como modo de pensar jamaiquino y le responde: su propia lectura de Jamaica devuelve «una señal mucho más positiva». Opone al paradigma plural, basado en la polaridad y el «o lo uno o lo otro», un continuo sociocultural con cuatro orientaciones.",
+      "limite": "Disonancia explícita y fechada: el libro discute la tesis de Smith por su título y su página (The Plural Society, p. 175).",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      },
+      "objeto_disonancia": {
+        "texto": "Si la sociedad jamaiquina es una sociedad plural, hecha de secciones con sistemas morales en competencia, o un continuo criollo de valores cada vez más comunes.",
+        "estado": "establecido",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "brathwaitecreolesociety",
+      "b": "pattersonsociology",
+      "tipo": "disonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": true,
+        "clase": "crítica explícita",
+        "argumento": "La conclusión niega que la Jamaica esclavista fuera una «collection of autonomous plantations», fórmula que Brathwaite atribuye a Patterson (p. 307, nota 1, que remite a The Sociology of Slavery, p. 70), y sostiene que tenía instituciones propias y una sociedad criolla viable. En la p. 267 añade que, respecto de la sociedad blanca, Patterson «cae en el estereotipo»."
+      },
+      "fuente": "Verificada en el cuerpo del texto y las notas. Kamau Brathwaite, The Development of Creole Society in Jamaica, 1770–1820, 1971 (Ian Randle, 2005; PDF, p. 200): «…But the real point is that de Bundo, on intimate terms with royalty, de Bundo the successful, de Bundo on horseback, was a violation of the stereotype. De Bundo had made himself visible.6 This kind of fantasy, skill, and cunning were essential if black men were to make any kind of impression within their slave society. Dr. Patterson in his Sociology of Slavery7 has described, for Jamaica, ' R.G., XXXVIII, 43, 21 of 19-26 Oct 1816. »ibid. 3 ibid. 4 K.C.C. Minutes, 1815-20; 27 Jan. 1817. 5 R.G., XXXVIII, 43 of 26 Oct. 1816. Italics in text. 6 De Bundo's story, strange as it may seem, was probably a compendium of…». También en la p. 267: «…History is built around achievement and creation: and nothing was created in the West Indies.2 Yet the slaves, as has been demonstrated by Elsa Goveia3 and Orlando Patterson4 (though with regard to the white society Patterson, too, falls into the stereotype)5 had a real and living culture of their own, with its own sense of rewards, dignity and destiny. And so, it will now be submitted, did the wh». Y en la conclusión, p. 307, con nota a «Patterson, op. cit., p. 70»: «…despite the inefficiency, despite debase- ments caused by slavery, Jamaica was a viable, creative entity during the period of this study; that rather than being a loose 'collection of autonomous plantations'1 it had developed, from the beginning of its history, an Establishment of governmental and social institutions capable not only of organizing and controlling life within its territory, but comparable, in many ways (at least up to the American Revolu- tion), to similar institutions on the mainland of British North America. The success and failure of white Jamaica…».",
+      "id_lote": "FP01-R005",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Brathwaite usa a Patterson como fuente sobre la vida de los esclavizados (p. 200), pero discute su tesis de fondo: donde Patterson ve una colección de plantaciones autónomas, él ve una sociedad criolla «viable, creative» con instituciones propias (p. 307). Es el debate que David Scott describe como el desplazamiento de una coyuntura por otra.",
+      "limite": "Disonancia explícita, con remisión a la página de Patterson (p. 70). El libro también se apoya en Patterson para datos: la relación tiene las dos caras.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      },
+      "objeto_disonancia": {
+        "texto": "Si la Jamaica esclavista fue una colección suelta de plantaciones sin cohesión social o una sociedad criolla con instituciones propias.",
+        "estado": "establecido",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "brathwaitecreolesociety",
+      "b": "harrispalace",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Kamau Brathwaite, The Development of Creole Society in Jamaica, 1770–1820, 1971 (Ian Randle, 2005; PDF, p. 305): «…180.) * Especially J. A. Crow, 'An Interpretation of Caribbean Society through Literature', in The Caribbean at Mid-Century, ed. A. C. Wilgus (University of Florida Press, 1951), p. 243. See also Gilberto Freyre, The Masters and the Slaves; and The Race Factor in Contemporary Politics (University of Sussex, 1966); Wilson Harris, Palace of the Peacock (London, 1960), esp. p. 40. 'Mulatto culturalists' are essentially concerned with the integration of the society.».",
+      "id_lote": "FP01-R006",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "En el capítulo sobre la criollización, Brathwaite remite a Palace of the Peacock («esp. p. 40») al hablar de los «culturalistas mulatos», los que buscan la integración de la sociedad.",
+      "limite": "Cita en nota, con página.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "kamugishabeyond",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Aaron Kamugisha, Beyond Coloniality: Citizenship and Freedom in the Caribbean Intellectual Tradition, 2019 (PDF, hoja 97): «…seas,” the whole world appears seduced by the term.36 Given the multiple and contradictory uses to which the term has been applied, it is worthwhile to return to its generally accepted first systematic elaboration as a term denoting a cultural theory in the Anglophone Caribbean, since this articulation is still one of the most complex and thoroughgoing applications of it as theory.37 Kamau Brathwaite’s The Development of Creole Society in Jamaica, 1770–1820 is widely recognized as an inaugural moment in discussions of creolization as a cultural theory in the Caribbean.38 I would suggest that its value today is further enhanced by the fact that Brathwaite’s theory of creolization anticipates many of the contradictions that continue to bedevil…».",
+      "id_lote": "FP01-R007",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Kamugisha vuelve al libro como primera elaboración sistemática de la criollización como teoría cultural y le reconoce haber anticipado las contradicciones del término. En las notas lo cita por páginas (296, 303, 305, 307, 310, 311) y marca el «East Indian problem» que el libro deja fuera (p. 310). Cotejado: la cita de la p. 296 está en la p. 296.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "walmsleycam",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Anne Walmsley, The Caribbean Artists Movement, 1966-1972: A Literary and Cultural History, 1992 (PDF, hoja 296): «…The theme of this issue, as stated in the half-page foreword, attempts to override the recent storms: ‘Whatever their differences as to the means and steps by which it is to be achieved, the writers agree on the need for a society and a culture that are genuinely creole, that is island-born whatever the distant origins.’ Brathwaite’s book The Development of Creole Society in Jamaica, 1770-1820 had just been published. Based on his doctoral thesis, it provides evidence that the people who came to live and work in Jamaica had, by the early 19th century, begun to form a society with its own distinctive ‘creole’ character, and that the process of ‘creolisation’ was still active in…».",
+      "id_lote": "FP01-R008",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Walmsley sitúa la salida del libro en el momento del Caribbean Artists Movement: la revista proclamaba la necesidad de una cultura «genuinely creole» y el libro de Brathwaite acababa de aparecer. Historia intelectual de primera mano.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "huttonlewis",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Clinton A. Hutton, Maziki Thame y Jermaine McCalpin (eds.), Caribbean Reasonings: Rupert Lewis and the Black Intellectual Tradition, 2018 (PDF, hoja 105): «…For Wynter, one of these two theories is a theory of indigenization followed by notions of a praxis of decolonial history. Let us take her theory of indigenisation. In 1970, Kamau Brathwaite published his path-breaking historical work The Development of Creole Society in Jamaica 1770–1870. When the book was published it transformed the word ‘creole’ from a descriptive to an interpretive one of Caribbean societies. We are aware that there is another genealogy of creole that we should be attentive to and that is the way in which the British writer Anthony Trollope uses it in his…».",
+      "id_lote": "FP01-R009",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El capítulo sostiene que el libro transformó la palabra «creole» de descriptiva en interpretativa, y lo usa para leer la teoría de la indigenización de Wynter. Una de las lecturas más finas del lote.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "scottirreparable",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. David Scott, Irreparable Evil: An Essay in Moral and Reparatory History, 2024 (PDF, hoja 229): «…Notably, as with Elkins’s Slavery in the United States, the Jamaican conjuncture that produced The Sociology of Slavery was soon challenged and, in effect, displaced in its centrality by another conjuncture that, in certain respects, made Patterson’s argument seem, to some, wrongheaded, even anachronistic, possibly reactionary. In 1971, Kamau (then Edward) Brathwaite published The Development of Creole Society in Jamaica, which, in framework as much as in ethos and vision, offered a very different picture altogether of plantation slavery and of the relationship between the enslaved and their enslavers. The Development of Creole Society in Jamaica can be read as a direct response to The Sociology of Slavery, offered in…».",
+      "id_lote": "FP01-R010",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Scott pone el libro en el centro de un giro historiográfico: después de The Sociology of Slavery de Patterson, Creole Society ofreció «un cuadro muy distinto» de la plantación y de la relación entre esclavizados y amos. Uso argumentativo, no ornamental.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "austinbroosgenesis",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Diane J. Austin-Broos, Jamaica Genesis: Religion and the Politics of Moral Orders, 1997 (PDF, hoja 16): «…Numerous scholars have dealt with this engagement of African and European culture, progressing from the fragmentation of trait analysis proposed by Herskovits (1966) to the closely related notions of survivals and to speculative historical reconstruction of one kind or another. Only occasionally, as in Edward Brathwaite’s book The Development of Creole Society in Jamaica, 1770-1820 (1971), has careful attention been paid to the dynamic of creation of a specifically creole, or local, culture (Brathwaite 1971). The strength of Austin-Broos’s work is that her point of departure is detailed ethnography—not speculative history—and a profound appreciation of the complexity…».",
+      "id_lote": "FP01-R011",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El prólogo al libro de Austin-Broos señala que solo excepcionalmente, «as in Edward Brathwaite’s book», se ha estudiado la creación de una cultura propiamente criolla. Pone el libro como precedente del estudio de la religión jamaiquina.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "mckittrickwynter",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Katherine McKittrick (ed.), Sylvia Wynter: On Being Human as Praxis, 2015 (PDF, hoja 202): «…This essay will work with the history of ideas produced in and beyond the Caribbean basin but also influenced by it, in order to initiate different and even better conversations about the ways in which genres of humanness inform our troubled times. Developing Creole Society and the Question of Culture A Creole society, as Kamau Braithwaite termed it in his book The Development of Creole Society, is “caught up in some kind of colonial arrangement with a metropolitan European power.”8 Brathwaite was writing about the Anglo-Caribbean—in particular Jamaica—when he offered that…».",
+      "id_lote": "FP01-R012",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El ensayo arranca de la definición de Brathwaite: una sociedad criolla está «caught up in some kind of colonial arrangement with a metropolitan European power». La cita está en la introducción del propio Brathwaite (p. xv de 1971; p. xxxi en la edición consultada). Cotejada.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "morganterror",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Paula Morgan, The Terror and the Time: Banal Violence and Trauma in Caribbean Discourse, 2014 (PDF, hoja 62): «…It is the bifurcate centre that exists inside and outside at the same time, near to and distant from all things that I can understand as my own: race, nationality, language and religion” (Benitez-Rojo 1998, 54). The root and evolving social construction of this otherness in Caribbean societies has been hotly contested for decades. In his seminal work The Development of Creole Society ofJamaica, 1770-1820 (1971), Kamau Brathwaite identifies creolization as an adaptive response to the social conditions of plantation society. Despite attempts to establish stringent boundary markers on which to rest notions of white supremacy, the respective ethnic groups underwent a process of mutual…».",
+      "id_lote": "FP01-R013",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Morgan presenta el libro como obra seminal y resume su tesis: la criollización como respuesta adaptativa a la sociedad de plantación. Lo usa para abrir su lectura de la otredad caribeña.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "torressaillanthistory",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Silvio Torres-Saillant, An Intellectual History of the Caribbean, 2006 (PDF, hoja 153): «…The country also offers him the occasion to celebrate the Caribbean region’s sociocultural syncretism, the product of the pervasive creolization whose emergence historian and poet Kamau Brathwaite studied expertly in his 1971 monograph The Development of Creole Society in Jamaica: 1770–1820. Today the body of writings that has come to be known as “postcolonial theory” in the Western academy has privileged the analysis of hybridity in the cultural and ethnoracial formations that are presumably reconfiguring the visage of the human family globally. In that scholarly meditation…».",
+      "id_lote": "FP01-R014",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Torres-Saillant atribuye a Brathwaite el estudio experto de la criollización que produce el sincretismo caribeño y lo contrapone a la teoría postcolonial de la hibridez. Resonancia de fondo, en el cuerpo del texto.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "solowengerman",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Barbara L. Solow y Stanley L. Engerman (eds.), British Capitalism and Caribbean Slavery: The Legacy of Eric Williams, 1987 (PDF, hoja 167): «…The 41 \"Number of Slaves returned into the Treasury Office of Barbados from 1780 to 1783\" (1788), CO 28/61, 204. The remaining years are 1783-52,258; 1784-61*808; 1785-62,775; 1786-62,115. Extracts of two letters from Jamaica . . . , 21 Sept. 1786, B.T. 6/76, 1; Stephen Raester and Co. to Sir John Hugh Smyth, 8 Dec. 1783, Woolnough Papers, Ashton Court Collection, AC/SO 16(27), 113-122; Edward Brathwaite, The Development of Creole Society in Jamaica 1770-1820 (Oxford, 1971), 85-86. WEST INDIES ECONOMY | 157 slave trade, however, had declined during the war. It was revived immediately on termination of the fighting, but imports retained show a decline and this continued at below 1784 levels through the end of the period under study (Table 9). The nu».",
+      "id_lote": "FP01-R015",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con localizador (pp. 85–86) en el capítulo sobre la economía de las Indias Occidentales. Cotejada: capítulo 7, «A Creole Economy».",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "creolizingcritical",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Benjamin P. Davis y Kris F. Sealey (eds.), Creolizing Critical Theory: New Voices in Caribbean Philosophy, 2024 (EPUB, sección 11): «…21 . Norbert S. Hill and Kathleen Ratteree, The Great Vanishing Act: Blood Quantum and the Future of Native Nations (Wheat Ridge, CO: Fulcrum Publishing, 2017); Se-ah-dom Edmo, Jesse Young, and Alan Parker, American Indian Identity: Citizenship, Membership and Blood (Santa Barbara, CA: Praeger, 2016). 22 . Edward K. Brathwaite, The Development of Creole Society in Jamaica 1770 – 1820 (Oxford: Clarendon Press, 1971), xv (emphasis mine). 23 . Palmié, “Creolization and Its Discontents,” 438. 24 . Shih and Lionnet, “The Creolization of Theory,” 22 – 23. 25 . Stuart Hall, “Créolité and the Process of Creolization,” in The Creolization Reader , ed. Robin C».",
+      "id_lote": "FP01-R016",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con localizador (p. xv, con énfasis de la autora). Cotejada: corresponde a la introducción de Brathwaite (p. xxxi en la edición consultada).",
+      "limite": "Ejemplar EPUB sin paginación impresa: el localizador es la sección del archivo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "brereton_racerelationstrinidad",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Bridget Brereton, Race Relations in Colonial Trinidad, 1870-1900, 1979 (PDF, hoja 224): «…Trinidad News Trinidad Royal Gazette Trinidad Times PERIODICALS ASA WIB African Studies Association of the West Indies Bulletin CQ Caribbean Quarterly CS Caribbean Studies ]CH Journal of Caribbean History JEH Journal of Economic History SES Social and Economic Studies 213 Notes CHAPTER I INTRODUCTION 1 M. G. Smith, The Plural Society in the British West Indies (Berkeley, 1965), P- 3°72 E. Brathwaite, The Development of Creole Society in Jamaica iyyo-1820 (Oxford, 1971), p. xiii. 3 c£. Smith, pp. 8, 310; and D. Wood, Trinidad in Transition (Oxford, 1968), p. 303. 4 See Chapter 9. 5 cf. Smith, pp. 14-15, 67-8. 6 J. Millette, The Genesis of Crown Colony Government (POS, 1970), p. 105. 7 Wood, p. 44. 8 ibid. 9 Wood, p. 65. 10 Wood, pp. 74, 80.…».",
+      "id_lote": "FP01-R017",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota 2 del primer capítulo, con localizador (p. xiii), junto a M. G. Smith: Brereton abre su estudio entre los dos modelos.",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "huttonhowell",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Clinton A. Hutton, Michael A. Barnett, D. A. Dunkley y Jahlani A. H. Niaah (eds.), Leonard Percival Howell and the Genesis of Rastafari, 2015 (PDF, hoja 183): «…Cross Jr and Dr 170 UWI Press C HR I S T O P HE R A .D. C H A R L E S 12. 13. 14. 15. 16. 17. 18. 19. 20. 21. 22. 23. 24. 25. Martin D. Ruck. These co-supervisors, along with Dr Don Robotham, comprised the core members of my doctoral dissertation committee. See Edward Brathwaite, The Development of Creole Society in Jamaica, 1770–1820 (Oxford: Clarendon Press, 1978); Orlando Patterson, The Sociology of Slavery: An Analysis of the Origins, Development and Structure of Negro Slave Society in Jamaica (Teaneck, NJ: Fairleigh Dickinson University Press, 1969); Price, Becoming Rasta. See Price, “Social Change”; Donald Robotham,…».",
+      "id_lote": "FP01-R018",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Clinton A. Hutton, Michael A. Barnett, D. A. Dunkley y Jahlani A. H. Niaah remite a la obra en una nota.",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "dunkleywomen",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Daive A. Dunkley, Women and Resistance in the Early Rastafari Movement, 2021 (PDF, hoja 175): «…Slave Narratives from the British West Indies, 1709–1838 (New York: Palgrave Macmillan, 2011), 95. 2. Monique A. Bedasse, Jah Kingdom: Rastafarians, Tanzania, and PanAfricanism in the Age of Decolonization (Chapel Hill: University of North Carolina Press, 2017), 10. 3. M. G. Smith, “The Plural Framework of Jamaican Society,” British Journal of Sociology 12, no. 3 (1961): 249, 257. 4. Edward Brathwaite, The Development of Creole Society in Jamaica (London: Oxford University Press, 1971), 306, 307; Viranjini Munasinghe, “Theorizing World Culture through the New World: East Indians and Creolization,” American Ethnologist 33, no. 4 (2006): 549. NOT ES TO PAGES 97–103 159 5. Lee, The First Rasta, 127. 6. “Ras Tafarites Won’t Quit Famed ‘Pinnacle,’”».",
+      "id_lote": "FP01-R019",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con localizador (pp. 306–307), junto a M. G. Smith y Munasinghe. Cotejada: es la conclusión del libro, donde Brathwaite discute el modelo plural.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "hallafricanslouisiana",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Gwendolyn Midlo Hall, Africans in Colonial Louisiana: The Development of Afro-Creole Culture in the Eighteenth Century, 1992 (EPUB, sección 68): «…Aspects of His History and His Literature (New Orleans, 1937), 2224. 4. Gary B. Mills, The Forgotten People: Cane River's Creoles of Color (Baton Rouge, 1977); Virginia R. Domínguez, White by Definition: Social Classification in Creole Louisiana (New Brunswick, N.J., 1986). 5. Edward Brathwaite, The Development of Creole Society in Jamaica (Oxford, Eng., 1971), 30911. page_159 Page 159 and thoroughly Africanized and the first generation of creole slaves grew up in stable, nuclear families composed of Africa».",
+      "id_lote": "FP01-R020",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Gwendolyn Midlo Hall remite a la obra en una nota.",
+      "limite": "Ejemplar EPUB sin paginación impresa: el localizador es la sección del archivo. Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "strachanparadise",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Ian Gregory Strachan, Paradise and Plantation: Tourism and Culture in the Anglophone Caribbean, 2002 (PDF, hoja 290): «…50. E. Williams Capitalism and Slavery, 86; Memmi, Colonizer and the Colonized, 60; R. Williams, Country and the City, 281. 51. Benjamin Kidd cut to the chase: “There will be no development of the resources of the tropics under native government” (Control of the Tropics, 53); Livingstone, Black Jamaica, 15-16. 52. F Bacon, “Of Plantations,” 353. 53. E. Williams, Capitalism and Slavery, 86. 54. Brathwaite, Development of Creole Society, 301-5; Long, History of Jamaica 2:279, 327; Cundall, ed., Lady Nugent’s Journal, 132; Stewart, View of the Past and Present, 207; Livingstone, Black Jamaica, 169. 55. In the Bahamas, for instance, creole whites are distinct from English or American expatriates or other Europeans. They are known as “Conchy Joes.”…».",
+      "id_lote": "FP01-R021",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con localizador (pp. 301–5). Cotejada: son páginas del capítulo 19, «Creolization».",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "christensenrastawoman",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Jeanne Christensen, Rastafari Reasoning and the RastaWoman: Gender Constructions in the Shaping of Rastafari Livity, 2014 (EPUB, sección 10): «15. Slave owners in Jamaica did not view African spiritual practices as religion, but as amusement: “The Africans all acknowledge a Supreme Being; but they suppose him endowed with too much benevolence to do harm to mankind, and therefore think it unnecessary to offer him any homage.” Kamau Brathwaite, The Development of Creole Society in Jamaica, 218. 16. Dianne Stewart, 41. 17. Dianne Stewart, 62. 18. Dianne Austin-Broos, Jamaica Genesis: Religion and the Politics of Moral».",
+      "id_lote": "FP01-R022",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con cita textual de la p. 218 sobre cómo los dueños leían la religión africana. Cotejada: está en la p. 218.",
+      "limite": "Ejemplar EPUB sin paginación impresa: el localizador es la sección del archivo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "jemmottties",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Jenny M. Jemmott, Ties That Bind: The Black Family in Post-Slavery Jamaica, 1834-1882, 2015 (PDF, hoja 216): «…James Currey, 1990), 86. Sara Hawker and Chris Cowley, eds., The Oxford Colour Dictionary and Thesaurus (Oxford: Oxford University Press, 1996), 307. Bolland, “Politics of Freedom”, 142. Brereton, “Family Strategies”, 107. “Night rambling” refers to visits by enslaved persons to relatives or “paramours” on other estates during the evenings or at night. Bush, Slave Women, 109; Edward (Kamau) Brathwaite, The Development of Creole Society in Jamaica, 1770–1820 (Oxford: Clarendon, 1971), 204–5; Woodville Marshall, “ ‘We Be Wise to Many More Tings’: Blacks’ Hopes and Expectations of Emancipation”, in Caribbean Freedom: Economy and Society from Emancipation to the Present, ed. Hilary Beckles and Verene Shepherd (Kingston: Ian Randle, 1993), 17.…».",
+      "id_lote": "FP01-R023",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con localizador (pp. 204–5) sobre las visitas nocturnas entre plantaciones. Cotejada: capítulo 14.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "scottvientocomun",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Julius S. Scott, El viento común: corrientes afroamericanas en la era de la Revolución haitiana, 2021 (PDF, hoja 124): «…Argumentaban que «las recientes discusiones acerca de la trata, confundidas con una idea de emancipación general» hacían que los esclavos británicos se encontraran «inusualmente inquietos», y que «el peligro de insurrecciones no hará sino aumentar 28 Minutes of wipm, 30 de junio de 1788, rollo 3. 29 Kingston Daily Advertiser, 16 de enero de 1790, reproducido en Edward Brathwaite, The Development of Creole Society in Jamaica 1770-1820, Londres, 1971, p. 35. 124 El viento común debido a esta insidiosa invitación a la libertad propuesta por una potencia extranjera».30 Un poco más avanzado el año, esas aprensiones ganaron credibilidad tras una revuelta de esclavos en la isla Tórtola. Las investigaciones oficiales arrojaron…».",
+      "id_lote": "FP01-R024",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota: Scott toma del libro (p. 35) el Kingston Daily Advertiser del 16 de enero de 1790. Cotejada: el periódico está citado en la p. 35.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "hall_slavesocietydanish",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Neville A. T. Hall (ed. B. W. Higman), Slave Society in the Danish West Indies: St. Thomas, St. John and St. Croix, 1992 (PDF, hoja 268): «…80. 81. 82. 83. 84. West, Bidrag, p. 81; Schmidt, \"Blandede Anmaerkninger,\" p. 243. Schmidt, \"Blandede Anmaerkninger,\" p. 243. West, Bidrag, p. 81. Haagensen, Beskrivelse, pp. 55-56. Oldendorp, History, p. 222. West, Bidrag, pp. 330,339-40. R/ A, DVK, Adrian Bentzon, \"Om Negeme paa de danske 0er i Vestindien,\" St. Croix, 24 July 1802. Haagensen, Beskrivdse, pp. 54-58. Oldendorp, History, p. 223. Brathwaite, Development of Creole Society, p. 219. Schmidt, \"Blandede Anmaerkninger,\" pp. 246-50. Ibid., pp. 249-250. West, \"Beretning,\" p. 43. Cf. chapter 3, on the slave codes of Gardelin and Lindemann. Bentzon,\" Om Negerne;\" R/ A, FAN, Bind 2, Part 3, p. 17. Cf. Neville A. T. Hall, \"Slave Laws of the Danish Virgin Islands in the Later Eighteenth…».",
+      "id_lote": "FP01-R025",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con localizador (p. 219) para la cultura popular esclava, en comparación con las Antillas danesas. Cotejada: la p. 219 cae en el capítulo 15, «The ‘Folk’ Culture of the Slaves».",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "bollandbelize",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. O. Nigel Bolland, The Formation of a Colonial Society: Belize, From Conquest to Crown Colony, 1977 (PDF, hoja 230): «…1788, CO 123/6. 76. \"Return of such of the Inhabitants from the Mosquito Shore as His Majesty’s Superinten¬ dent has found it necessary to issue a further supply of provisions to,” 24 Aug and 20 Oct 1787 CO 123/5. 77. Hodgson to Gov. Trelawny, 14 April 1771, CO 137/76 78. CO 123/11. 79. CO 123/9. 80. Orlando Patterson, The Sociology of Slavery (London, 1967), p. 53; Edward Brathwaite, The Development of Creole Society in Jamaica. 1770-1820 (London, 1971), p. 121. 81. Despard to Sydney, 17 Aug. 1787, CO 123/5. 82. Petition from the Bay settlers to Trelawny, 19 Feb. 1771, CO 137/76. 83. Letter from Despard, 11 Jan. 1788, CO 123/6. 84. Robert English, Samuel Harrison, and Abraham (or Absalom) Bull to Despard 20 Aug 1787, CO…».",
+      "id_lote": "FP01-R026",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con localizador (p. 121), junto a Patterson, sobre el tamaño de las haciendas. Cotejada: en la p. 121 está la tabla de las grandes propiedades.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "pattersonsocialdeath",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Orlando Patterson, Slavery and Social Death: A Comparative Study, 1982 (EPUB, sección 24): «…Scandinavian Studies 50 (1978): 68. 60. Verlinden, L’esclavage dans l’Europe médiévale , vol. 1, p. 274. 61. Mellafe, Negro Slavery in Latin America , pp. 111–123; Colin A. Palmer, Slaves of the White God: Blacks in Mexico, 1570–1650 (Cambridge, Mass.: Harvard University Press, 1976), p. 62; and Bowser, “The Free Person of Color,” pp. 331–363. 62. On Jamaica see Edward Brathwaite, The Development of Creole Society in Jamaica (Oxford: Clarendon Press, 1971), pp. 169–175. On the eastern Caribbean see Elsa V. Goveía, Slave Society in the British Leeward Islands at the End of the Eighteenth Century (New Haven: Yale University Press, 1965), pp. 215–232. 63. Carol P. MacCormack, “Wono: Institutionalized Dependency in Sherbro D».",
+      "id_lote": "FP01-R027",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con localizador: Patterson remite a las pp. 169–175 para la gente libre de color en Jamaica. Cotejada: es el capítulo 12, «The (Free) People of Colour». Interesa porque Patterson y Brathwaite son los dos polos del debate de 1967–1971.",
+      "limite": "Ejemplar EPUB sin paginación impresa: el localizador es la sección del archivo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "murphycreolearchipelago",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Tessa Murphy, The Creole Archipelago: Race and Borders in the Colonial Caribbean, 2021 (PDF, hoja 249): «…Harper & Row, 1973). Scholarly literature on creolization is vast; on the etymology and evolving understandings of what constitutes a creole person, Ralph Bauer and José Antonio Mazzotti, eds., Creole Subjects in the Colonial Americas: Empires, Texts, Identities (Chapel Hill: University of North Carolina Press, 2009), 1–59; for foundational work on cultural creolization in the Caribbean, Kamau Brathwaite, The Development of Creole Society in Jamaica (New York: Oxford University Press, 1971); on the creolization of language, Robert Chaudenson, La créolisation: théorie, applications, implications (Paris: L’Harmattan, 2003). For a scholarly overview of Caribbean creolization, Verene Shepherd and Glen L. Richards, eds., Questioning Creole:…».",
+      "id_lote": "FP01-R028",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Tessa Murphy remite a la obra en una nota.",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "taylorveiled",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Ula Yvette Taylor, The Veiled Garvey: The Life and Times of Amy Jacques Garvey, 2002 (PDF, hoja 253): «…Frank Cundall wrote, ‘‘John Jacques, the mayor, was one of Kingston’s three representatives.’’ Cundall, Historic Jamaica (London: Institute of Jamaica, 1915), 103. 5. For example, in 1864, out of a population of close to 440,000, only 1,903 persons were eligible to vote for members of the Jamaican House of Assembly. See Johnston, The Negro in the New World, 255. 6. Ibid., 255–56. 7. Edward Brathwaite, The Development of Creole Society in Jamaica, 1770–1820 (Oxford: Clarendon Press, 1971), 59. 8. Lewis and Warner-Lewis, ‘‘Amy Jacques Garvey,’’ 39; Hon. W. Fawcett, ‘‘Tobacco in Jamaica,’’ West Indian Bulletin (1907): 227. 9. Lewis and Warner-Lewis, ‘‘Amy Jacques Garvey,’’ 48, 40; George Samuel Jacques, ‘‘Last Will and Testament,’’ Spanish Town…».",
+      "id_lote": "FP01-R029",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con localizador (p. 59) sobre la representación de Kingston en la Asamblea. Cotejada: capítulo 4, «The Assembly».",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "brownreaper",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Vincent Brown, The Reaper's Garden: Death and Power in the World of Atlantic Slavery, 2008 (PDF, hoja 318): «…The Freedmen of African Descent in the Slave Societies of the New World (Baltimore, Md., 1972), 193-213; Brathwaite, The Devel- opment of Creole Society, 172. 40. Higman, Slave Population and Economy, 142; Benjamin McMahon, Jamaica Plantership, 226; Sheila Duncker, “The Free Colored and the Fight for Civil Rights in Jamaica, 1800-1830” (M.A. thesis, University of London, 1960), cited in Brathwaite, The Development of Creole Society, 174. 4l. Roderick A. McDonald,…».",
+      "id_lote": "FP01-R030",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con localizador (p. 172) sobre la gente libre de color. Cotejada: capítulo 12.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "james_bannerethiopia",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Winston James, Holding Aloft the Banner of Ethiopia: Caribbean Radicalism in Early Twentieth-Century America, 1998 (EPUB, sección 24): «…Harper Collins 1993). 46. The foregoing summary has drawn upon the work of Hilary Beckles, Black Rebellion in Barbados: The Struggle Against Slavery, 1627–1838 (Bridgetown: Antilles Press 1984); idem, A History of Barbados; Karl Watson, The Civilised Island: Barbados—A Social History, 1750–1816 (Bridgetown, Barbados: Caribbean Graphics 1979); Patterson, The Sociology of Slavery; Edward Brathwaite, The Development of Creole Society in Jamaica, 1770–1820 (Oxford: Clarendon Press 1971); Craton, Testing the Chains; Knight, The Caribbean; Marshall, “Peasant Development in the West Indies since 1838”; James Anthony Froude, The English in the West Indies or the Bow of Ulysses , pp. 38, 101, 113–15; George Lamming, In the Castle of My Skin , p.».",
+      "id_lote": "FP01-R031",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Winston James remite a la obra en una nota.",
+      "limite": "Ejemplar EPUB sin paginación impresa: el localizador es la sección del archivo. Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "martinezsanmiguel",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Yolanda Martínez-San Miguel, Coloniality of Diasporas: Rethinking Intra-Colonial Migrations in a Pan Caribbean Context, 2014 (PDF, hoja 227): «…Trouillot problematizes this transition from linguistics to cultural practices as reductive of a more complex context (14) and, instead, suggests three models to study creolization outside linguistics: (a) the plantation context, (b) an enclave context and (c) a modernist context (1998, 17). I want to use the linguistic base of Creole formation as a ﬁrst step to historically ground creolization. 22. In The Development of the Creole Society in Jamaica, Brathwaite distinguishes between colonialism, creolization and creole cultures. Many critics have studied how Brathwaite’s linguistic project in the History of the Voice, as well as his historical reﬂection The Development of Creole Society in Jamaica 1770–1820, are used in his poetry to produce an…».",
+      "id_lote": "FP01-R032",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota que resume la distinción de Brathwaite entre colonialismo, criollización y culturas criollas.",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "brathwaiteomens",
+      "b": "fanon",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Kamau Brathwaite, «La criollización en las Antillas de lengua inglesa» [Contradictory Omens, 1974, trad. parcial], en F. Valdés García (ed.), Antología del pensamiento crítico caribeño contemporáneo, CLACSO, 2017 (PDF, hoja 8, p. 259): «…27 La descripción más perceptiva de estas psicologías está en la novela corta de James Carnegie Circle in Savacou 3/3, 1970-71, pp. 65-80. 28 Los informes coloniales clásicos de esto son Peau noire, masques blancs (París, 1952) y The pleasures of exile (Londres, 1960), de Frantz Fanon y George Lamming, respectivamente. 29 James Shipman, Thoughts on th».",
+      "id_lote": "FP01-R063",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota 28: «Los informes coloniales clásicos de esto son Peau noire, masques blancs […] y The pleasures of exile». Fanon como autoridad sobre la psicología del colonizado.",
+      "limite": "Cita en nota. El ensayo cita la edición francesa; el corpus cataloga la española.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "brathwaiteomens",
+      "b": "beckfordpersistent",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Kamau Brathwaite, «La criollización en las Antillas de lengua inglesa» [Contradictory Omens, 1974, trad. parcial], en F. Valdés García (ed.), Antología del pensamiento crítico caribeño contemporáneo, CLACSO, 2017 (PDF, hoja 4, p. 255): «…12 Conf. The development of creole society in Jamaica. 13 Conf. Plantation systems…, op. cit., y la discusión de George Beckford en Persistent Poverty, Oxford University Press, Nueva York, 1972. Con propósito de análisis, divididas las sociedades de plantaciones del Caribe en full (por ejemplo, Barbados), donde la plantación correspondía en todo intento y propósito con los límites geofísicos de la “hacienda”; partial (por…».",
+      "id_lote": "FP01-R064",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota 13: remite a la discusión de Beckford en Persistent Poverty y propone la tipología de sociedades de plantación: plenas (Barbados), parciales (Jamaica, Santo Domingo), en desarrollo (Trinidad, Guyana), en declive (Barlovento y Sotavento) y sin plantación (Bahamas).",
+      "limite": "Cita en nota; ejemplar en traducción parcial.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "brathwaiteomens",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Kamau Brathwaite, «La criollización en las Antillas de lengua inglesa» [Contradictory Omens, 1974, trad. parcial], en F. Valdés García (ed.), Antología del pensamiento crítico caribeño contemporáneo, CLACSO, 2017 (PDF, hoja 4, p. 255): «…Pero me propongo, empezando por el principio, examinar la primera etapa del proceso tal como se aplica en mi caso a Jamaica, aunque lo que tengo que decir pueda referirse con variaciones al sistema de plantaciones del Caribe anglófono13 en general. 12 Conf. The development of creole society in Jamaica. 13 Conf. Plantation systems».",
+      "id_lote": "FP01-R065",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota 12: el ensayo remite a The Development of Creole Society para la interculturación entre blancos y negros. Las dos fichas nuevas quedan unidas por el propio autor.",
+      "limite": "Autocita: relación entre dos obras del mismo autor.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "brathwaiteomens",
+      "b": "mgsmithplural",
+      "tipo": "disonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": true,
+        "clase": "crítica explícita",
+        "argumento": "Brathwaite responde por escrito a la tesis de la negación de M. G. Smith y opone al paradigma plural, basado en la polaridad, un continuo criollo con cuatro orientaciones (Creole Society, pp. 309–310)."
+      },
+      "fuente": "Verificada en el cuerpo del texto. Kamau Brathwaite, «La criollización en las Antillas de lengua inglesa» [Contradictory Omens, 1974, trad. parcial], en F. Valdés García (ed.), Antología del pensamiento crítico caribeño contemporáneo, CLACSO, 2017 (PDF, hoja 23, p. 274): «…El modelo de la sociedad plural La presencia de esta dicotomía ha conducido, nos parece, al agnóstico pesimismo de muchos escritores de las Antillas de lengua inglesa71, y al pesimismo intelectual de la formulación de los sociólogos del concepto de “sociedad plural”, con su prognosis (Despres) de tensión y violento conflicto72, y de negación (Smith): De esto se sigue que la interpretación de los sucesos refiriéndolos a uno u otro de estos sistemas morales en competencia —blanco, pardo, negro— es la forma principal de pensamiento que caracteriza a la sociedad jamaicana, y también que tales moralizaciones seccionales tratan de…».",
+      "id_lote": "FP01-R066",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "En «El modelo de la sociedad plural», Brathwaite atribuye a Smith el «pesimismo intelectual» de los sociólogos y cita su tesis de la negación. Es la misma discusión de la conclusión de 1971, extendida a todo el Caribe anglófono.",
+      "limite": "En la traducción parcial la nota con el título de Smith quedó fuera del extracto; la identidad de la cita se establece porque es el mismo pasaje que Creole Society atribuye a The Plural Society, p. 175.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      },
+      "objeto_disonancia": {
+        "texto": "Si la sociedad caribeña anglófona es una sociedad plural o un continuo criollo.",
+        "estado": "establecido",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "brathwaiteomens",
+      "b": "pattersonsociology",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Kamau Brathwaite, «La criollización en las Antillas de lengua inglesa» [Contradictory Omens, 1974, trad. parcial], en F. Valdés García (ed.), Antología del pensamiento crítico caribeño contemporáneo, CLACSO, 2017 (PDF, hoja 7, p. 258): «…15-32. 24 William Beckford, Remarks upon the situation of the negroes in Jamaica, Londres, 1788, p. 27; Bryan Edwards, The history, civil and commercial, of the British colonies in the West Indies, Vol. 3, Londres, 1793; 1801 ed., Vol. II, pp. 155-56. 25 O. Patterson (op. cit., pp. 145-259) discute esto en detalle. 258 .an This content downloaded from 187.224.235.».",
+      "id_lote": "FP01-R067",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Dos notas: The Sociology of Slavery, p. 143, y «O. Patterson (op. cit., pp. 145–259) discute esto en detalle», sobre la socialización de los recién llegados.",
+      "limite": "Cita en nota; ejemplar en traducción parcial.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "kamugishabeyond",
+      "b": "brathwaiteomens",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Aaron Kamugisha, Beyond Coloniality: Citizenship and Freedom in the Caribbean Intellectual Tradition, 2019 (PDF, hoja 97): «…within a tropical colonial plantation polity based on slavery” and further as “a cultural action— material, psychological and spiritual—based upon the stimulus/response of individuals within the society to their environment and—as white/black, culturally discrete groups—to each other.”39 No one description can adequately summarize Brathwaite’s theory of creolization, and an examination of two of his 1970s texts, Contradictory Omens and “Caribbean Man in Space and Time,” adds important additional complexities to this initial definition. Brathwaite’s expressed ideas about creolization are always somewhat unfinished and speculative in nature, in keeping with his understanding that it results not in a “finished type” but is “a process,…».",
+      "id_lote": "FP01-R068",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Kamugisha usa Contradictory Omens para complicar la definición de 1971: la criollización como proceso inacabado, no como «finished type». En las notas lo cita con páginas precisas (6, 7, 11, 19, 21, 22, 34, 43, 54, 63).",
+      "limite": "La obra citada solo se consultó en traducción parcial al español (CLACSO 2017, de Casa de las Américas 96, 1978); las páginas que cita el libro remiten al original de Savacou (1974).",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "huttonlewis",
+      "b": "brathwaiteomens",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Clinton A. Hutton, Maziki Thame y Jermaine McCalpin (eds.), Caribbean Reasonings: Rupert Lewis and the Black Intellectual Tradition, 2018 (PDF, hoja 105): «…Trollope notes that the latter were ‘creole Negroes’ and therefore capable of being civilised by British colonial power, while for Africans living on continental Africa this was a more daunting task. However, to return to Brathwaite, he posits the notion of creolisation which he further elaborates in that 1974 remarkable essay ‘Contradictory Omens, Cultural Diversity and Integration in the Caribbean’. This concept of creole as a framework for Caribbean society was in contradiction to M.G. Smith’s frame of a plural society. In this talk, I am not able to deal with the afterlife of the concept of creole, nor do we have the space and time to review how…».",
+      "id_lote": "FP01-R069",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El capítulo explica que en Contradictory Omens Brathwaite elabora la criollización como marco de la sociedad caribeña y que ese marco contradice el de la sociedad plural de M. G. Smith. Lectura exacta: el ensayo termina precisamente en esa discusión.",
+      "limite": "La obra citada solo se consultó en traducción parcial al español (CLACSO 2017, de Casa de las Américas 96, 1978); las páginas que cita el libro remiten al original de Savacou (1974).",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "gloverregarded",
+      "b": "brathwaiteomens",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Kaiama L. Glover, A Regarded Self: Caribbean Womanhood and the Ethics of Disorderly Being, 2021 (PDF, hoja 26): «…Britton argues that the writers of her corpus—­among whom are Jacques Roumain, Édouard Glissant, and Patrick Chamoiseau—­understand the creation of community to be “their duty as writers” (2010, 3).10 Evans identifies a parallel phenomenon among anglophone intellectuals: “Brathwaite concludes his study [Contradictory Omens (1974)] with the phrase ‘The unity is submarine,’ suggesting that beneath the region’s plurality of cultures and ethnicities lies the unifying experience of migration. Derek Walcott’s vision of Ca­rib­bean culture as a ‘shipwreck of fragments’ places a similar emphasis on the unification of disparate parts”…».",
+      "id_lote": "FP01-R070",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Glover cita a Evans: Brathwaite cierra Contradictory Omens con «The unity is submarine». Es la frase más famosa del ensayo y la que el atlas lleva en el nombre. La cita es de segunda mano y el pasaje no está en la traducción parcial consultada.",
+      "limite": "La obra citada solo se consultó en traducción parcial al español (CLACSO 2017, de Casa de las Américas 96, 1978); las páginas que cita el libro remiten al original de Savacou (1974).",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "archipelagicthinking",
+      "b": "brathwaiteomens",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Michelle Stephens y Yolanda Martínez-San Miguel (eds.), Contemporary Archipelagic Thinking: Towards New Comparative Methodologies and Disciplinary Formations, 2020 (EPUB, sección 10): «…with the editors of Shima and with the Francophone leanings of the present collection’s title, I have turned toward Bandung praxis as offering an avenue toward twisting English into a useful lingua franca even while seeking to avoid Anglophone hegemony. For me, this twisted English of Bandung praxis is further opened up by recourse to a term Edward Kamau Brathwaite uses in the opening pages of his 1974 book Contradictory Omens: Cultural Diversity and Integration in the Caribbean . Here, Brathwaite describes the Caribbean as a place of “inter-lapping” (1977, 5), a relational state that in Brathwaite’s specific commentary plots a Caribbean relationality to North America and Africa that is distinct from conventional over lapping.…».",
+      "id_lote": "FP01-R071",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "La introducción del volumen toma de las primeras páginas del ensayo la palabra «inter-lapping», con la que Brathwaite describe la relación del Caribe con Norteamérica y África, y la convierte en herramienta del pensamiento archipelágico. La p. 5 no está en la traducción parcial consultada.",
+      "limite": "Ejemplar EPUB sin paginación impresa: el localizador es la sección del archivo. La obra citada solo se consultó en traducción parcial al español (CLACSO 2017, de Casa de las Américas 96, 1978); las páginas que cita el libro remiten al original de Savacou (1974).",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "scottirreparable",
+      "b": "brathwaiteomens",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. David Scott, Irreparable Evil: An Essay in Moral and Reparatory History, 2024 (PDF, hoja 366): «OMMENSURABLE EVILS 110. 111. 112. 113. 114. 115. 116. 117. 118. 119. 120. 121. 122. 123. 124. 125. 355 and resistance, the ways in which one sometimes worked through the other, the fact that an enslaved person who at one point appeared to have accommodated might at another time be the leader of a revolt. See Sylvia Wynter, “Jonkonnu in Jamaica,” Jamaica Journal 4, no. 2 (June 1970): 34–48; and Kamau Brathwaite, Contradictory Omens: Cultural Diversity and Integration in the Caribbean (Mona, Jamaica: Savacou, 1974). Thomas, Vessels of Evil, 133. Thomas, Vessels of Evil, 137. Thomas is referring to Douglass’s description in Frederick Douglass, Narrative of the Life of Frederick Douglass, An American Slave (1845; repr., New York: Penguin…».",
+      "id_lote": "FP01-R072",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota que pone el ensayo junto a «Jonkonnu in Jamaica» de Wynter, sobre la relación entre acomodo y resistencia de los esclavizados. Es justamente el debate que la traducción consultada recoge en la p. 261.",
+      "limite": "La obra citada solo se consultó en traducción parcial al español (CLACSO 2017, de Casa de las Américas 96, 1978); las páginas que cita el libro remiten al original de Savacou (1974). Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "strachanparadise",
+      "b": "brathwaiteomens",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Ian Gregory Strachan, Paradise and Plantation: Tourism and Culture in the Anglophone Caribbean, 2002 (PDF, hoja 289): «…14. Long, History of Jamaica 2:270; Dickens, Bleak House. 15. Engels, Condition of the Working Class in England, 127-57. 16. Grey, Colonial Policy of Lord John Russell’s Administration 1:63. 17. Glissant, Caribbean Discourse, 31-34. 18. Beckford, Persistent Poverty, 22-23. 275 Notes to Pages 57-68 19. Weller, East Indian Indenture in Trinidad, 151-53; Brathwaite, Contradictory Omens, 44; Augier et al., Making of the West Indies, 210, 198. 20. Wynter, “Novel and History, Plot and Plantation,” 95-102. 21. Augier et al., Making of the West Indies, 193; Beckford, Persistent Poverty, 102-S. 22. E. Williams, British Historians and the West Indies, 87. 23. Augier et al., Making of the West…».",
+      "id_lote": "FP01-R073",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con localizador (p. 44) sobre los trabajadores contratados de la India.",
+      "limite": "La obra citada solo se consultó en traducción parcial al español (CLACSO 2017, de Casa de las Américas 96, 1978); las páginas que cita el libro remiten al original de Savacou (1974). Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "christensenrastawoman",
+      "b": "brathwaiteomens",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Jeanne Christensen, Rastafari Reasoning and the RastaWoman: Gender Constructions in the Shaping of Rastafari Livity, 2014 (EPUB, sección 9): «…“colored, Afro-Saxon and Afro-Caribbean (the folk).” My term “Afro-Creole” refers to the last of these groups, and is intended to connect this population to Brathwaite’s unexpected outcome of creolization. The term currently in use in Jamaica to refer to this population is African-Jamaican. Kamau Brathwaite, Contradictory Omens (Mona: Savacou, 1974), 38–9. 2. Melville Herskovits, The Myth of the Negro Past (Boston: Beacon Press Edition, 1941). 3. Roger Bastide proposes that Herskovits “progressively ref».",
+      "id_lote": "FP01-R074",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con localizador (pp. 38–9): Christensen toma de Brathwaite los tres grupos «colored, Afro-Saxon and Afro-Caribbean (the folk)» y llama «Afro-Creole» al último. Ese pasaje no está en la traducción parcial consultada.",
+      "limite": "Ejemplar EPUB sin paginación impresa: el localizador es la sección del archivo. La obra citada solo se consultó en traducción parcial al español (CLACSO 2017, de Casa de las Américas 96, 1978); las páginas que cita el libro remiten al original de Savacou (1974). Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "kutzinskisugar",
+      "b": "brathwaiteomens",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Vera M. Kutzinski, Sugar's Secrets: Race and the Erotics of Cuban Nationalism, 1993 (PDF, hoja 226): «…8. Despite campaign promises from both the Moderate and the Lib¬ eral parties, not a single black politician came into office in 1908. The PIC was outlawed in 1910 with the posthumous passage of what is known as the Ley Morua, named after Martin Morua Delgado, one of Cuba’s fore¬ most “colored” politicians at the time. 9. See Edward Kamau Brathwaite, Contradictory Omens: Cultural Diversity and Integration in the Caribbean, and his “The African Pres¬ ence in Caribbean Literature”; Glissant, Caribbean Discourse; Judith Berzon, Neither White nor Black: The Mulatto Character in American Fiction; Kutzinski, Against the American Grain; and Sneja Gunew, “De¬ naturalizing Cultural…».",
+      "id_lote": "FP01-R075",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota que pone el ensayo junto a Glissant y a «The African Presence in Caribbean Literature», en la discusión cubana sobre el mestizaje.",
+      "limite": "La obra citada solo se consultó en traducción parcial al español (CLACSO 2017, de Casa de las Américas 96, 1978); las páginas que cita el libro remiten al original de Savacou (1974). Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "wynterunsettling",
+      "b": "cesaire",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Sylvia Wynter, «Unsettling the Coloniality of Being/Power/Truth/Freedom», CR: The New Centennial Review 3, n.º 3, 2003 (PDF, p. 327): «…human, Man, and therefore as insights into the necessarily adaptive truth-for nature of the overall system of knowledge that is enacting of these processes, then the following linkages can be made. Linkages not only to Aimé Césaire’s recognition of the same “demotivating” processes at work in ensuring the subordination of the decolonized in his Discourse on Colonialism (1960), but also to the multiple challenges mounted during the sixties—both at the global level by anticolonial activists and by activists in Europe, and then in the United States by Blacks and a range of other nonwhite groups, together with feminists and».",
+      "id_lote": "FP01-R086",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Wynter abre una sección con un epígrafe del Discurso y en la p. 327 vincula su argumento al reconocimiento que hace Césaire de los procesos que mantienen subordinados a los descolonizados. Cierra el ensayo con la ciencia de la palabra que Césaire pidió en 1946.",
+      "limite": "El ensayo cita la traducción inglesa (Discourse on Colonialism, 1960 en el texto); el corpus cataloga la española: la paginación no es equivalente.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "wynterunsettling",
+      "b": "fanon",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Sylvia Wynter, «Unsettling the Coloniality of Being/Power/Truth/Freedom», CR: The New Centennial Review 3, n.º 3, 2003 (PDF, p. 331): «988, the physicist Hans Pagel would make a parallel call in his 1988 book The Dream of Reason: The Computer and the Rise of the Sciences of Complexity. His call, too, was for a new frontier to be opened onto a nonadaptive mode of human self-cognition: onto the possibility, therefore, of our fully realized autonomy of feelings, thoughts, behaviors. The true leap, Fanon wrote at the end of his Black Skins, White Masks, consists in introducing invention into existence. The buck stops with us. \u0001 NOTES 1. The epigraphs placed».",
+      "id_lote": "FP01-R087",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Fanon da el epígrafe de la última sección y la última palabra del ensayo: «The true leap, Fanon wrote at the end of his Black Skins, White Masks, consists in introducing invention into existence».",
+      "limite": "El ensayo cita la traducción inglesa (1967) y el original (1952); el corpus cataloga la española.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "kamugishabeyond",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Aaron Kamugisha, Beyond Coloniality: Citizenship and Freedom in the Caribbean Intellectual Tradition, 2019 (PDF, hoja 213): «…Wynter gives priority to the Caribbean intellectual tradition over Foucault in her essay “Beyond the Word,” 640. 135. Wynter, “Ceremony Must Be Found.” 136. Wynter, “Ceremony Must Be Found,” 25. 137. Wynter, “Ceremony Must Be Found,” 29–30. 198 | Beyond Coloniality 138. Wynter, “Ceremony Must Be Found,” 30, 33. 139. Wynter, “Unsettling the Coloniality,” 287–88, my italics. 140. Wynter, “Pope Must Have Been Drunk,” 28; Pagden, Fall of Natural Man. 141. Wynter, “1492,” 38. 142. Wynter, “1492,” 38. 143. Wynter, “Columbus, the Ocean Blue, and Fables That Stir the Mind: To Reinvent the Study of Letters,” in Poetics of the Americas: Race, Founding, and…».",
+      "id_lote": "FP01-R088",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Kamugisha cita el ensayo una y otra vez en las notas del capítulo sobre Wynter (pp. 269, 287–88, 298, 306, 313, 319, 327). Lo usa como punto de llegada de la obra de Wynter. Cotejado: las pp. 287–88 hablan del paso al código razón/sensualidad.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "owensupside",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Imani D. Owens, Turn the World Upside Down: Empire and Unruly Forms of Black Folk Culture in the U.S. and Caribbean, 2023 (PDF, hoja 200): «Paul Bishop’s “Speaking of Poetry,” which begins: “the ceremony must be found that will wed Desdemona to the huge Moor,” Shakespeare’s Othello.120 Such a ceremony cannot be found because, as Tiffany Lethabo King explains, “the wedding, as it is imagined within humanism and as a function of instituting the human, has no protocol or performative act that can yet announce Othello as a man.”121 As Wynter elaborates in “Unsettling the Coloniality of Being,” the ceremony is in fact 186 PERFORMING THE ARCHIVE unthinkable due to the ways in which the Western bourgeois conception of Man “overrepresents itself as if it were the human itself.”122 Yet this is not the end of the story. A subsequent essay, “The Ceremony Found,” answers and revises the…».",
+      "id_lote": "FP01-R089",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Owens explica con Wynter por qué la ceremonia no puede encontrarse: el Hombre burgués occidental «overrepresents itself as if it were the human itself». Cotejado: la frase está en la p. 260.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "mckittrickwynter",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Katherine McKittrick (ed.), Sylvia Wynter: On Being Human as Praxis, 2015 (PDF, hoja 107): «…If this reading of her work can contribute to the formulation of critical projects that address the pressing political matters of the global present, I hope this discussion encourages analyses centered on the notion of humanity and the colonial project to engage Wynter’s subtle but profound writing of the colonial at the center of the Kingdom of Man. The Naturalization of Man In “Unsettling the Coloniality of Being / Power / Truth / Freedom: Toward the Human, after Man, Its Overrepresentation—An Argument,” Sylvia Wynter outlines the potential retrieval of the human (us, all of us, the “human species”) from the bowels of the oversized figure of the human subject produced by modern philosophical and…».",
+      "id_lote": "FP01-R090",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Un capítulo entero del volumen se abre con el ensayo: «In “Unsettling the Coloniality…”, Sylvia Wynter outlines…». El libro lo cita además por páginas en casi todos los capítulos (264, 278, 288, 313, 319, 322, 326, 328).",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "rifkinfictions",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Mark Rifkin, Fictions of Land and Flesh: Blackness, Indigeneity, Speculation, 2019 (PDF, hoja 28): «…ultimately shapes or overdetermines the terms, dynamics, and possibilities for change for what is understood as the system as a w ­ hole (call it coloniality, racial capitalism, modernity, the world-­system, ­etc.). Wynter argues that a specific Eurocentric way of envisioning what it means to be ­human, a “genre of the h ­ uman” that she refers to as “Man,” has come to dominate global po­liti­cal economy.14 In “Unsettling the Coloniality of Being/ Power/Truth/Freedom,” Wynter suggests that “the strug­gle of our new millennium ­will be one between the ongoing imperative of securing the well-­being of our pre­sent ethnoclass (i.e., Western bourgeois) conception of the h ­ uman, 15 Man, which overrepresents itself as if it ­were the…».",
+      "id_lote": "FP01-R091",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Rifkin cita textualmente la tesis del ensayo, la lucha del nuevo milenio contra la sobrerrepresentación del Hombre, y la usa para su lectura de negritud e indigeneidad. Cotejado: la cita está en la p. 260.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "yountaesecular",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. An Yountae, The Coloniality of the Secular: Race, Religion, and Poetics of World-Making, 2024 (PDF, hoja 190): «…Slabodsky, Decolonial Judaism; Renton and Gidley, Antisemitism and Islamophobia in Europe; and Abbasi, “Islam, Muslims, and the Coloniality of Being.” 21 Save a few occasional appearances as a foil, that is, religion as the driving force of missionary activities and colonial oppression. 22 Maldonado-Torres, “Race, Religion, and Ethics,” 691–92. 23 Wynter, “Beyond the Word of Man”; Wynter, “Unsettling the Coloniality of Being/Power/Truth/Freedom.” 24 Jennings, The Christian Imagination, 75–76. 25 Hanke, Aristotle and the American Indians, 124. 26 Aristotle, The Politics, 1254 a8. 27 Hanke, Aristotle and the American Indians, 47. 28 Koskenniemi, “Empire and International Law,” 13. 29 Koskenniemi, “Empire and…».",
+      "id_lote": "FP01-R092",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "An Yountae remite a la obra en una nota.",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "lara",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Ana-Maurine Lara, Queer Freedom: Black Sovereignty, 2020 (PDF, hoja 20): «…Black sovereignty, because the state requires a “singular timeline”25 wherein the plurality of being and becoming is already configured as extraneous and, in some cases, impossible. The state in the Caribbean (where this ofrenda gathers its materials), however, brings up additional problems. Is the state in the Caribbean a neocolonial 22 See Sylvia Wynter, “Unsettling the Coloniality of Being/Power/Truth/Freedom: Towards the Human, After Man, Its Overrepresentation—An Argument,” CR: The New Centennial Review 3, no. 3 (2003): 257–337; Anibal Quijano, “Coloniality of Power and Eurocentrism in Latin America,” International Sociology 15, no. 2 (2000): 215–32. Listen to Bob Marley’s…».",
+      "id_lote": "FP01-R093",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Ana-Maurine Lara remite a la obra en una nota.",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "boguesafterman",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Anthony Bogues (ed.), After Man, Towards the Human: Critical Essays on Sylvia Wynter, 2006 (PDF, hoja 224): «…Princeton University Press, 2000). For an exploration of decolonization within the field of Western philosophy see Nelson Maldonado-Torres, ‘Latin American Thought and the Decolonization of Western Philosophy’, The American Philosophical Association Newsletter on Hispanic/Latinos Issues in Philosophy 100, no.1 (Spring 2001). 27. For a recent and important effort in this direction see Sylvia Wynter, ‘Unsettling the Coloniality of Being/Power/Truth/Freedom: Towards the Human, After Man, Its Overrepresentation: An Argument’, The New Centennial Review 3, no. 3 (2003): 257-337. 28. For an analysis of the epistemological contributions of Fanon and other Third-World intellectuals see the work of Chela Sandoval, Methodology of the…».",
+      "id_lote": "FP01-R094",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota del volumen colectivo dedicado a Wynter, que nació del seminario de 2001 en Mona donde se presentó una versión del ensayo.",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "creolizingcritical",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Benjamin P. Davis y Kris F. Sealey (eds.), Creolizing Critical Theory: New Voices in Caribbean Philosophy, 2024 (EPUB, sección 7): «…to be mapped on phenotypical and religio-cultural differences between human variations” and/or population groups, while the new idea of order was now to be defined in terms of degrees of rational perfection/imperfection.” Man 2 is ( homo oeconomicus )—supposedly natural hierarchical human difference is now internalized as a split within the biological itself (through race). Sylvia Wynter , “ Unsettling the Coloniality of Being/Power/Truth/Freedom: Towards the Human, After Man, Its Overrepresentation —An Argument ,” CR : The New Centennial Review 3, no. 3 (2003, 296 ): 257 – 337 , https://doi.org/10.1353/ncr.2004.0015 . 6 . Scott and Wynter , 153 . 7 . Theod».",
+      "id_lote": "FP01-R095",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con cita textual sobre Man2 (p. 296). Cotejada: la cita está en la p. 296.",
+      "limite": "Ejemplar EPUB sin paginación impresa: el localizador es la sección del archivo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "aftershocks",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Bonilla & LeBrón (eds.), Aftershocks of Disaster (huracán María), 2019 (PDF, hoja 143): «…Hilda Lloréns, Imaging the Great Puerto Rican Family: Framing Nation, Race and Gender during the American Century (Lanham, MD: Lexington Books, 2014). See also Allan Sekula, “The Body and the Archive,” October 39 (1986): 3–64; Walcott, “The Antilles,” Nobel Lecture; Sylvia Wynter, “Unsettling the Coloniality of Being/Power/Truth/Freedom: Towards the Human, after Man, Its Overrepresentation —an Argument,” CR: The New Centennial Review 3, no.3 (2003): 257–337. 13. Hilda Lloréns, “Imaging Disaster: Puerto Rico through the Eye of Hurricane María,” Transforming Anthropology 26, no. 2 (2018): 136–56. 14.…».",
+      "id_lote": "FP01-R096",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Bonilla & LeBrón remite a la obra en una nota.",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "meeks_postcolonial",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Brian Meeks, After the Postcolonial Caribbean: Memory, Imagination, Hope, 2022 (EPUB, sección 20): «214. The quote within her excerpt is from Neil Roberts, Freedom as Marronage , University of Chicago Press, Chicago, 2015, 10. 60 It is nearly impossible to single out any of Wynter’s many, complex and subtle writings, without listing them all as Kamugisha does. Nonetheless, on the foregrounding of the quest for a reconstituted notion of the human, I have found this article particularly useful: Sylvia Wynter, “Unsettling the Coloniality of Being/Power/Truth/Freedom: Towards the Human, after Man, Its Overrepresentation— an Argument,” CR: The New Centennial Review 3, no. 3 (Fall 2003): 257–337. 61 See Kamugisha, Beyond Coloniality , 207. 62 Beyond Coloniality , 213. 63 Beyond Coloniality , 214. 64 See for example, Anthony Bogues,».",
+      "id_lote": "FP01-R097",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota en la que Meeks dice que, entre todos los escritos de Wynter, este es el que le ha resultado más útil para pensar lo humano reconstituido.",
+      "limite": "Ejemplar EPUB sin paginación impresa: el localizador es la sección del archivo. Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "deloughrey",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Elizabeth M. DeLoughrey, Allegories of the Anthropocene, 2019 (PDF, hoja 210): «…Paul J. Crutzen, “Geology of Mankind,” Nature 415 (2002): 23. Malm and Hornborg argue that it is “sociogenic” rather than anthropogenic: Andreas Malm and Alf Hornborg, “The Geology of Mankind? A Critique of the Anthropocene Narrative,” Anthropocene Review 1, no. 1 (2014): 62–69. Sylvia Wynter, “Unsettling the Coloniality of Being/Power/Truth/Freedom: Towards the Human, After Man, Its Overrepresentation—An Argument,” cr: The New Centennial Review 3, no. 3 (2003): 257–331, 260. Joni Adamson, “We Have Never Been Anthropos: From Environmental Justice to Cosmopolitics,” in Environmental Humanities: Voices from the…».",
+      "id_lote": "FP01-R098",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Elizabeth M. DeLoughrey remite a la obra en una nota.",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "allenpaisantcesaire",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Jason Allen-Paisant, Engagements with Aimé Césaire: Thinking with Spirits, 2024 (PDF, hoja 114): «…Lang and Ustick, 1796), 254–259; A. R. J. Turgot, ‘Plan de deux discours sur l’histoire universelle’, Oeuvres de M Turgot, Tome 2, ed. P. S. Dupont de Nemours (Paris: impr. de Delence, [1751] 1808), 212. ²⁴ Charles Olson, Collected Prose (Berkeley: University of California Press, 1997), 251. ²⁵ Wynter, ‘Ethno or Sociopoetics’, 391. ²⁶ Sylvia Wynter, ‘Unsettling the Coloniality of Being/Power/Truth/Freedom: Towards the Human, after Man, Its Overrepresentation—an Argument’, CR: The New Centennial Review 3 (2003): 257–337; 288. ²⁷ It should be no surprise, given her project to define the outlines of a new human, that the work of Sylvia Wynter repeatedly invokes Aimé Césaire.…».",
+      "id_lote": "FP01-R099",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con localizador (p. 288), en un capítulo que lee a Césaire con Wynter.",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "christensenrastawoman",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Jeanne Christensen, Rastafari Reasoning and the RastaWoman: Gender Constructions in the Shaping of Rastafari Livity, 2014 (EPUB, sección 13): «…Routledge Press, 2000), 32. 27. Henry, Caliban’s Reason, 32. 28. Maureen Warner-Lewis, “African Continuities in Rastafari Belief System,” Caribbean Quarterly, 39 (1993), 114. 29. Sylvia Wynter, “Unsettling the Coloniality of Being/Power/Truth/Freedom,” New Centennial Review, 3.3 (2003), 257–337. 30. I was told this story on a number of occasions by several of the brethren. It has become part of the oral tradition of Rastafari.».",
+      "id_lote": "FP01-R100",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Jeanne Christensen remite a la obra en una nota.",
+      "limite": "Ejemplar EPUB sin paginación impresa: el localizador es la sección del archivo. Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "goldbergabolition",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Jess A. Goldberg, Abolition Time: Grammars of Law, Poetics of Justice, 2024 (PDF, hoja 244): «…My thinking on “the Human,” which influences my constant capitalization of the word when referring to the conceptual figure of the Human as distinct from the biological species, is most strongly influenced by Sylvia Wynter, as my language makes reference to her foundational essay “Unsettling the Coloniality of Being/Power/Truth/Freedom: Towards the Human, after Man, Its Overrepresentation—­an Argument,” CR: The New Centennial Review 3, no. 3 (2003): 257–­337. Wynter’s work influences both Dylan 230 N ot e s to C hap t e r O n e Rodríguez and Eric A. Stanley, whom I invoke in the last clause of the…».",
+      "id_lote": "FP01-R101",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota que declara el ensayo como la influencia principal de la autora en su uso de «the Human».",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "scottlewisscammers",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Jovan Scott Lewis, Scammer's Yard: The Crime of Black Repair in Jamaica, 2020 (PDF, hoja 202): «…Introduction 1. Elizabeth Commons is a pseudonym, but it is in the typical style of neighborhood names in Jamaica. 2. Austin, Urban Life in Kingston, Jamaica, 43; see chapters 3 and 8 for in-­ depth discussions on yard life. 3. When Jamaicans have moved abroad, they become “Yardies,” sometimes problematically, but always meaningfully. 4. Wynter, “Unsettling the Coloniality,” 325. 5. To be clear, when I say impoverished, I mean that there is a powerful, capacious, general category of “the poor” that many residents I spoke to identified with. For them, there were none of the distinctions academics would draw between the “rural,” “urban,” “working,” or “extreme” poor. For…».",
+      "id_lote": "FP01-R102",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con localizador (pp. 321, 325) sobre la categoría de los pobres. Cotejada: la p. 325 trata de los pueblos pobres de piel oscura asimilados a la categoría del Negro.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "loweintimacies",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Lisa Lowe, The Intimacies of Four Continents, 2015 (PDF, hoja 248): «…These accounts elide “coloniality” as the material and epistemological conditions for the rise of Eu­ro­pean modernity and naturalize the Eurocentric philosophy of being, which Sylvia Wynter describes as a par­tic­u­lar “ethno-­cultural” philosophy in which Western man has come to “overrepresent” itself as if it ­were the “human” itself. See Sylvia Wynter, “Unsettling the Coloniality of Being/Power/Truth/Freedom: Towards the Human, after Man; Its Overrepresentation—­An Argument,” New Centennial Review 3, no. 3 (fall 2003): 257–337. It should be evident that contrary to the understanding that governing through “liberty” overcame older forms of unfreedom, we must nuance the ways…».",
+      "id_lote": "FP01-R103",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota que resume la tesis: el Hombre occidental se «sobrerrepresenta» como lo humano mismo.",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "creolizingarendt",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Marilyn Nissim-Sabat y Neil Roberts (eds.), Creolizing Hannah Arendt, 2024 (PDF, hoja 134): «…Cambridge University Press, 2008), 1. 34. V. Y. Mudimbe, The Idea of Africa (Bloomington: University of Indiana Press, 1994). 35. Sylvia Wynter, “1492: A New World View,” in Race, Discourse, and the Origins of the Americas: A New World View, eds. Vera Lawrence Hyatt and Rex Nettleford (Washington, DC: Smithsonian Institution Press, 1995), 5–57. 36. Wynter, “1492,” 26. 37. Wynter, “1492,” 27. 38. Sylvia Wynter, “Unsettling the Coloniality of Being/Power/Truth/Freedom: Towards the Human, After Man, Its Overrepresentation—An Argument,” CR: The New Centennial Review 3 (3), 2003: 308. 39. Arendt, The Human Condition, 105, 232, 296–97, 306–9. 40. Ronald Judy, “Kant and the Negro,” Surfaces 1, 1991: 10. 124 ﻿﻿Thomas Meagher﻿﻿﻿﻿ 41. Lewis R.…».",
+      "id_lote": "FP01-R104",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con localizador (p. 308), después de dos notas sobre «1492».",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "islandfutures",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Mimi Sheller, Island Futures: Caribbean Survival in the Anthropocene, 2020 (EPUB, sección 19): «…54 Averill, liner notes, Alan Lomax’s Recordings in Haiti , 101–2. 6. Sexual Power 1 Gayle, “Timeline.” 2 Spillers, “Mama’s Baby, Papa’s Maybe”; Weheliye, Habeas Viscus . 3 Weheliye, Habeas Viscus , 90–91, 50. 4 Wynter, “Unsettling the Coloniality,” 260–61, cited in Weheliye, Habeas Viscus , 28–29. 5 Daigle and Dodds, “ UN Peacekeepers.” 6 The Haiti Gender Shadow Report , 3–4. 7 The Haiti Gender Shadow Report , 2. 8 The Haiti Gender Shadow Report , 3–4. 9 The Haiti Gender Shado».",
+      "id_lote": "FP01-R105",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota de segunda mano: Sheller cita las pp. 260–61 a través de Habeas Viscus de Weheliye.",
+      "limite": "Ejemplar EPUB sin paginación impresa: el localizador es la sección del archivo. Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "roberts",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Neil Roberts, Freedom as Marronage, 2015 (PDF, hoja 222): «…We shall see that the alienation of the black man is not an individual question. Alongside phylogeny and ontogeny, there is sociogeny. . . . society, unlike biochemical processes, does not escape human influence. Man is what brings society into being” (Black Skin, White Masks, xv). For other appreciations of Fanon on sociogenesis, consult sylvia Wynter, “Unsettling the Coloniality of being/Power/truth/Freedom,” 2003; Paul Gilroy, “Fanon and the value of the human,” 2011. Fanon, Black Skin, White Masks, 205. Frantz Fanon, The Wretched of the Earth, 2004 [1961], 138, 239, translation modified. Fanon’s Year Five of the Algerian Revolution (1959) ends with a similar declaration: a…».",
+      "id_lote": "FP01-R106",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota sobre Fanon y la sociogénesis que remite a Wynter. Roberts la vuelve a citar en otras tres notas.",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "maldonadoagainstwar",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Nelson Maldonado-Torres, Against War: Views from the Underside of Modernity, 2008 (PDF, hoja 328): «…And for considerations of the coloniality of being in relation to the coloniality of power and knowledge, see Maldonado-Torres, “On the Coloniality of Being”; Maldonado-Torres, “The Topology of Being and the Geopolitics of Knowledge,” 29–56; Mignolo, “Decires fuera de lugar,” 9–32; Mignolo, “Os esplendores e as misérias da ‘ciência,’” 667–709; and Wynter, “Unsettling the Coloniality of Being/Power/Truth/Freedom,” 257–337. See Levinas, “Transcendence and Evil,” 183–85. On de-colonial love, see Sandoval, Methodology of the Oppressed, 144–46. My analysis of Don Quixote in this paragraph only aims to make explicit Levinas’s discussion of this character in the preface to the Spanish…».",
+      "id_lote": "FP01-R107",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nelson Maldonado-Torres remite a la obra en una nota.",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "zambrana",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Rocío Zambrana, Colonial Debts: The Case of Puerto Rico, 2021 (EPUB, sección 14): «Challenge of Praxis , ed. Stefano Giachetti Ludovisi (London: Ashgate, 2015). 116 Quijano, “El Fantasma del desarrollo en Am é rica Latina,” 39. See also Sylvia Wynter’s key texts, “1492: A New World View,” in Race, Discourse, and the Origin of the Americas: A New World View , ed. Sylvia Wynter, Vera Lawrence Hyatt, and Rex Nettleford (Washington, DC: Smithsonian Institution Press, 1995), and “Unsettling the Coloniality of Being/Power/Truth/Freedom: Towards the Human, After Man, Its Overrepresentation—An Argument,” CR : The New Centennial Review 3, no. 3 (2003). Relevant here as well are Enrique Dussel, The Invention of the Américas: The Eclipse of “the Other” and the Myth of Modernity , trans. Michael D. Barber (New…».",
+      "id_lote": "FP01-R108",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Rocío Zambrana remite a la obra en una nota.",
+      "limite": "Ejemplar EPUB sin paginación impresa: el localizador es la sección del archivo. Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "jacksonbeyond",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Shona N. Jackson, Beyond Constraint: Middle Passages of Blackness and Indigeneity, 2024 (PDF, hoja 348): «…32 Wynter, “Columbus and the Poetics,” 276. 33 Wynter, “Beyond Miranda’s Meanings,” 120 (“Marxian and not-­Marxian”); 119 (“gender, and not-­gender”). 34 Wynter, “Beyond Miranda’s Meanings,” 116. “Degodded” is Wynter’s term to signal the stripping of cosmogonic origin from blacks who ­were enslaved, and the secular turn in ­Europe. See “1492: A New World View” and “Unsettling the Coloniality.” 35 Wynter, “Beyond Miranda’s Meanings,” 115. 36 Wynter, “Beyond Miranda’s Meanings,” 124, n. 27. 37 Wynter, “Beyond Miranda’s Meanings,” 118. 328 Notes to Chapter Five 38 Wynter, “New Seville: Part One,” 26 (emphasis in original). “Land-­labour ratio” is the term she uses in the essays. See, for…».",
+      "id_lote": "FP01-R109",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Shona N. Jackson remite a la obra en una nota.",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "kingshoals",
+      "b": "wynterunsettling",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Tiffany Lethabo King, The Black Shoals: Offshore Formations of Black and Native Studies, 2019 (PDF, hoja 266): «…labor is that the Black female body as a new form on the seventeenth-­ century landscape in the Low Country and the Caribbean had to be reconciled with Black women’s role as workers on a new and foreign landscape. The Black female body did not axiomatically lend itself to easy comparisons with other working bodies. 21 On Man1 and Man 2, see Wynter, “Beyond the Categories of the Master Conception”; Sylvia Wynter, “Unsettling the Coloniality of Being/ Power/Truth/Freedom: Towards the Human, after Man, Its Overrepresentation—An Argument,” cr: New Centennial Review 3, no. 3 (Fall 2003): 257–337. 22 See McKittrick, “Plantation Futures.” 23 McKittrick, “Plantation Futures,” 11. 24 Snorton, Black on Both Sides, 84. 25 Jaime Amparo Alves, “From…».",
+      "id_lote": "FP01-R110",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota sobre Man1 y Man2 junto a «Beyond the Categories of the Master Conception». King trabaja con Wynter a lo largo de todo el libro.",
+      "limite": "Cita en nota: documenta la lectura; el alcance en el argumento queda por precisar leyendo el pasaje completo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "hallpluralismo",
+      "b": "mgsmithplural",
+      "tipo": "disonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": true,
+        "clase": "crítica explícita",
+        "argumento": "Hall concede el «pluralismo cultural» en sentido débil y niega la «sociedad plural» de Smith: la formulación encubre la conexión entre las formas institucionales y la dominación de los amos (p. 128)."
+      },
+      "fuente": "Verificada en el cuerpo del texto. Stuart Hall, «Pluralismo, raza y clase en la sociedad Caribe» [1977], en Discurso y poder, Huancayo, 2013 (PDF, p. 128): « Podemos entender ya de qué modo cabe definir esta pauta como «culturalmente pluralista» en el sentido de que «contenía secciones que practicaban formas distintas de una misma institución». En cambio, resulta mucho más dudosa que (como lo dice Smith en la fase siguiente) pueda extenderse esto en el sentido de decir que se trataba de una «sociedad plural», esto es, una «sociedad dividida en sectores, cada uno de las cuales practicaba culturas diferentes»; en efecto, esta formulación encubre la conexión existente entre las distintas formas institucionales, y también el papel determinante que desempeño la sociedad «de los amos» en el…». También en la p. 116: «…Este concepto, derivado de la obra de Furnivall (1948), ha quedado considerablemente ampliado y desarrollado, en particular por M. G. Smith (1955 y 1965), con una amplia referencia al Caribe, y más recientemente, una cierta extrapolación a las sociedades africanas (1969). Por consiguiente, es indispensable exponer brevemente el concepto de «sociedad plural». ¿En qué medida cabe decir que el tipo modal de estratificación del Caribe engendra…».",
+      "id_lote": "FP01-R122",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Hall expone la sociedad plural de Smith y la acepta solo en su sentido débil: hay secciones que practican formas distintas de una misma institución. Rechaza el paso siguiente, el de una sociedad dividida en sectores con culturas diferentes, porque oculta la conexión entre las formas y el papel determinante de la sociedad de los amos.",
+      "limite": "Disonancia explícita, por título y año (Smith, 1965). Hall acepta parte del modelo: es una corrección, no un rechazo total.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      },
+      "objeto_disonancia": {
+        "texto": "Si la sociedad caribeña es una sociedad plural de secciones con culturas distintas o un solo sistema jerárquico articulado por raza, color y clase.",
+        "estado": "establecido",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "hallpluralismo",
+      "b": "brathwaitecreolesociety",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto y la bibliografía. Stuart Hall, «Pluralismo, raza y clase en la sociedad Caribe» [1977], en Discurso y poder, Huancayo, 2013 (PDF, p. 125): «…En vez de una descripción detallada de la estructura social dominada por la plantación basada en la esclavitud (Patterson, 1967; Goveia, 1965; Hall, 1962 y 1964; Braithwaite, 1967 y 1971; Curtin, 1969; Beckford, 1972), compendiemos un cierto número de consideraciones que guardan una relación directa con nuestro tema actual. 1. En esa fase de crisol fue cuando se estableció la identificación absoluta entre la raza, el color de la piel y la…». Bibliografía, p. 147: «…BRATHWAITE, E. 1967. Jamaican slave society. Race, vol. IX, págs... 275-284 ——. 1971. Creole society in Jamaica. Oxford University Press.…». Y la tesis, p. 129: «…4. La alternativa cultural más profunda a la dominación cultural, que empieza al surgir la sociedad de plantación basada en la esclavitud y que prosigue en la época de la sociedad colonial, es la «criollización». En la medida en que surgen unos vínculos culturales que en cierto grado quedan entreverados en la disposición jerárquica de los grupos y las pautas institucionales, su forma más auténtica es la cultura criolla. Resulta difícil definir esta…».",
+      "id_lote": "FP01-R123",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Hall pone Creole Society entre las descripciones de la sociedad de plantación que da por sabidas y, como Brathwaite, hace de la criollización la alternativa más honda a la dominación cultural.",
+      "limite": "En el cuerpo la cita es una enumeración con el nombre mal escrito («Braithwaite, 1967 y 1971»); la bibliografía la identifica: «BRATHWAITE, E. […] 1971. Creole society in Jamaica».",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "hallpluralismo",
+      "b": "pattersonsociology",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Stuart Hall, «Pluralismo, raza y clase en la sociedad Caribe» [1977], en Discurso y poder, Huancayo, 2013 (PDF, p. 128): «…Hay distinciones paralelas en la sociedad «esclava», por ejemplo, entre los esclavos domésticos, los braceros agrícolas, los carpinteros, los albañiles, los calderos, los esclavos errantes, etc. (entre otros, Patterson, 1967); pero, en relación con la sociedad blanca, los esclavos, como grupo, se parecen más a una casta que a una clase. Estas distinciones de categoría y de posición destacan el marco jerárquico en el…». También en la p. 125, entre las descripciones de la sociedad de plantación.",
+      "id_lote": "FP01-R124",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Hall toma de Patterson las distinciones internas de la población esclavizada para argumentar que, frente a los blancos, los esclavos eran más una casta que una clase.",
+      "limite": "Cita de apoyo, sin discusión de la tesis de Patterson.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "hallpluralismo",
+      "b": "beckfordpersistent",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Stuart Hall, «Pluralismo, raza y clase en la sociedad Caribe» [1977], en Discurso y poder, Huancayo, 2013 (PDF, p. 146): «…están en la misma fase de burguesía nacional de su desarrollo es por lo menos tan importante hoy, para perfeccionar relativamente el modelo de la sociedad caribe, como las comparaciones entre sociedades similares de esa misma zona. A este respecto, por ejemplo, el análisis comparado que ha hecho Beckford de la sociedad caribe en relación con otras «sociedades/economías de plantación» es muy esclarecedor, en particular con respecto a la inserción incompleta de sectores étnicos en las pautas nacionales, aunque no sea éste su tema principal de interés (Beckford 1972). Como el…».",
+      "id_lote": "FP01-R125",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Hall juzga «muy esclarecedor» el análisis comparado de Beckford sobre las economías de plantación para pensar la inserción incompleta de los grupos étnicos en la nación.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "halltriangulo",
+      "b": "hallpluralismo",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Stuart Hall (Kobena Mercer, ed.), El triángulo funesto: raza, etnia, nación, 2019 (PDF, hoja 30): «…Sin embargo, merece comentario cómo la recepción académica de Hall en eeuu tuvo cierta tendencia a pasar por alto el concepto clave de «articulación» en sus textos sociológicos, como por ejemplo «Pluralism, Race, and Class in Caribbean Society» [Pluralismo, raza y clase en la sociedad caribeña] (1978) y «Race, Articulation, and Societies Structured in Dominance» [Raza, articulación y sociedades estructuradas en la dominación] (1980), ya que este trabajo anterior sentó las bases del modo relacional en el que Hall siempre…».",
+      "id_lote": "FP01-R126",
+      "lote_incorporacion": "FP01-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "En la introducción, Kobena Mercer señala que la recepción de Hall en Estados Unidos pasó por alto el concepto de articulación de sus textos sociológicos, y pone este ensayo como primer ejemplo: el trabajo que sentó las bases de su manera relacional de pensar raza, etnia y nación.",
+      "limite": "La relación la establece el editor del volumen, no Hall. El texto cita el ensayo en inglés (1978); la edición consultada es la española.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP01, propuesta asistida)",
+        "fecha": "2026-12-06"
       }
     }
   ],
