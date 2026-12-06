@@ -3,9 +3,9 @@
     "titulo": "Con el agua de por medio",
     "subtitulo": "Atlas para una antropología archipiélica",
     "responsable": "Grupo de Investigación Pensamiento Caribe",
-    "version": "1.52.0",
+    "version": "1.53.0",
     "fecha": "2026-12-06",
-    "nota_version": "1.52.0 · Ficha pendiente FP02 (06-12-2026): entra El negro en Costa Rica (1972), de Carlos Meléndez Chaverri y Quince Duncan, el primer libro sobre la comunidad antillana de Limón escrito desde Costa Rica, con 6 relaciones con pasaje. Dos son disonancias: Bourgois discute la imagen de los trabajadores antillanos como dóciles y Harpelle el papel que el libro da a Figueres en 1948. Queda aplazada una relación que solo consta en una bibliografía (Chambers). 1.51.1 · Localizadores del lote FP01 (06-12-2026): 43 relaciones que remiten a The Development of Creole Society, Contradictory Omens o «Unsettling the Coloniality» citaban la hoja del ejemplar digital y ahora indican también la página impresa, que es la que ve el lector. Sin cambios en obras ni relaciones. 1.51.0 · Fichas pendientes FP01 (06-12-2026): cuatro obras nuevas con dictamen de la dirección académica, que ponen en el atlas el debate entre sociedad criolla y sociedad plural: The Development of Creole Society in Jamaica y Contradictory Omens, de Kamau Brathwaite; «Unsettling the Coloniality of Being/Power/Truth/Freedom», de Sylvia Wynter, y «Pluralismo, raza y clase en la sociedad caribeña», de Stuart Hall. Setenta y cinco relaciones con pasaje, cuatro de ellas disonancias: Brathwaite contra M. G. Smith en 1971 y en 1974, Brathwaite contra Patterson y Hall contra Smith. Cuarenta y siete citas que solo aparecen en bibliografías quedan aplazadas.",
+    "nota_version": "1.53.0 · Lote FP02 (06-12-2026): entra «Jonkonnu in Jamaica» (1970), de Sylvia Wynter, el ensayo que distingue la criollización como imitación de la indigenización como resistencia secreta, con 14 relaciones con pasaje. Una es disonancia: Brathwaite, en Contradictory Omens, rechaza la distinción. Quedan aplazadas seis relaciones que solo constan en bibliografías. 1.52.0 · Ficha pendiente FP02 (06-12-2026): entra El negro en Costa Rica (1972), de Carlos Meléndez Chaverri y Quince Duncan, el primer libro sobre la comunidad antillana de Limón escrito desde Costa Rica, con 6 relaciones con pasaje. Dos son disonancias: Bourgois discute la imagen de los trabajadores antillanos como dóciles y Harpelle el papel que el libro da a Figueres en 1948. Queda aplazada una relación que solo consta en una bibliografía (Chambers). 1.51.1 · Localizadores del lote FP01 (06-12-2026): 43 relaciones que remiten a The Development of Creole Society, Contradictory Omens o «Unsettling the Coloniality» citaban la hoja del ejemplar digital y ahora indican también la página impresa, que es la que ve el lector. Sin cambios en obras ni relaciones. 1.51.0 · Fichas pendientes FP01 (06-12-2026): cuatro obras nuevas con dictamen de la dirección académica, que ponen en el atlas el debate entre sociedad criolla y sociedad plural: The Development of Creole Society in Jamaica y Contradictory Omens, de Kamau Brathwaite; «Unsettling the Coloniality of Being/Power/Truth/Freedom», de Sylvia Wynter, y «Pluralismo, raza y clase en la sociedad caribeña», de Stuart Hall. Setenta y cinco relaciones con pasaje, cuatro de ellas disonancias: Brathwaite contra M. G. Smith en 1971 y en 1974, Brathwaite contra Patterson y Hall contra Smith. Cuarenta y siete citas que solo aparecen en bibliografías quedan aplazadas.",
     "registro_interno": {
       "proposito": "Protocolo revisado de resonancia y disonancia (22-09-2026). Las categorías públicas del atlas siguen siendo resonancia y disonancia; este registro es interno y orienta la revisión editorial. El campo apoyo no crea categorías públicas ni cambia la interfaz.",
       "apoyo": {
@@ -24783,6 +24783,85 @@
       "revision": {
         "estado": "confirmada",
         "fundamento": "Las palabras a la primera edición (20 de octubre de 1972) declaran el propósito y las dos oleadas; el capítulo II documenta la llegada de 1872 y la vida del ferrocarril; el capítulo III, de Duncan, narra la comunidad antillana hasta 1972.",
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "k": "obra",
+      "arquitectura_recorrido": null,
+      "estado_recorrido": "confirmado",
+      "procedencia": "siembra nueva",
+      "procedencia_verificada": true,
+      "proceso": [
+        "siembra"
+      ],
+      "fuente_recorrido": [
+        "Lote FP02-2026-12-06: fichas pendientes del barrido inverso",
+        "expediente-FP02.md"
+      ],
+      "lote_incorporacion": "FP02-2026-12-06",
+      "id": "wynterjonkonnu",
+      "t": "Jonkonnu in Jamaica: Towards the Interpretation of Folk Dance as a Cultural Process",
+      "a": "Sylvia Wynter",
+      "y": "1970",
+      "y0": 1970,
+      "f": [
+        "creolizacion",
+        "memoria",
+        "colonialidad"
+      ],
+      "l": "jamaica",
+      "tr": "anglófono (Jamaica)",
+      "ap": "Wynter lee una danza de Navidad de los esclavizados como la huella de dos procesos. La criollización es una «falsa asimilación»: el dominado imita al amo para ganar prestigio. La indigenización es el proceso secreto por el que la cultura dominada sobrevive y resiste. Se arraiga en la parcela, en los dioses africanos que el Myal sostuvo y en el cuerpo que baila. Parte de Price-Mars: el africano se hizo nativo del Nuevo Mundo al «humanizar» el paisaje con dioses, espíritus y duppies. Es la primera formulación de la teoría que crece en Black Metamorphosis. Brathwaite la discutió en Contradictory Omens: para él basta una palabra, criollización, que ya es imitación y creación a la vez.",
+      "recorrido": "c8",
+      "recorridos_sec": [
+        "c9"
+      ],
+      "ed": "Jamaica Journal (Institute of Jamaica)",
+      "edicion_consultada": "Jamaica Journal 4, n.º 2, junio de 1970, pp. 34–48, en facsímil de la revista. Reeditado en We Must Learn to Sit Together and Talk About a Little Culture: Decolonizing Essays 1967–1984, Peepal Tree Press, Leeds, 2018, pp. 192–243.",
+      "lenguas_publicacion": [
+        "inglés"
+      ],
+      "operaciones": [
+        "elaborar un concepto",
+        "documentar una práctica",
+        "confrontar una categoría"
+      ],
+      "orillas": [
+        {
+          "lugar": "jamaica",
+          "funcion": "territorio estudiado"
+        },
+        {
+          "lugar": "haiti",
+          "funcion": "territorio comparado"
+        }
+      ],
+      "anclaje_cartografico": {
+        "funcion": "anclaje visual, no delimitación del territorio estudiado",
+        "fundamento": "Anclaje en Jamaica, donde se baila el Jonkonnu; Haití entra por Price-Mars como el antecedente de la revaloración del folclore."
+      },
+      "propuesta_clasificacion": {
+        "estado": "resuelta por dictamen",
+        "corrientes_candidatas": [
+          "creolizaciones_traducciones_opacidades",
+          "memorias_espiritualidades_archivos_vivos"
+        ],
+        "nota": "Expediente FP02 (6-dic-2026). El ensayo propone una teoría del cambio cultural, la indigenización, contra la criollización (C8); su materia es la danza, el Myal y la religión africana en Jamaica (C9). Propongo C8 como principal y C9 como secundaria.",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
+      },
+      "revision_previa": {
+        "estado": "pendiente_revision_con_texto",
+        "alcance": "Lectura completa de las quince páginas (pp. 34–48), en escaneo JPEG 2000 leído con reconocimiento óptico y cotejado con la imagen en los pasajes citados. Las hojas de Rob se llaman «Jonkonnu Wynter 1» y «2» (pp. 34 y 35) y «36» a «48» (pp. 36–48). La nota del editor dice que es una versión abreviada de un trabajo más largo y que se recortaron las notas.",
+        "responsable": "Preparación asistida del lote FP02; pendiente de dictamen de la dirección académica",
+        "fecha": "2026-12-06",
+        "fundamento": "El ensayo declara su tesis en la p. 34 (el Jonkonnu como agente y producto de un proceso de indigenización) y define la distinción entre criollización e indigenización en la p. 39; en la p. 43 precisa que la criollización ni siquiera es aculturación."
+      },
+      "nota_bibliografica": "Rob incorporó a la Biliografia el escaneo de las páginas de la revista el 6-dic-2026.",
+      "revision": {
+        "estado": "confirmada",
+        "fundamento": "El ensayo declara su tesis en la p. 34 (el Jonkonnu como agente y producto de un proceso de indigenización) y define la distinción entre criollización e indigenización en la p. 39; en la p. 43 precisa que la criollización ni siquiera es aculturación.",
         "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
         "fecha": "2026-12-06"
       }
@@ -58546,6 +58625,279 @@
       "apoyo": "documentada",
       "aspecto": "Gwendolyn Midlo Hall remite al libro en una nota del capítulo sobre las etnias africanas de la trata hacia Hispanoamérica, junto a los estudios sobre México y Centroamérica. Usa el capítulo de Meléndez sobre la esclavitud colonial en Costa Rica.",
       "limite": "Cita en nota. La capa de texto del PDF perdió los números (de nota y de página), así que no hay localizador impreso.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "brathwaiteomens",
+      "b": "wynterjonkonnu",
+      "tipo": "disonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": true,
+        "clase": "crítica explícita",
+        "argumento": "Brathwaite cita a Wynter por su nombre y su página y rechaza su distinción entre criollización e indigenización: «dos palabras donde bastaría una» (Contradictory Omens, trad. CLACSO, pp. 261–262)."
+      },
+      "fuente": "Verificada en el cuerpo del texto. Kamau Brathwaite, «La criollización en las Antillas de lengua inglesa» [Contradictory Omens, 1974, trad. parcial], en F. Valdés García (ed.), Antología del pensamiento crítico caribeño contemporáneo, CLACSO, 2017 (PDF, hoja 10, p. 261): «En su excelente ensayo El jonkonnu en Jamaica, Sylvia Wynter, por ejemplo, hace una distinción entre criollización (como imitación) y lo que ella llama indigenización. “Mientras el proceso de ‘criollización’ representa […] más o menos una ‘falsa asimilación’, en la que los dominados adoptan elementos del dominante […] para obtener prestigio o status, el proceso de ‘indigenización’ representa un proceso más silencioso mediante el cual sobrevive la cultura dominada, y resiste.”». También (PDF, hoja 11, p. 262): «Me solidarizo plenamente con esta percepción; pero la manera como comprendo el proceso me aparta de la distinción entre una/otra que hace aquí Wynter, acaso en aras de la claridad. Me parece también que nos pide que usemos dos palabras donde bastaría una. Para mí, el problema y la realidad de la culturación del Caribe radica en su ambivalente síndrome aceptación-rechazo; en su pluralidad psicocultural. Por consiguiente, lo que Long y Naipul —y Lady Nugent y Monk Lewis— han llamado imitación, yo lo vería como un ineludible aspecto del proceso de criollización, que es tanto imitación (aculturación) como creación nativa (“indigenización”)».",
+      "id_lote": "FP02-R08",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Brathwaite llama «excelente» al ensayo, cita la distinción de Wynter entre criollización e indigenización (Jonkonnu, p. 39) y se declara «plenamente» de acuerdo con su percepción, pero rechaza la distinción: para él la criollización es a la vez imitación y creación nativa, y Wynter «nos pide que usemos dos palabras donde bastaría una».",
+      "limite": "Es la discusión de fondo del lote anterior vista desde el otro lado: la palabra «criollización», que Brathwaite defiende contra Smith, Wynter la reduce a falsa asimilación. La traducción de CLACSO es parcial, pero este pasaje sí está.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      },
+      "objeto_disonancia": {
+        "texto": "Si la cultura afrocaribeña se hizo por dos procesos distintos, una criollización que imita y una indigenización que resiste en secreto, o por un solo proceso de criollización que es a la vez imitación y creación.",
+        "estado": "establecido",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "wynterjonkonnu",
+      "b": "pricemars",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Sylvia Wynter, «Jonkonnu in Jamaica: Towards the Interpretation of Folk Dance as a Cultural Process», Jamaica Journal 4, n.º 2, 1970 (p. 34): «I refer to ‘Ainsi parla l’Oncle’ of Jean Price Mars. Price Mars’ purpose in this book was to rehabili- tate and revalue the African elements of Haitian life. To this end he first analyses the civilizations of Africa, correcting the idea that the ‘Africans were savages, and afterwards explored popular beliefs, folk- dances, folk tales and Haitian superstitions». También (p. 35): «The history of the Caribbean islands is, in large part, the history of the indigenization of the black man. And this history is a cultural history — not in ‘writing’, but of those ‘homunculi’ who humanize the landscape by peopling it with gods and spirits, with demons and duppies, with all the tich panoply of man’s imagination.».",
+      "id_lote": "FP02-R09",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El ensayo arranca con Price-Mars: el epígrafe es suyo, y Wynter lee Ainsi parla l’oncle como el libro que revaloró el folclore africano en Haití y abrió el camino a la negritud. Toma de él la idea de que el pueblo «humanizó» el paisaje del Nuevo Mundo y la convierte en su teoría de la indigenización.",
+      "limite": "Wynter advierte también que la revaloración haitiana quedó «atrapada» en categorías raciales y entró en un callejón sin salida (p. 35). La crítica es al movimiento que siguió, no a Price-Mars.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "wynterjonkonnu",
+      "b": "pattersonsociology",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto y las notas. Sylvia Wynter, «Jonkonnu in Jamaica: Towards the Interpretation of Folk Dance as a Cultural Process», Jamaica Journal 4, n.º 2, 1970 (p. 37): «Orlando Patterson, in his Sociology of Slavery, has pointed out the close connection of the Jonkonnu festival with the Yam Festivals of Africa. The Yam Festival was an important festival of the Ashanti, who came to Jamaica in great numbers. These ‘feasts’, as Sloane refers to them, were continued in relation to the provision grounds of the slaves. ‘Monk’ Lewis, writing in the early nineteenth century, men- tioned the general harvest of yams each year by the slaves, and Patter- son quotes sources who in 1824 referred to September as ‘the time of yams’. Patterson also traces the Jonkonnu back to culture areas of West Africa, and in particular to the institution of the secret society».",
+      "id_lote": "FP02-R10",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Wynter usa The Sociology of Slavery como fuente principal sobre el origen del Jonkonnu: el vínculo con las fiestas del ñame de los ashanti, las sociedades secretas de África occidental y la ceremonia del Myal (pp. 37–41; notas 8, 18 y 19).",
+      "limite": "Uso documental. Interesa porque Wynter y Brathwaite leen el mismo libro de Patterson y llegan a teorías distintas.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "mckittrickwynter",
+      "b": "wynterjonkonnu",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Katherine McKittrick (ed.), Sylvia Wynter: On Being Human as Praxis, 2015 (PDF, hoja 228 (p. 213)): «…A debate was being waged in that period about the articulation of indigenization as opposed to creolization. In this piece, Wynter comes out on the side of indigenization. Her argument pushes against what would now become the more settled discourse of creolization, which she did not see then (or now) as an end point.55 In “Jonkonnu in Jamaica” she puts into play the link she sees taking place between creolization and indigenization: “Whilst the ‘creolization’ process represents what Kerr has termed as a more or less ‘false assimilation’ in which the dominated people adopt elements from the dominant one in order to obtain prestige of status, the ‘indigenization’ process represents the more secretive process by which the dominated culture survives; and resists.”56…».",
+      "id_lote": "FP02-R11",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El capítulo de Carole Boyce Davies sitúa el ensayo en el debate de la época entre indigenización y criollización: Wynter «se pone del lado de la indigenización» contra lo que sería el discurso asentado de la criollización. Cita la distinción de la p. 39. El mismo volumen recuerda que la obra de teatro Maskarade (1973) nació de este ensayo.",
+      "limite": "Cotejado: la cita está en la p. 39.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "kamugishabeyond",
+      "b": "wynterjonkonnu",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Aaron Kamugisha, Beyond Coloniality: Citizenship and Freedom in the Caribbean Intellectual Tradition, 2019 (PDF, hoja 185 (p. 170)): «…In her article “Jonkonnu in Jamaica,” the published article that bears the heaviest responsibility for “Black Metamorphosis,” Wynter had already declared her interest in describing the self-fashioning of blacks in the Caribbean as a process of “indigenization” rather than “creolization,” where indigenization represented a “secretive process by which the dominated culture survives and resists,” and creolization is little more than a false assimilation.26…».",
+      "id_lote": "FP02-R12",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Kamugisha lo llama el artículo publicado que «carga con la mayor responsabilidad» en Black Metamorphosis, y resume su tesis: indigenización como proceso secreto de supervivencia y resistencia, criollización como falsa asimilación. En la p. 99 lo vuelve a poner como origen del rechazo de Wynter a la criollización.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "boguesafterman",
+      "b": "wynterjonkonnu",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Anthony Bogues (ed.), After Man, Towards the Human: Critical Essays on Sylvia Wynter, 2006 (PDF, hoja 349 (p. 330)): «…Thus in her article ‘Jonkonnu in Jamaica’ Wynter uses the performance of dance as a mode to enter the two major existing debates within the Caribbean intellectual tradition. The first was the debate about creolization and the second was about the relationship of so-called folk culture to the history and nature of Caribbean society. Beginning with a discussion of R. Coulthard’s book, Race and Colour in Caribbean Literature, Wynter takes up many of the arguments of J. Price Mars about the relationship of African culture to the cultural…».",
+      "id_lote": "FP02-R13",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El ensayo del volumen lee el Jonkonnu como la entrada de Wynter en los dos grandes debates de la tradición intelectual caribeña: la criollización y la relación de la cultura popular con la historia del Caribe. Lo cita en nota por páginas (35, 36).",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "huttonlewis",
+      "b": "wynterjonkonnu",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Clinton A. Hutton, Maziki Thame y Jermaine McCalpin (eds.), Caribbean Reasonings: Rupert Lewis and the Black Intellectual Tradition, 2018 (PDF, hoja 105 (p. 90)): «…Working through the 1928 seminal book of the Haitian thinker, Jean Price Mars, And So Spoke Uncle while reading Frantz Fanon on National Culture and working with Césaire particularly his writings on Haiti, Wynter develops a theory of indigenisation. This is how she describes the theory in her remarkable article, ‘Jonkonnu in Jamaica’. The history of the…».",
+      "id_lote": "FP02-R14",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El capítulo sostiene que la teoría de la indigenización de Wynter se hace con Price-Mars, Fanon y Césaire, y que piensa Haití como espacio caribeño, cosa que las teorías de la criollidad no hacen. Cita el pasaje sobre la indigenización del hombre negro.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "jacksonbeyond",
+      "b": "wynterjonkonnu",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Shona N. Jackson, Beyond Constraint: Middle Passages of Blackness and Indigeneity, 2024 (PDF, hoja 217 (p. 195)): «…This chapter begins by primarily tracing Wynter’s political-­economic critique in three of her essays: “Beyond Miranda’s Meanings,” the two-­part “New Seville and the Conversion Experience,” and “Jonkonnu in Jamaica.” I argue that through t­ hese essays, we can clearly see Wynter’s criticism of cap­i­tal­ist ­political economy and renew its promise by formally foregrounding it and centering her in the radical tradition.…».",
+      "id_lote": "FP02-R15",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Shona Jackson dedica un capítulo a la crítica de la economía política en tres ensayos de Wynter, uno de ellos el Jonkonnu, y lo cita página por página en las notas (pp. 35–41). Lo lee como parte de la tradición radical negra.",
+      "limite": "Jackson es también autora de Creole Indigeneity, una crítica de la indigenización negra en Guyana. Aquí lee a Wynter con simpatía, pero con cautela sobre el uso de la indigeneidad.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "owensupside",
+      "b": "wynterjonkonnu",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Imani D. Owens, Turn the World Upside Down: Empire and Unruly Forms of Black Folk Culture in the U.S. and Caribbean, 2023 (PDF, hoja 173 (p. 158)): «…is indeed an inaugural effort to forge a “comprehensive theorization” of Caribbean culture, it is also an accumulation of the knowledge and experience that she gained during the previous decade that she spent as a performer.…».",
+      "id_lote": "FP02-R16",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Owens lee el ensayo como el primer intento de una teoría «comprehensiva» de la cultura caribeña y como fruto de los años de Wynter como bailarina. El título del libro de Owens sale de una frase del ensayo: «Dance turns world upside-down» (p. 47).",
+      "limite": "Cotejado: «humanize the landscape by peopling it with gods» está en la p. 35 y «Dance turns world upside-down» en la p. 47.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "christensenrastawoman",
+      "b": "wynterjonkonnu",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Jeanne Christensen, Rastafari Reasoning and the RastaWoman: Gender Constructions in the Shaping of Rastafari Livity, 2014 (nota 9): «…Sylvia Wynter, “Jonkonnu in Jamaica: Towards the Interpretation of Folk Dance as a Cultural Process,” Jamaica Journal (June 1970), 39. Wynter maintains that creolization cannot be “properly called[ed] acculturation since it was not a culture that was responded to, but its techniques— its status power whilst the other culture that was necessary to the culture fusion was avoided,” 43…».",
+      "id_lote": "FP02-R17",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota con dos localizadores (pp. 39 y 43) y una cita textual: la criollización no es aculturación, porque no se respondió a una cultura sino a sus técnicas de poder.",
+      "limite": "Cotejado: la cita está en la p. 43. El capítulo está en un PDF suelto, sin la paginación del libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "rifkinfictions",
+      "b": "wynterjonkonnu",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Mark Rifkin, Fictions of Land and Flesh: Blackness, Indigeneity, Speculation, 2019 (PDF, hoja 280 (p. 272)): «…This line of thought might be traced to Sylvia Wynter’s analy­sis of Jamaican folklore, specifically of marronage and the preservation and refiguration of African social forms within it. See Wynter, “Jonkonnu in Jamaica.”…».",
+      "id_lote": "FP02-R18",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Rifkin pone el ensayo en el origen de la línea de pensamiento de la indigenización negra en las Américas y, en la misma nota, lista sus críticas (Byrd, Jackson, Newton).",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "allenpaisantcesaire",
+      "b": "wynterjonkonnu",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Jason Allen-Paisant, Engagements with Aimé Césaire: Thinking with Spirits, 2024 (PDF, hoja 49 (p. 38)): «…⁶¹ Sylvia Wynter, ‘Jonkonnu in Jamaica: Towards the Interpretation of Folk Dance as a Cultural Process’, in We Must Learn to Sit Together and Talk About a Little Culture: Decolonizing Essays 1967–1984. Leeds: Peepal Tree Press, 2018, 199.…».",
+      "id_lote": "FP02-R19",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota del capítulo sobre Césaire y la posesión espiritual. Cita el ensayo en su reedición de 2018 (We Must Learn to Sit Down Together…, Peepal Tree, pp. 192–243), por eso los números de página no coinciden con los de 1970.",
+      "limite": "Sin observaciones.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "scottirreparable",
+      "b": "wynterjonkonnu",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. David Scott, Irreparable Evil: An Essay in Moral and Reparatory History, 2024 (PDF, hoja 366 (p. 355)): «…enslaved person who at one point appeared to have accommodated might at another time be the leader of a revolt. See Sylvia Wynter, “Jonkonnu in Jamaica,” Jamaica Journal 4, no. 2 (June 1970): 34–48; and Kamau Brathwaite, Contradictory Omens: Cultural Diversity and Integration in the Caribbean (Mona, Jamaica: Savacou, 1974)…».",
+      "id_lote": "FP02-R20",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota que pone el ensayo junto a Contradictory Omens sobre la relación entre acomodo y resistencia de los esclavizados: el mismo que se acomodaba podía encabezar una revuelta. Es precisamente el punto en que Brathwaite y Wynter discrepan.",
+      "limite": "Ya está en el atlas la relación de Scott con Contradictory Omens por esta misma nota (lote FP01).",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "benitez",
+      "b": "wynterjonkonnu",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Antonio Benítez Rojo, La isla que se repite: el Caribe y la perspectiva posmoderna, 1989 (nota, edición sin paginación impresa): «…Este tipo de festividad era relativamente común en el Caribe. En Jamaica, por ejemplo, existía la fiesta de Jonkonnu. Ver Sylvia Wynter, «Jonkonnu in Jamaica: Toward an Interpretation of Folk Dance as a Cultural Process,» Jamaica Journal 4, 2 (1970): 34-48.…».",
+      "id_lote": "FP02-R21",
+      "lote_incorporacion": "FP02-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nota de La isla que se repite: Benítez Rojo compara la fiesta afrocubana del Día de Reyes con el Jonkonnu jamaiquino y remite al ensayo de Wynter.",
+      "limite": "Ejemplar EPUB de la edición de 1998, sin paginación impresa.",
       "revision_interna": {
         "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
         "fecha": "2026-12-06"
