@@ -3,9 +3,9 @@
     "titulo": "Con el agua de por medio",
     "subtitulo": "Atlas para una antropología archipiélica",
     "responsable": "Grupo de Investigación Pensamiento Caribe",
-    "version": "1.53.0",
+    "version": "1.54.0",
     "fecha": "2026-12-06",
-    "nota_version": "1.53.0 · Lote FP02 (06-12-2026): entra «Jonkonnu in Jamaica» (1970), de Sylvia Wynter, el ensayo que distingue la criollización como imitación de la indigenización como resistencia secreta, con 14 relaciones con pasaje. Una es disonancia: Brathwaite, en Contradictory Omens, rechaza la distinción. Quedan aplazadas seis relaciones que solo constan en bibliografías. 1.52.0 · Ficha pendiente FP02 (06-12-2026): entra El negro en Costa Rica (1972), de Carlos Meléndez Chaverri y Quince Duncan, el primer libro sobre la comunidad antillana de Limón escrito desde Costa Rica, con 6 relaciones con pasaje. Dos son disonancias: Bourgois discute la imagen de los trabajadores antillanos como dóciles y Harpelle el papel que el libro da a Figueres en 1948. Queda aplazada una relación que solo consta en una bibliografía (Chambers). 1.51.1 · Localizadores del lote FP01 (06-12-2026): 43 relaciones que remiten a The Development of Creole Society, Contradictory Omens o «Unsettling the Coloniality» citaban la hoja del ejemplar digital y ahora indican también la página impresa, que es la que ve el lector. Sin cambios en obras ni relaciones. 1.51.0 · Fichas pendientes FP01 (06-12-2026): cuatro obras nuevas con dictamen de la dirección académica, que ponen en el atlas el debate entre sociedad criolla y sociedad plural: The Development of Creole Society in Jamaica y Contradictory Omens, de Kamau Brathwaite; «Unsettling the Coloniality of Being/Power/Truth/Freedom», de Sylvia Wynter, y «Pluralismo, raza y clase en la sociedad caribeña», de Stuart Hall. Setenta y cinco relaciones con pasaje, cuatro de ellas disonancias: Brathwaite contra M. G. Smith en 1971 y en 1974, Brathwaite contra Patterson y Hall contra Smith. Cuarenta y siete citas que solo aparecen en bibliografías quedan aplazadas.",
+    "nota_version": "1.54.0 · Lote FP03 (06-12-2026): entran Los condenados de la tierra (1961), de Frantz Fanon, leído en la traducción de Julieta Campos para el FCE, y Los placeres del exilio (1960), de George Lamming, leído en la edición de Casa de las Américas. A Fanon lo acompañan 89 relaciones con pasaje: las obras del atlas que lo leen, de Jamaica y Trinidad a Martinica, Haití y Puerto Rico. Dos son disonancias: Benítez Rojo, que pone a Fanon del lado de la confrontación binaria y lee el Caribe como un mar cultural sin fronteras, y Patrick Taylor, para quien Fanon reduce la religión popular a evasión psicológica. A Lamming, 29 relaciones: de Bogues y Kamugisha a Sheller y Oostindie. Una lleva fricción: Hillman y D’Agostino recuerdan que las escritoras no tuvieron acceso a esos placeres del exilio. Lote FP04 (06-12-2026): el Caribe colombiano. Entra Música, raza y nación (2000), de Peter Wade, el estudio de cómo la música costeña, «negra» y tenida por vulgar, se volvió la música de la nación. Lo acompañan 13 relaciones con pasaje: lo que Wade cita (Gilroy, Cooper, Ortiz, Friedemann) y las obras del atlas que lo citan. Una es disonancia: Wade discute el relato del origen del porro en la Historia doble de Fals Borda. Se completa la ficha de No Limits to Their Sway, de Edgardo Pérez Morales, con 9 relaciones que unen los corsarios de Cartagena con Haití, Cuba y Curazao. Queda aplazada una relación que solo consta en una bibliografía (Anderson). 1.53.0 · Lote FP02 (06-12-2026): entra «Jonkonnu in Jamaica» (1970), de Sylvia Wynter, el ensayo que distingue la criollización como imitación de la indigenización como resistencia secreta, con 14 relaciones con pasaje. Una es disonancia: Brathwaite, en Contradictory Omens, rechaza la distinción. Quedan aplazadas seis relaciones que solo constan en bibliografías. 1.52.0 · Ficha pendiente FP02 (06-12-2026): entra El negro en Costa Rica (1972), de Carlos Meléndez Chaverri y Quince Duncan, el primer libro sobre la comunidad antillana de Limón escrito desde Costa Rica, con 6 relaciones con pasaje. Dos son disonancias: Bourgois discute la imagen de los trabajadores antillanos como dóciles y Harpelle el papel que el libro da a Figueres en 1948. Queda aplazada una relación que solo consta en una bibliografía (Chambers). 1.51.1 · Localizadores del lote FP01 (06-12-2026): 43 relaciones que remiten a The Development of Creole Society, Contradictory Omens o «Unsettling the Coloniality» citaban la hoja del ejemplar digital y ahora indican también la página impresa, que es la que ve el lector. Sin cambios en obras ni relaciones. 1.51.0 · Fichas pendientes FP01 (06-12-2026): cuatro obras nuevas con dictamen de la dirección académica, que ponen en el atlas el debate entre sociedad criolla y sociedad plural: The Development of Creole Society in Jamaica y Contradictory Omens, de Kamau Brathwaite; «Unsettling the Coloniality of Being/Power/Truth/Freedom», de Sylvia Wynter, y «Pluralismo, raza y clase en la sociedad caribeña», de Stuart Hall. Setenta y cinco relaciones con pasaje, cuatro de ellas disonancias: Brathwaite contra M. G. Smith en 1971 y en 1974, Brathwaite contra Patterson y Hall contra Smith. Cuarenta y siete citas que solo aparecen en bibliografías quedan aplazadas.",
     "registro_interno": {
       "proposito": "Protocolo revisado de resonancia y disonancia (22-09-2026). Las categorías públicas del atlas siguen siendo resonancia y disonancia; este registro es interno y orienta la revisión editorial. El campo apoyo no crea categorías públicas ni cambia la interfaz.",
       "apoyo": {
@@ -963,7 +963,7 @@
     {
       "id": "perezmorales",
       "k": "obra",
-      "t": "Cartagena's Privateers",
+      "t": "No Limits to Their Sway: Cartagena’s Privateers and the Masterless Caribbean in the Age of Revolutions",
       "a": "Edgardo Pérez Morales",
       "y": "2018",
       "f": [
@@ -990,7 +990,36 @@
       },
       "fuente_recorrido": [
         "dictamen-academico-bloque-4-etapa-2-3.md"
-      ]
+      ],
+      "ed": "Vanderbilt University Press, Nashville, 2018",
+      "edicion_consultada": "Vanderbilt University Press, Nashville, 2018 (ISBN 978-0-8265-2192-7, rústica), PDF con paginación impresa entre corchetes.",
+      "lenguas_publicacion": [
+        "inglés"
+      ],
+      "operaciones": [
+        "reconstruir un archivo",
+        "seguir una ruta",
+        "comparar orillas"
+      ],
+      "orillas": [
+        {
+          "lugar": "cartagena",
+          "funcion": "territorio estudiado"
+        },
+        {
+          "lugar": "haiti",
+          "funcion": "lugar de circulación"
+        },
+        {
+          "lugar": "jamaica",
+          "funcion": "lugar de circulación"
+        },
+        {
+          "lugar": "cuba",
+          "funcion": "lugar de circulación"
+        }
+      ],
+      "lote_complemento": "FP04-2026-12-06"
     },
     {
       "id": "sherwood",
@@ -24863,6 +24892,276 @@
         "estado": "confirmada",
         "fundamento": "El ensayo declara su tesis en la p. 34 (el Jonkonnu como agente y producto de un proceso de indigenización) y define la distinción entre criollización e indigenización en la p. 39; en la p. 43 precisa que la criollización ni siquiera es aculturación.",
         "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "k": "obra",
+      "arquitectura_recorrido": null,
+      "estado_recorrido": "confirmado",
+      "procedencia": "siembra nueva",
+      "procedencia_verificada": true,
+      "proceso": [
+        "siembra"
+      ],
+      "fuente_recorrido": [
+        "Lote FP04-2026-12-06: Caribe colombiano",
+        "expediente-FP04"
+      ],
+      "lote_incorporacion": "FP04-2026-12-06",
+      "id": "wademusica",
+      "t": "Música, raza y nación: música tropical en Colombia",
+      "a": "Peter Wade",
+      "y": "2000 / ed. esp. 2002",
+      "y0": 2000,
+      "f": [
+        "creolizacion",
+        "cuerpo_erotica"
+      ],
+      "l": "barranquilla",
+      "tr": "anglófono (Reino Unido), traducido en Colombia",
+      "ap": "Wade se pregunta cómo unos ritmos «folclóricos» de la Costa, una región «negra» y marginal para el centro andino, se volvieron a mediados del siglo XX la música colombiana de más éxito. Y eso pese a chocar con la imagen dominante de la nación y a que muchos la oían como vulgar y licenciosa. Su respuesta: la nación no borra la diferencia, la acomoda. Lo negro pasó de primitivo a moderno y liberador, sobre todo en lo sexual, y luego a nostalgia auténtica. Siempre quedó en los peldaños bajos. Discute los relatos de origen que «tradicionalizan» el porro y la cumbia.",
+      "recorrido": "c8",
+      "recorridos_sec": [
+        "c9"
+      ],
+      "ed": "University of Chicago Press (2000); ed. colombiana de la Vicepresidencia de la República y el Programa Plan Caribe (2002)",
+      "edicion_consultada": "Música, raza y nación: música tropical en Colombia, trad. de Adolfo González Henríquez, Bogotá, Vicepresidencia de la República de Colombia y Departamento Nacional de Planeación, Programa Plan Caribe, 2002.",
+      "lenguas_publicacion": [
+        "inglés",
+        "español"
+      ],
+      "operaciones": [
+        "producir etnografía",
+        "reconstruir un archivo",
+        "confrontar una categoría"
+      ],
+      "orillas": [
+        {
+          "lugar": "barranquilla",
+          "funcion": "territorio estudiado"
+        },
+        {
+          "lugar": "cartagena",
+          "funcion": "territorio estudiado"
+        },
+        {
+          "tipo": "región",
+          "label": "Caribe colombiano",
+          "funcion": "territorio estudiado"
+        },
+        {
+          "tipo": "región",
+          "label": "Bogotá y Medellín",
+          "funcion": "lugar de circulación"
+        }
+      ],
+      "anclaje_cartografico": {
+        "funcion": "anclaje visual, no delimitación del territorio estudiado",
+        "fundamento": "Anclaje en Barranquilla, centro de la industria musical costeña y del carnaval; el libro sigue la música hasta Bogotá y Medellín."
+      },
+      "propuesta_clasificacion": {
+        "estado": "resuelta por dictamen",
+        "corrientes_candidatas": [
+          "creolizaciones_traducciones_opacidades",
+          "memorias_espiritualidades_archivos_vivos"
+        ],
+        "nota": "Expediente FP04 (6-dic-2026). El libro trata de mestizaje, hibridez y nación a través de la música (C8); su materia son las músicas costeñas como saber transmitido y mercancía (C9). Propongo C8 como principal y C9 como secundaria.",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
+      },
+      "revision_previa": {
+        "estado": "pendiente_revision_con_texto",
+        "alcance": "Lectura de la introducción, el marco teórico, la conclusión y los pasajes citados, en escaneo a doble página (214 hojas) con reconocimiento óptico de baja calidad; corregí en las citas solo errores evidentes del reconocimiento.",
+        "responsable": "Preparación asistida del lote FP04; pendiente de dictamen de la dirección académica",
+        "fecha": "2026-12-06",
+        "fundamento": "La pregunta central está en la introducción (hoja 11): cómo y por qué ritmos «folclóricos» del Caribe colombiano se volvieron la corriente musical de mayor éxito pese a ser incompatibles con la versión dominante de la identidad nacional. La conclusión (hoja 161) resume el desplazamiento de lo negro de primitivo a moderno y luego a nostalgia."
+      },
+      "nota_bibliografica": "El PDF de la Biliografia es «Wade Musica raza y nacion_C.PDF». Escaneo a doble página con reconocimiento óptico de baja calidad: los números de página impresos no se leen.",
+      "revision": {
+        "estado": "confirmada",
+        "fundamento": "La pregunta central está en la introducción (hoja 11): cómo y por qué ritmos «folclóricos» del Caribe colombiano se volvieron la corriente musical de mayor éxito pese a ser incompatibles con la versión dominante de la identidad nacional. La conclusión (hoja 161) resume el desplazamiento de lo negro de primitivo a moderno y luego a nostalgia.",
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "k": "obra",
+      "arquitectura_recorrido": null,
+      "estado_recorrido": "confirmado",
+      "procedencia": "siembra nueva",
+      "procedencia_verificada": true,
+      "proceso": [
+        "siembra"
+      ],
+      "fuente_recorrido": [
+        "Lote FP03-2026-12-06: fichas pendientes del barrido inverso (Fanon y Lamming)",
+        "expediente-FP03"
+      ],
+      "lote_incorporacion": "FP03-2026-12-06",
+      "id": "fanoncondenados",
+      "t": "Los condenados de la tierra",
+      "a": "Frantz Fanon",
+      "y": "1961",
+      "y0": 1961,
+      "f": [
+        "colonialidad",
+        "soberanias",
+        "violencias"
+      ],
+      "l": "martinica",
+      "tr": "francófono (Martinica; escrito en Túnez durante la guerra de Argelia)",
+      "ap": "El último libro de Fanon, escrito en 1961 mientras moría, piensa la descolonización desde la guerra de Argelia. El mundo colonial es «un mundo en compartimientos» y «maniqueo», y solo la violencia del colonizado lo deshace: en el individuo, escribe, «la violencia desintoxica». Pero el libro es también una advertencia. La burguesía nacional, con su «psicología de hombre de negocios», puede heredar la colonia en vez de abolirla, y la cultura nacional no es el folclore sino la lucha misma. Cierra con los casos clínicos de la guerra y con el llamado a dejar a Europa y crear «un hombre nuevo». Lleva el prefacio de Sartre.",
+      "recorrido": "c7",
+      "recorridos_sec": [
+        "c4"
+      ],
+      "ed": "François Maspero, París (1961); trad. esp. de Julieta Campos, Fondo de Cultura Económica, México (1963)",
+      "edicion_consultada": "Los condenados de la tierra, prefacio de Jean-Paul Sartre, trad. de Julieta Campos, México, Fondo de Cultura Económica, Colección Popular 47, 2.ª ed. en español (1965), 7.ª reimpresión (1983).",
+      "lenguas_publicacion": [
+        "francés",
+        "español"
+      ],
+      "operaciones": [
+        "teorizar",
+        "intervenir políticamente",
+        "confrontar una categoría"
+      ],
+      "orillas": [
+        {
+          "lugar": "martinica",
+          "funcion": "lugar de producción intelectual"
+        },
+        {
+          "tipo": "región",
+          "label": "Argelia",
+          "funcion": "territorio estudiado"
+        },
+        {
+          "tipo": "región",
+          "label": "África en descolonización",
+          "funcion": "territorio comparado"
+        }
+      ],
+      "anclaje_cartografico": {
+        "funcion": "anclaje visual, no delimitación del territorio estudiado",
+        "fundamento": "Anclaje en Martinica, la de Fanon, coherente con su otra ficha y con la de Sekyi-Otu; el territorio estudiado es Argelia y el África que se descoloniza."
+      },
+      "propuesta_clasificacion": {
+        "estado": "resuelta por dictamen",
+        "corrientes_candidatas": [
+          "soberanias_fronteras_ocupaciones",
+          "postplantacion_trabajo_desposesion"
+        ],
+        "nota": "Expediente FP03 (6-dic-2026). El libro trata de la liberación nacional y del Estado que nace de ella (C7); su crítica de la burguesía nacional, del campesinado y de la economía heredada lo acerca a C4. Propongo C7 como principal y C4 como secundaria, en línea con el Discurso sobre el colonialismo de Césaire.",
+        "corriente_confirmada": "soberanias_fronteras_ocupaciones"
+      },
+      "revision_previa": {
+        "estado": "pendiente_revision_con_texto",
+        "alcance": "Lectura del índice, del inicio de cada capítulo, de la conclusión y de los pasajes que citan las relaciones, en el PDF del FCE con capa de texto.",
+        "responsable": "Preparación asistida del lote FP03; pendiente de dictamen de la dirección académica",
+        "fecha": "2026-12-06",
+        "fundamento": "El libro declara su objeto en el capítulo I: el mundo colonial es «un mundo en compartimientos» (p. 21) y «un mundo maniqueo» (p. 23), que solo la violencia del colonizado deshace. Que la liberación es el eje lo confirman la advertencia contra la burguesía nacional, que tiene «una psicología de hombre de negocios no de capitán de industria» (p. 92), y la conclusión, que pide dejar a Europa y «crear un hombre nuevo» (pp. 193 y 196). Por eso la corriente principal es C7 (soberanías). La crítica de la economía que hereda la colonia, el campesinado y el lumpen-proletariado le dan la secundaria, C4."
+      },
+      "nota_bibliografica": "El PDF de la Biliografia es «Los condenados de la tierra (Popular) (Spanish Edition) -- Fanon, Frantz -- … -- isbn13 9789681664299». Es la reimpresión de 1983 del FCE, aunque el nombre del archivo diga 2007. PDF con capa de texto: la página impresa es la hoja menos uno.",
+      "revision": {
+        "estado": "confirmada",
+        "fundamento": "El libro declara su objeto en el capítulo I: el mundo colonial es «un mundo en compartimientos» (p. 21) y «un mundo maniqueo» (p. 23), que solo la violencia del colonizado deshace. Que la liberación es el eje lo confirman la advertencia contra la burguesía nacional, que tiene «una psicología de hombre de negocios no de capitán de industria» (p. 92), y la conclusión, que pide dejar a Europa y «crear un hombre nuevo» (pp. 193 y 196). Por eso la corriente principal es C7 (soberanías). La crítica de la economía que hereda la colonia, el campesinado y el lumpen-proletariado le dan la secundaria, C4.",
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "k": "obra",
+      "arquitectura_recorrido": null,
+      "estado_recorrido": "confirmado",
+      "procedencia": "siembra nueva",
+      "procedencia_verificada": true,
+      "proceso": [
+        "siembra"
+      ],
+      "fuente_recorrido": [
+        "Lote FP03-2026-12-06: fichas pendientes del barrido inverso (Fanon y Lamming)",
+        "expediente-FP03"
+      ],
+      "lote_incorporacion": "FP03-2026-12-06",
+      "id": "lammingpleasures",
+      "t": "Los placeres del exilio (The Pleasures of Exile)",
+      "a": "George Lamming",
+      "y": "1960",
+      "y0": 1960,
+      "f": [
+        "colonialidad",
+        "creolizacion",
+        "memoria"
+      ],
+      "l": "barbados",
+      "tr": "anglófono (Barbados; escrito en Londres)",
+      "ap": "Lamming escribe desde Londres, entre los novelistas antillanos que emigraron en los años cincuenta, y se pregunta qué significa escribir en la lengua del colonizador. Lee La tempestad desde el lado de Calibán, «colonizado por la lengua y excluido por la lengua»: el don de Próspero es a la vez la cárcel y la posibilidad. El libro abre con una ceremonia vudú en Haití, en la que los muertos rinden cuentas a los vivos, y hace de Los jacobinos negros de James la historia que Calibán pone en orden. Termina en Ghana, en busca de la presencia africana. Su fórmula del exilio, «pertenezco donde quiera que estoy», abrió la tradición caribeña de releer a Calibán.",
+      "recorrido": "c8",
+      "recorridos_sec": [
+        "c5"
+      ],
+      "ed": "Michael Joseph, Londres (1960); Allison & Busby (1984), con nueva introducción; trad. esp. de María Teresa Ortega Sastrique, Casa de las Américas, La Habana (2007)",
+      "edicion_consultada": "Los placeres del exilio, prólogo de Roberto Fernández Retamar, trad. de María Teresa Ortega Sastrique, La Habana, Fondo Editorial Casa de las Américas, Colección Literatura Latinoamericana y Caribeña 159, 2007. Incluye la introducción de 1984.",
+      "lenguas_publicacion": [
+        "inglés",
+        "español"
+      ],
+      "operaciones": [
+        "confrontar una categoría",
+        "narrar",
+        "comparar orillas"
+      ],
+      "orillas": [
+        {
+          "lugar": "barbados",
+          "funcion": "lugar de producción intelectual"
+        },
+        {
+          "tipo": "región",
+          "label": "Antillas inglesas",
+          "funcion": "territorio estudiado"
+        },
+        {
+          "lugar": "haiti",
+          "funcion": "territorio comparado"
+        },
+        {
+          "tipo": "región",
+          "label": "Londres",
+          "funcion": "espacio diaspórico"
+        },
+        {
+          "tipo": "región",
+          "label": "Ghana",
+          "funcion": "lugar de circulación"
+        }
+      ],
+      "anclaje_cartografico": {
+        "funcion": "anclaje visual, no delimitación del territorio estudiado",
+        "fundamento": "Anclaje en Barbados, la de Lamming; el libro piensa las Antillas inglesas desde Londres y pasa por Haití y Ghana."
+      },
+      "propuesta_clasificacion": {
+        "estado": "resuelta por dictamen",
+        "corrientes_candidatas": [
+          "creolizaciones_traducciones_opacidades",
+          "rutas_diasporas_territorios_acuosos"
+        ],
+        "nota": "Expediente FP03 (6-dic-2026). El libro trata de la lengua del colonizador, de la traducción de Shakespeare y de Calibán (C8); su experiencia es la del exilio y la emigración a Londres (C5). Propongo C8 como principal y C5 como secundaria.",
+        "corriente_confirmada": "creolizaciones_traducciones_opacidades"
+      },
+      "revision_previa": {
+        "estado": "pendiente_revision_con_texto",
+        "alcance": "Lectura del índice, del inicio de cada capítulo y de los pasajes que citan las relaciones, en el escaneo de la edición de Casa de las Américas (2007), con reconocimiento óptico desigual.",
+        "responsable": "Preparación asistida del lote FP03; pendiente de dictamen de la dirección académica",
+        "fecha": "2026-12-06",
+        "fundamento": "El libro declara su método en la introducción (p. 15): parte de la ceremonia de las Almas que Lamming vio en las afueras de Puerto Príncipe y usa La tempestad como figura de la relación colonial. En «Al principio» (p. 30) Calibán es «colonizado por la lengua y excluido por la lengua», y el don de la lengua es la paradoja de su exilio. «La ocasión de hablar» (p. 45) explica por qué los novelistas de las Antillas inglesas escriben desde Londres, y «Caliban pone en orden la historia» (p. 195) lee Los jacobinos negros de James. Por eso la corriente principal es C8 (lengua, traducción, apropiación de Shakespeare). El exilio de los escritores, la emigración a Inglaterra y el viaje a Ghana («La presencia africana», p. 265) le dan la secundaria, C5."
+      },
+      "nota_bibliografica": "El PDF de la Biliografia es «George-Lamming-Los-placeres-del-exilio.pdf» (Rob lo subió de nuevo el 6-dic-2026; la copia anterior estaba dañada). Escaneo a doble página; en el ejemplar faltan las pp. 252–253.",
+      "revision": {
+        "estado": "confirmada",
+        "fundamento": "El libro declara su método en la introducción (p. 15): parte de la ceremonia de las Almas que Lamming vio en las afueras de Puerto Príncipe y usa La tempestad como figura de la relación colonial. En «Al principio» (p. 30) Calibán es «colonizado por la lengua y excluido por la lengua», y el don de la lengua es la paradoja de su exilio. «La ocasión de hablar» (p. 45) explica por qué los novelistas de las Antillas inglesas escriben desde Londres, y «Caliban pone en orden la historia» (p. 195) lee Los jacobinos negros de James. Por eso la corriente principal es C8 (lengua, traducción, apropiación de Shakespeare). El exilio de los escritores, la emigración a Inglaterra y el viaje a Ghana («La presencia africana», p. 265) le dan la secundaria, C5.",
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
         "fecha": "2026-12-06"
       }
     }
@@ -58900,6 +59199,2695 @@
       "limite": "Ejemplar EPUB de la edición de 1998, sin paginación impresa.",
       "revision_interna": {
         "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP02, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "wademusica",
+      "b": "gilroyatlantico",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Peter Wade, Música, raza y nación: música tropical en Colombia, trad. de Adolfo González Henríquez, Bogotá, Vicepresidencia de la República de Colombia y Departamento Nacional de Planeación, Programa Plan Caribe, 2002 (PDF, hoja 19 (escaneo a doble página, sin número impreso legible)): «La perspectiva de Gilroy permite captar a la identidad nacional dentro del contexto transnacional, a la vez que comprender esa heterogeneidad de la nación en sus relaciones tan ambivalentes con la construcción de la homogeneidad. Y este punto lo exploran de manera muy sugestiva las corrientes musicales, porque “exceden los marcos analíticos nacionales y etnocéntricos, con los cuales siempre hemos estado tan fácilmente satisfechos” (Gilroy 1993: 35).».",
+      "id_lote": "FP04-R01",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Wade toma de Gilroy la diáspora como mediación entre tradición y modernidad y la música como lo que desborda los marcos nacionales; con eso lee la nación colombiana como homogeneidad y heterogeneidad a la vez.",
+      "limite": "Es una de las bases teóricas del libro; Wade la aplica a una nación, no a la diáspora atlántica en su conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "wademusica",
+      "b": "coopernoises",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Peter Wade, Música, raza y nación: música tropical en Colombia, trad. de Adolfo González Henríquez, Bogotá, Vicepresidencia de la República de Colombia y Departamento Nacional de Planeación, Programa Plan Caribe, 2002 (PDF, hoja 61 (escaneo a doble página, sin número impreso legible)): «Como muestra Cooper (1993: 7-9) para Jamaica la percepción elitista conecta vulgaridad, cultura “baja” y sexualidad indecente.».",
+      "id_lote": "FP04-R02",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Wade usa a Cooper para leer el rechazo de la élite barranquillera a la música costeña: la misma ecuación jamaiquina entre vulgaridad, cultura «baja» y sexualidad.",
+      "limite": "Comparación puntual entre Jamaica y la Costa; reaparece en la hoja 135, sobre el estereotipo del costeño.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "wademusica",
+      "b": "falsbordahistoriadoble",
+      "tipo": "disonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": true,
+        "clase": "objeción documentada",
+        "argumento": "Wade muestra que la historia oral de Adolfo Mier es una reconstrucción de Fals Borda presentada como autobiografía, y que ese recurso convierte al porro en continuidad folclórica (hoja 47; Fals Borda 1981: 29A)."
+      },
+      "fuente": "Verificada en el cuerpo del texto. Peter Wade, Música, raza y nación: música tropical en Colombia, trad. de Adolfo González Henríquez, Bogotá, Vicepresidencia de la República de Colombia y Departamento Nacional de Planeación, Programa Plan Caribe, 2002 (PDF, hoja 47 (escaneo a doble página, sin número impreso legible)): «Aquí la calidad mítica deriva del hecho de que la narración se presenta como si el propio Adolfo Mier estuviera contando su autobiografía, siendo así que realmente se trata de una reconstrucción por Fals Borda de historias que aparentemente le fueron relatadas por el nieto de Adolfo, aunque esta circunstancia nunca se hace explícita (Fals Borda 1981: 29A). De esta manera el porro se presenta como la continuación de una forma folclórica tradicional ya existente.».",
+      "id_lote": "FP04-R03",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Wade lee el relato de los hermanos Mier en la Historia doble como un mito de origen del porro: Fals Borda presenta como autobiografía lo que es reconstrucción, y así «tradicionaliza» una música nueva.",
+      "limite": "La objeción es al relato del origen del porro, no al conjunto de la Historia doble, que Wade usa como fuente en otras partes (hojas 31, 40, 56).",
+      "objeto_disonancia": {
+        "texto": "Si los relatos de origen de la música costeña registran una tradición o la construyen: el porro como continuidad folclórica (Fals Borda) o como invención moderna tradicionalizada (Wade).",
+        "estado": "establecido",
+        "fecha": "2026-12-06"
+      },
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "wademusica",
+      "b": "ortizafricania",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Peter Wade, Música, raza y nación: música tropical en Colombia, trad. de Adolfo González Henríquez, Bogotá, Vicepresidencia de la República de Colombia y Departamento Nacional de Planeación, Programa Plan Caribe, 2002 (PDF, hoja 24 (escaneo a doble página, sin número impreso legible)): «[…] esta imagen tuvo continuidad en las colonias americanas donde las autoridades consideraron que eran válvulas de escape para los sentimientos de los esclavos y, también, que constituían una posible amenaza para el orden político y moral (Aretz 1977; Barkan y Bush 1995: 3; Cooper 1993; Levine 1977: 142-144; McClary y Walser 1994; Nederveen Pieterse 1992: 142-151; Ortiz [1950] 1965; Savigliano 1995: 30-35; Wade 1993a: 278-281).».",
+      "id_lote": "FP04-R04",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Wade cita La africanía entre las fuentes sobre la asociación colonial entre música negra, baile y sexualidad.",
+      "limite": "Cita en una lista de autoridades; no discute el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "wademusica",
+      "b": "friedemannlengua",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Peter Wade, Música, raza y nación: música tropical en Colombia, trad. de Adolfo González Henríquez, Bogotá, Vicepresidencia de la República de Colombia y Departamento Nacional de Planeación, Programa Plan Caribe, 2002 (PDF, hoja 177 (escaneo a doble página, sin número impreso legible)): «Sobre estos y otros cantos: Abadía Morales (1983: 206-211), Friedemann y Patiño Roselli (1983), Schwegler (1996) y Bermúdez y demás (1987).».",
+      "id_lote": "FP04-R05",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Wade remite a Friedemann y Patiño para los cantos de lumbalú del Palenque de San Basilio.",
+      "limite": "La cita está en nota; Friedemann aparece además con otros trabajos (el carnaval de Barranquilla, 1985) que no están en el atlas.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "figueroa",
+      "b": "wademusica",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. José Antonio Figueroa, Realismo mágico, vallenato y violencia política en el Caribe colombiano, 2009 (PDF, hoja 186 (p. 179)): «Las conexiones que Araujonoguera intenta establecer entre las tradiciones europeas y el vallenato es una respuesta a las ansiedades que se producen entre las élites de la costa atlántica por las asociaciones que en el interior del país se hacen entre la sexualidad y la costa (cfr. Wade 2000).».",
+      "id_lote": "FP04-R06",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Figueroa apoya en Wade su lectura del vallenato como icono nacional y de la ansiedad de las élites costeñas ante la asociación entre la Costa y la sexualidad.",
+      "limite": "Cita también a Wade en las pp. 19 y 171 para el desplazamiento de la identidad nacional hacia el Caribe.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "cabarcascartografia",
+      "b": "wademusica",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Cartografía Afro, 2025 (PDF, hoja 119 (p. 118)): «Sugiriendo exceso, falta de control y ruido, estas descripciones reforzaban las jerarquías de clase entrelazadas con connotaciones raciales (Wade, 2002, p. 166).».",
+      "id_lote": "FP04-R07",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El libro cita la edición colombiana de Wade para leer las críticas de la élite a los «ritmos negros» como defensa de jerarquías de clase y raza.",
+      "limite": "Las otras citas de «Wade, 2000» en este libro remiten a Raza y etnicidad en Latinoamérica, no a esta obra; solo cuento la de 2002.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "chicamusicaafricana",
+      "b": "wademusica",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. ¿Dónde hay música africana? Cultura picotera y Festival de Música del Caribe, 2024 (PDF, hoja 34 (p. 34)): «Otra importante forma de acceso a la música era la misma industria discográfica nacional, la cual, nació en Cartagena de la mano del ingeniero Antonio Fuentes, hacia el año de 1932 (Wade, 2000).».",
+      "id_lote": "FP04-R08",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El libro toma de Wade la historia de Discos Fuentes en Cartagena para situar el origen de la cultura picotera.",
+      "limite": "Cita el año de la edición inglesa y en la bibliografía pone la colombiana de 2002; la obra es la misma.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "ranocchiariparaiso",
+      "b": "wademusica",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Dario Ranocchiari, Paraíso y frontera, 2020 (PDF, hoja 97 (p. 97)): «Era la época de auge del vallenato y de otros géneros de la costa caribe que se estaban transformando en la referencia musical catalizadora de la identidad nacional (Wade 2000).».",
+      "id_lote": "FP04-R09",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Ranocchiari sigue a Wade para situar la música de San Andrés en el momento en que los géneros costeños se vuelven la referencia de la identidad nacional.",
+      "limite": "Apoyo de contexto; vuelve a citarlo en nota (p. 83) sobre la clasificación de las músicas locales.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "putnamradical",
+      "b": "wademusica",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Lara Putnam, Radical Moves, 2013 (PDF, hoja 284 (p. 269)): «6. My understanding of the symbolic freighting of music and dance in the early twentieth-century Americas owes much to rich recent work on race and performance in transnational contexts: Burton, Afro-Creole; Wade, Music, Race, and Nation; Chude-Sokei, Last “Darky”; Hersch, Subversive Sounds; Seigel, Uneven Encounters.».",
+      "id_lote": "FP04-R10",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Putnam reconoce a Wade entre los trabajos que le enseñaron la carga simbólica de la música y el baile en las Américas de comienzos del siglo XX.",
+      "limite": "La cita está en nota; es una deuda declarada, no una discusión.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "pardomosquerahoffmann",
+      "b": "wademusica",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Pardo, Mosquera y Hoffmann (eds.), Afrodescendientes en las Américas, 2002 (PDF, hoja 263): «42 Peter Wade, Music, race and nation: Tropical Music in Colombia, capítulo 3.».",
+      "id_lote": "FP04-R11",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Un capítulo del volumen remite al capítulo 3 de Wade para la historia del porro y la música costeña.",
+      "limite": "La cita está en nota; la paginación del escaneo no se lee.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "vete",
+      "b": "wademusica",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Hanétha Vété-Congolo (ed.), The Caribbean Oral Tradition, 2016 (PDF, hoja 183 (p. 158)): «38. See examples from throughout the Americas in Leal 2004, Quintero Rivera 1996, Radano 2000, Wade 2000, Walser 1999.».",
+      "id_lote": "FP04-R12",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Un capítulo del volumen cita a Wade entre los ejemplos americanos de la racialización de la música.",
+      "limite": "La cita está en nota y en una lista.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "helglibertyequality",
+      "b": "wademusica",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Aline Helg, Liberty and Equality in Caribbean Colombia, 1770–1835, 2004 (PDF, hoja 283): «[…] and Wade, Blackness, –, and Music, –, –. […] Wade, Music, –, .».",
+      "id_lote": "FP04-R13",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Helg cita a Wade en las notas sobre la marginación de lo negro en la nación colombiana.",
+      "limite": "La extracción del texto perdió los números de página de la nota; la cita existe pero hay que cotejarla en el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "perezmorales",
+      "b": "scottvientocomun",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Edgardo Pérez Morales, No Limits to Their Sway: Cartagena’s Privateers and the Masterless Caribbean in the Age of Revolutions, 2018 (PDF, hoja 22 (p. 9)): «Most of the sailors manning privateer ships outfitted in revolutionary Cartagena were rooted in what historian Julius S. Scott evocatively called the “masterless Caribbean,” an underground world of maroons (runaway slaves), deserters, and free people of color trying to elude masters and officials by keeping on the move.» También (PDF, hoja 35 (p. 22)): «In the words of Julius S. Scott, “Never had the black presence on the sea been as central as it proved to be in this revolutionary war.”» También (PDF, hoja 189 (p. 176)): «23. The notion of the “masterless Caribbean” was developed by Julius S. Scott, in “Common Wind,” 6–58.».",
+      "id_lote": "FP04-R15",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El «Caribe sin amos» de Scott es el concepto que da subtítulo al libro, que además está dedicado a él: los marineros de los corsarios de Cartagena vienen de ese mundo de cimarrones, desertores y libres de color.",
+      "limite": "Pérez Morales cita la tesis de 1986; el atlas ficha la traducción española de 2021. Es la misma obra.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "perezmorales",
+      "b": "ferrerfreedomsmirror",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Edgardo Pérez Morales, No Limits to Their Sway: Cartagena’s Privateers and the Masterless Caribbean in the Age of Revolutions, 2018 (PDF, hoja 221 (p. 208)): «Ada Ferrer, Freedom’s Mirror: Cuba and Haiti in the Age of Revolution (New York: Cambridge University Press, 2014).».",
+      "id_lote": "FP04-R16",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Pérez Morales cita a Ferrer para la relación entre Cuba y Haití en la era de las revoluciones.",
+      "limite": "La cita está en nota; el libro aparece en varias notas más.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "perezmorales",
+      "b": "james",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Edgardo Pérez Morales, No Limits to Their Sway: Cartagena’s Privateers and the Masterless Caribbean in the Age of Revolutions, 2018 (PDF, hoja 197 (p. 184)): «On the Haitian Revolution, see C. L. R. James, The Black Jacobins: Toussaint L’Ouverture and the San Domingo Revolution (1938; New York: Vintage, 1989); Caroline Fick, The Making of Haiti […]; Dubois, Avengers […].».",
+      "id_lote": "FP04-R17",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Pérez Morales remite a Los jacobinos negros como primera referencia sobre la Revolución haitiana.",
+      "limite": "La cita está en nota, en una lista.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "perezmorales",
+      "b": "duboisavengers",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Edgardo Pérez Morales, No Limits to Their Sway: Cartagena’s Privateers and the Masterless Caribbean in the Age of Revolutions, 2018 (PDF, hoja 197 (p. 184)): «On the Haitian Revolution, see C. L. R. James, The Black Jacobins […]; Caroline Fick, The Making of Haiti […]; David Patrick Geggus, Haitian Revolutionary Studies […]; Dubois, Avengers; José Luciano Franco, Historia de la Revolución de Haití […].».",
+      "id_lote": "FP04-R18",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Pérez Morales cita Avengers of the New World entre las obras de base sobre la Revolución haitiana.",
+      "limite": "La cita está en nota, en una lista; usa más A Colony of Citizens de Dubois, que no está en el atlas.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "perezmorales",
+      "b": "muneraelfracaso",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Edgardo Pérez Morales, No Limits to Their Sway: Cartagena’s Privateers and the Masterless Caribbean in the Age of Revolutions, 2018 (PDF, hoja 186 (p. 173)): «Alfonso Múnera, El fracaso de la nación: Región, clase y raza en el Caribe colombiano (1717–1821) (Bogotá: Banco de la República, 1998).».",
+      "id_lote": "FP04-R19",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Pérez Morales apoya en Múnera la historia de Cartagena en la independencia.",
+      "limite": "La cita está en nota; Múnera aparece en una decena de notas.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "perezmorales",
+      "b": "helglibertyequality",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Edgardo Pérez Morales, No Limits to Their Sway: Cartagena’s Privateers and the Masterless Caribbean in the Age of Revolutions, 2018 (PDF, hoja 203 (p. 190)): «Aline Helg, Liberty and Equality in Caribbean Colombia, 1770–1835 (Chapel Hill: University of North Carolina Press, 2004), 100–105.».",
+      "id_lote": "FP04-R20",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Pérez Morales remite a Helg, pp. 100–105, para la incorporación de los pardos a la nación.",
+      "limite": "La cita está en nota.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "perezmorales",
+      "b": "morenofraginals",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Edgardo Pérez Morales, No Limits to Their Sway: Cartagena’s Privateers and the Masterless Caribbean in the Age of Revolutions, 2018 (PDF, hoja 198 (p. 185)): «9. Manuel Moreno Fraginals, El ingenio: Complejo económico social cubano del azúcar, 3 vols. (Havana: Editorial de Ciencias Sociales, 1978).».",
+      "id_lote": "FP04-R21",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Pérez Morales cita El ingenio para el auge azucarero de Cuba que alimentó la trata intracaribeña.",
+      "limite": "La cita está en nota.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "perezmorales",
+      "b": "kloostercuracao",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Edgardo Pérez Morales, No Limits to Their Sway: Cartagena’s Privateers and the Masterless Caribbean in the Age of Revolutions, 2018 (PDF, hoja 185 (p. 172)): «Han Jordaan, “Patriots, Privateers and International Politics: The Myth of the Conspiracy of Jean Baptiste Tierce Cadet,” in Curaçao in the Age of Revolutions, 1795–1800, edited by Wim Klooster and Gert Oostindie (Leiden, Netherlands: KITLV Press, 2011), 141–69.».",
+      "id_lote": "FP04-R22",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Pérez Morales cita un capítulo del volumen sobre Curazao a propósito de los corsarios y la política internacional.",
+      "limite": "La cita está en nota. Es un puente entre la orilla hispana y la neerlandesa, una de las más débiles del atlas.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "perezmorales",
+      "b": "meiselcosta",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Edgardo Pérez Morales, No Limits to Their Sway: Cartagena’s Privateers and the Masterless Caribbean in the Age of Revolutions, 2018 (PDF, hoja 221 (p. 208)): «18. Adolfo Meisel Roca, “Puertos vibrantes y sector rural vacío: El Caribe neogranadino a fines del período colonial,” in ¿Por qué perdió la costa Caribe el siglo XX? (Cartagena: Banco de la República, 2009), 113–31.».",
+      "id_lote": "FP04-R23",
+      "lote_incorporacion": "FP04-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Pérez Morales cita el ensayo de Meisel sobre los puertos y el campo vacío del Caribe neogranadino.",
+      "limite": "La cita está en nota; cita la edición de 2009 y el atlas ficha la de 2011.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP04, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "kamugishabeyond",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Aaron Kamugisha, Beyond Coloniality: Citizenship and Freedom in the Caribbean Intellectual Tradition, 2019 (PDF, hoja 62 (p. 47)): «Fanon’s well-known critique of the then newly emerging national elites reaches its zenith in his warning about what he terms “the pitfalls of national consciousness,” in chapter 3 of The Wretched of the Earth, but his conclusions about the limitations and corruption of this class begin in his celebrated first chapter on violence.».",
+      "id_lote": "FP03-R001",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Kamugisha sigue la crítica de Fanon a las élites nacionales, desde el capítulo sobre la violencia hasta «Las desventuras de la conciencia nacional», y la aplica al Caribe anglófono.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "laomontescontrapunteos",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Agustín Laó-Montes, Contrapunteos diaspóricos. Cartografías políticas de Nuestra Afroamérica, 2020 (PDF, hoja 281): «En cada una de esas fases, los más oprimidos por la economía-política del capital transnacional han sufrido mayor marginalización socioeconómica, y entre aquellos que Fanon llamó “los condenados de la Tierra”, las masas subalternas de Nuestra Afroamérica, que han permanecido históricamente en los escalafones menores de las escala social, lo que constituye un hito del racismo estructural en su dimensión material.».",
+      "id_lote": "FP03-R002",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Laó-Montes llama con Fanon «los condenados de la tierra» a las masas subalternas de Nuestra Afroamérica.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "benedictykokken_haitiexception",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Alessandra Benedicty-Kokken, Kaiama L. Glover, Jhon Picard Byron y Mark Schuller (eds.), The Haiti Exception: Anthropology and the Predicament of Narrative, 2016 (PDF, hoja 72 (p. 66)): «Nimako’s discussion looks at Frantz Fanon’s Black Skin, White Masks and The Wretched of the Earth, suggesting that humiliation inspires revolt as a means to reclaim dignity.».",
+      "id_lote": "FP03-R003",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El capítulo resume la lectura de Nimako: en Piel negra y Los condenados la humillación inspira la revuelta como forma de recuperar la dignidad.",
+      "limite": "Lectura de segunda mano: Fanon llega a través de otro autor.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "khanmecca",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Aliyah Khan, Far from Mecca: Globalizing the Muslim Caribbean, 2020 (PDF, hoja 39 (p. 28)): «Anticolonial liberation projects in the Muslim world have always engaged with Islam: witness the religiously oriented 1979 Iranian Revolution against a U.S.-backed monarchy, and Frantz Fanon’s chronicling of the Algerian Muslim liberation war from France in A D ying Colonialism (1959) and The Wretched of the Earth (1961).».",
+      "id_lote": "FP03-R004",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Khan cita Los condenados entre los proyectos anticoloniales que dialogaron con el islam.",
+      "limite": "Mención de paso: el libro aparece como referencia, no como objeto de discusión.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "yountaesecular",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. An Yountae, The Coloniality of the Secular: Race, Religion, and Poetics of World-Making, 2024 (PDF, hoja 139 (p. 134)): «The decolonial violence Fanon advocates is absolute and intrinsic.79 The decolonial violence that Fanon advances in “Concerning Violence,” and The Wretched of the Earth more broadly, clearly indicates that he is not signaling a teleological goal of replacing one system with another.».",
+      "id_lote": "FP03-R005",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Yountae sostiene que la violencia descolonial de Fanon es absoluta e intrínseca, y no un medio para cambiar un sistema por otro.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "lara",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Ana-Maurine Lara, Queer Freedom: Black Sovereignty, 2020 (PDF, hoja 15 (p. 2)): «3 Years ago, I was introduced to Frantz Fanon’s Wretched of the Earth, which provided me with the language to begin to comprehend my experiences of colonization and decolonization.».",
+      "id_lote": "FP03-R006",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Lara cuenta que Los condenados le dio el lenguaje para entender su propia experiencia de colonización y descolonización.",
+      "limite": "Testimonio de lectura, no análisis.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "andaiyepoint",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": true,
+        "clase": "desestabilización de una categoría",
+        "argumento": "Andaiye no parte de los «condenados de la tierra» como sujeto indiferenciado: pone a las mujeres como agente del cambio."
+      },
+      "fuente": "Verificada en el cuerpo del texto. Andaiye (ed. Alissa Trotz), The Point Is to Change the World: Selected Writings of Andaiye, 2020 (PDF, hoja 302 (p. 257)): «In other words, rather than beginning with the agency of an undifferentiated working class, or peasant class, or with the social group called the poor, or the “Wretched of the Earth” in Fanon’s words, Andaiye, working in collaboration with others, begins to identify women as the catalytic agent for social change in the Caribbean.».",
+      "id_lote": "FP03-R007",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Andaiye toma distancia de los sujetos clásicos del cambio (la clase obrera, los «condenados de la tierra» de Fanon) para poner a las mujeres como agente catalizador en el Caribe.",
+      "limite": "Usa la fórmula de Fanon como punto de partida que desplaza, no como fuente que analiza.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "nixon_resistingparadise",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Angelique V. Nixon, Resisting Paradise: Tourism, Diaspora, and Sexuality in Caribbean Culture, 2015 (EPUB, hoja 4): «Here Kincaid is implicitly referencing the work of Fanon, specifically his assertion in Wretched of the Earth that during the struggle for independence in countries colonized by Europe, the colonial regime in all its corruption and brutality would be reinstituted by the national bourgeoisie (and in the postcolonial period, this has indeed happened).».",
+      "id_lote": "FP03-R008",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nixon lee a Kincaid a la luz de Los condenados: la burguesía nacional reinstala el régimen colonial.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "walmsleycam",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Anne Walmsley, The Caribbean Artists Movement, 1966-1972: A Literary and Cultural History, 1992 (PDF, hoja 345 (p. 315)): «… and Malagasy Poetry] in 1948, and to Fanon’s Les damnés de la terre [The Wretched of the Earth] in 1961.».",
+      "id_lote": "FP03-R009",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Walmsley recuerda que Sartre prologó la Anthologie de Senghor (1948) y Los condenados (1961).",
+      "limite": "Mención de paso: el libro aparece como referencia, no como objeto de discusión.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "boguesafterman",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Anthony Bogues (ed.), After Man, Towards the Human: Critical Essays on Sylvia Wynter, 2006 (PDF, hoja 335 (p. 316)): «Fanon eloquently notes this form of resistance in the final sections of The Wretched of the Earth when he implores his fellow African comrades-in-arms to intellectually leave Europe behind, ‘for Europe, for ourselves, and for humanity, comrade, we must turn over a new leaf, we must work out new concepts, and try to set afoot a new man’.5 For Fanon, the setting afoot of ‘a new man’ was not the creation of an impossible utopia, but rather the re».",
+      "id_lote": "FP03-R010",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Bogues lee el cierre de Los condenados, el llamado a «dar vuelta la página» y dejar atrás Europa, como una forma de resistencia intelectual.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "bogueslammingreader",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Anthony Bogues (ed.), The George Lamming Reader: The Aesthetics of Decolonisation, 2011 (PDF, hoja 13): «There is a way in which the same can be said of the literature of decolonisation in relation to Lamming’s work, in particular his text, In the Castle of My Skin which in many ways anticipated many of the themes in Fanon’s Wretched of the Earth; Albert Memmi’s The Colonizer and the Colonized and numerous other contemporary anti-colonial texts.».",
+      "id_lote": "FP03-R011",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Bogues sostiene que En el castillo de mi piel anticipó muchos temas de Los condenados de la tierra. El pasaje une, en una sola frase, los dos libros de este lote.",
+      "limite": "Afirma una anticipación, no la demuestra con cotejo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "benitez",
+      "b": "fanoncondenados",
+      "tipo": "disonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": true,
+        "clase": "diferencia productiva argumentada",
+        "argumento": "Benítez Rojo admira el libro pero lo inscribe en los modelos binarios de confrontación, y propone leer el Caribe como un mar cultural sin fronteras."
+      },
+      "fuente": "Verificada en el cuerpo del texto. Antonio Benítez Rojo, La isla que se repite: el Caribe y la perspectiva posmoderna, 1989 (EPUB, hoja 371): «Por muy posmodernos o posideológicos que nos sintamos, ¿cómo podríamos dejar de admirar obras como Los jacobinos negros de C.L.R. James, Los condenados de la tierra de Franz Fanon, o El ingenio de Manuel Moreno Fraginals, eso sin hablar de los magníficos libros escritos por Aimé Césaire y muchos otros autores que tomaron el camino de la confrontación? Y, sin embargo, todo caribeño sabe, al menos intuitivamente, que el Caribe es mucho más que un sistema de oposiciones binarias.».",
+      "id_lote": "FP03-R012",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Benítez Rojo admira Los condenados de la tierra, junto a James y Moreno Fraginals, pero lo pone del lado de la «confrontación» binaria y propone leer el Caribe como un mar cultural sin fronteras.",
+      "limite": "Es la disonancia más clara del lote: no niega a Fanon, le opone otra manera de leer el Caribe.",
+      "objeto_disonancia": {
+        "texto": "Si el Caribe se entiende mejor desde la confrontación anticolonial (colonizador/colonizado) o desde un flujo cultural sin fronteras que desborda las oposiciones binarias.",
+        "estado": "establecido",
+        "fecha": "2026-12-06"
+      },
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "sekyiotu",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Ato Sekyi-Otu, Fanon's Dialectic of Experience, 1996 (PDF, hoja 34 (p. 21)): «For when in The Wretched of the Earth Fanon pillories the intelligentsia of the colony for mouthing a vacuous and indeed Europe-besotted \"universal standpoint,\" when he scolds the West for repeatedly traducing \"the sometimes prodigious theses\" it has put forward, for interminably \"talking of humanity while murdering human beings everywhere,\" he surely did not intend to throw out the b».",
+      "id_lote": "FP03-R013",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Sekyi-Otu lee Los condenados como un drama dialéctico y discute que Fanon reprocha a la intelligentsia colonial su «punto de vista universal» vacío.",
+      "limite": "Es un libro entero sobre Fanon; el pasaje es una muestra.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "creolizingcritical",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Benjamin P. Davis y Kris F. Sealey (eds.), Creolizing Critical Theory: New Voices in Caribbean Philosophy, 2024 (EPUB, hoja 13): «One exemplary instance occurs in Fanon’s The Wretched of the Earth (which I consider Tricontinentalist avant la lettre ).».",
+      "id_lote": "FP03-R014",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El autor lee Los condenados como un texto «tricontinentalista avant la lettre», por su llamado a colaborar con los explotados de todas partes.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "edwardsdiaspora",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": true,
+        "clase": "diferencia productiva argumentada",
+        "argumento": "Edwards reconstruye la objeción de Glissant: la teoría revolucionaria de Los condenados sería «generalizadora» frente a la diversidad antillana."
+      },
+      "fuente": "Verificada en el cuerpo del texto. Brent Hayes Edwards, The Practice of Diaspora: Literature, Translation, and the Rise of Black Internationalism, 2003 (PDF, hoja 35 (p. 24)): «Glissant is careful not to claim that intellectuals such as Césaire and Fanon are irresponsible or “abstract,” but there appears to be little use to their “generalizing”: The plans [tracés] of Négritude and the revolutionary theory of The Wretched of the Earth are generalizing, however.».",
+      "id_lote": "FP03-R015",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Edwards reconstruye la crítica de Glissant: la negritud y la teoría revolucionaria de Los condenados serían «generalizadoras».",
+      "limite": "La fricción es de Glissant, no de Edwards; por eso sugiero resonancia con fricción y no disonancia.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "meekscritical",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Brian Meeks, Critical Interventions in Caribbean Politics and Theory, 2014 (PDF, hoja 20 (p. 7)): «The answer then, is to preserve a space for Fanon, who in The Wretched of the Earth epitomized the notion of anti-colonial revolution.».",
+      "id_lote": "FP03-R016",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Meeks propone preservar un lugar para Fanon, quien en Los condenados encarnó la idea de revolución anticolonial.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "antologiahaiti",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Camila Valdés León y Frantz Voltaire (coords.), Antología del pensamiento crítico haitiano contemporáneo, 2018 (PDF, hoja 246 (p. 245)): «No se pueden olvidar las bien fundadas críticas dirigidas a la negritud por Frantz Fanón, tanto en Piel negra, máscara” blancas como en Los condenados de la tierra; a René Ménil, ya sea en Legítima Defensa (1932), en Trópicos (1941), o también en la revista Acción, durante los últimos años, debemos, quizás, algunos de los estudios más esclarecedores que se han dedicado en el mundo a los problemas de la descolonización sociocultural de los pueblos de América y África: Una cultura —hizo observar Ménil— no se c».",
+      "id_lote": "FP03-R017",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Un ensayo de la antología recuerda las «bien fundadas críticas» de Fanon a la negritud, en Piel negra y en Los condenados, junto a las de René Ménil.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "millsclassrace",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Charles W. Mills, From Class to Race: Essays in White Marxism and Black Radicalism, 2003 (PDF, hoja 208 (p. 185)): «Walker's Appeal is addressed not merely to black Americans but to the \"coloured citizens of the world,\" a global racial perspective that anticipates the later anti-imperialism and anticolonialism of Pan-Africanism: Du Bois' assertion of an \"international colorline\" separating lighter and darker races, Marcus Garvey's message to Africans \"at home and abroad,\" Frantz Fanon's vision of a planetary \"wretched of the earth,\" Malcolm X's prediction (somewhat premature, to be sure!) of \"the end of white world-supremacy.\" Paul Gilroy points out that black radical political thought is \"hemispheric if not global\" in orientation and scope (1993), and this perspective is fictionally dramatized in such novels of international slave rebellion and anti-imperialism as Martin».",
+      "id_lote": "FP03-R018",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Mills ubica la visión planetaria de los «condenados de la tierra» en la genealogía del antiimperialismo negro, de Walker a Malcolm X.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "chivallonesclavage",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Christine Chivallon, L'esclavage, du souvenir à la mémoire : contribution à une anthropologie de la Caraïbe, 2012 (EPUB, hoja 24): «Il est l’auteur de deux ouvrages restés célèbres pour l’analyse qu’ils livrent de la situation coloniale et de ses répercussions sur la personnalité du colonisé ( Peau Noire, masques blancs , 1952) et pour l’appel à la lutte anticoloniale qu’ils formulent ( Les damnés de la terre , 1961).».",
+      "id_lote": "FP03-R019",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Chivallon presenta a Fanon por sus dos libros: Piel negra por el análisis de la personalidad colonizada y Los condenados por el llamado a la lucha anticolonial.",
+      "limite": "Mención de paso: el libro aparece como referencia, no como objeto de discusión.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "wrightbadiou",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": true,
+        "clase": "diferencia productiva argumentada",
+        "argumento": "Wright juzga inaudible hoy la defensa sartreana de la violencia en el prefacio a Los condenados."
+      },
+      "fuente": "Verificada en el cuerpo del texto. Colin Wright, Badiou in Jamaica: The Politics of Conflict, 2013 (PDF, hoja 309 (p. 307)): «For example, who can really hear Jean-Paul Sartre today, when, in his preface to Frantz Fanon’s Wretched of the Earth, he argues that “irrepressible violence is neither sound and fury, nor the resurrection of savage instincts, nor even the effect of resentment: it is man re-creating himself ” (Fanon: 2001, p.18)? This truly sounds like a voice from the grave.».",
+      "id_lote": "FP03-R020",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Wright duda de que hoy se pueda oír el prefacio de Sartre a Los condenados sobre la violencia: «suena a voz de ultratumba».",
+      "limite": "La duda recae sobre Sartre, no sobre Fanon.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "austinfearblack",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. David Austin, Fear of a Black Nation: Race, Sex, and Security in Sixties Montreal, 2013 (EPUB, hoja 7): «Césaire’s mark is as evident in Fanon’s last testament, Les damnés de la terre (1961, later published in English as The Wretched of the Earth , 1963) as in his first book, Peau noire, masques blancs (1952, later translated as Black Skin, White Masks , 1967).».",
+      "id_lote": "FP03-R021",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Austin sitúa Los condenados dentro de la estela de Césaire, como «último testamento» de Fanon, en la circulación de ideas negras radicales en Montreal.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "austinmoving",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. David Austin (ed.), Moving Against the System: The 1968 Congress of Black Writers and the Making of Global Consciousness, 2018 (EPUB, hoja 10): «At another point during his presentation, Carmichael attempted to recall a passage from Fanon’s The Wretched of the Earth , and then asked Forman to find the passage for him—Forman was considered an expert on Fanon and had plans to write a book about him 231 —almost as if he were speaking to an assistant (“Can you get it for me, brother Forman?”) and then laughed in his characteristically charismatic and mischievous way.».",
+      "id_lote": "FP03-R022",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Austin cuenta cómo Carmichael, en el Congreso de Escritores Negros de Montreal (1968), buscó en voz alta un pasaje de Los condenados y pidió ayuda a Forman.",
+      "limite": "Anécdota de recepción: muestra el libro circulando en el Caribe anglófono de Canadá, no una lectura de su argumento.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "featherstonecricket",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. David Featherstone, Christopher Gair, Christian Høgsbjerg y Andrew Smith (eds.), Marxism, Colonialism, and Cricket: C. L. R. James’s Beyond a Boundary, 2018 (PDF, hoja 109 (p. 103)): «—Frantz Fanon, The Wretched of the Earth».",
+      "id_lote": "FP03-R023",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Featherstone abre su capítulo sobre el críquet y el imperio con un epígrafe de Los condenados.",
+      "limite": "Funciona como epígrafe: da el tono del capítulo, pero el libro no se discute.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "scottirreparable",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. David Scott, Irreparable Evil: An Essay in Moral and Reparatory History, 2024 (PDF, hoja 227 (p. 216)): «After all, the reemergence of interest in James’s The Black Jacobins together with the wider emerging focus on slave revolts in the historiography of New World slavery takes place in the context of an anticolonial and Black rethinking of the means-ends relationship in political action.78 This moreover is also the moment of the publication of Frantz Fanon’s The Wretched of the Earth.».",
+      "id_lote": "FP03-R024",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Scott sitúa Los condenados en el mismo momento en que se rescatan Los jacobinos negros y las revueltas de esclavos.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "politicallife",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Deborah A. Thomas, Political Life in the Wake of the Plantation: Sovereignty, Witnessing, Repair, 2019 (PDF, hoja 74 (p. 58)): «For Fanon, as is well known, the solution to this problem— both the problem of subjectivity and the problem of colonial domination — was armed resistance.44 Yet reading the all-too-often overlooked case studies included at the end of Wretched, we come to understand that, of course, this resolution is not so simple.».",
+      "id_lote": "FP03-R025",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El capítulo relee los casos clínicos del final de Los condenados: la salida armada no resuelve tan fácil el problema de la subjetividad.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "exceptviolence",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Deborah A. Thomas, Exceptional Violence: Embodied Citizenship in Transnational Jamaica, 2011 (PDF, hoja 227 (p. 246)): «… black middle-class intellectual and political leaders as Fanon’s Wretched of the Earth did of the newly postcolonial political leadership.».",
+      "id_lote": "FP03-R026",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El libro compara la crítica a las élites negras de clase media con la que Los condenados hizo de las nuevas dirigencias poscoloniales.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "cornellstruggles",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Drucilla Cornell, Today's Struggles, Tomorrow's Revolutions: Afro-Caribbean Liberatory Thought, 2023 (EPUB, hoja 7): «18 The “common denominator” of these forms of cruelty, as Balibar has put it, “is that they reduce human beings to the condition of things, beginning by suppressing their individuality and treating them as quantities of residual ‘pieces.’” 19 It is this violence—which Fanon will describe as atmospheric —that The Wretched of the Earth is most concerned with.».",
+      "id_lote": "FP03-R027",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Cornell defiende Los condenados frente a la lectura de Arendt: el libro se ocupa sobre todo de la violencia «atmosférica» del colonialismo, no de la violencia de los colonizados.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "salltransatlanticite",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Ethmane Sall, La transatlanticité francophone: résilience, solidarité et déterritorialisation chez É. Glissant, M. Condé, D. Laferrière et A. Mabanckou, 2023 (PDF, hoja 141 (p. 139)): «Les Damnés de la Terre développe de manière approfondie les sujets abordés dans El Moudjahid, sujets portant sur les relations dialectiques entre la conscience absolue de l’oppression et le caractère radical de la lutte ; entre le combat pour la dignité et le changement de l’imaginaire collectif algérien et africain au sens large.».",
+      "id_lote": "FP03-R028",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Sall muestra cómo Los condenados desarrolla los temas de El Moudjahid: conciencia de la opresión y radicalidad de la lucha.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "vergesabolir",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Françoise Vergès, Abolir l'esclavage : une utopie coloniale, 2001 (EPUB, hoja 4): «Fanon ne prône pas le devoir de mémoire, mais un tout autre devoir : celui de former une alliance, une coalition des damnés de la terre.».",
+      "id_lote": "FP03-R029",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Vergès sostiene que Fanon no predica el deber de memoria, sino una alianza de los condenados de la tierra.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "antologiacaribe",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Félix Valdés García (coord.), Antología del pensamiento crítico caribeño contemporáneo [West Indies, Antillas Francesas y Antillas Holandesas], 2017 (PDF, hoja 168 (p. 167)): «** Título original: Les damnés de la terre, 1961, François Maspero, París; Primera edición en español, México, FCE, 1963.».",
+      "id_lote": "FP03-R030",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "La antología reproduce fragmentos de Los condenados de la tierra (p. 167 y ss.), con la ficha de la edición original de Maspero y de la primera traducción del FCE.",
+      "limite": "Es inclusión antológica: la relación dice que el libro forma parte del canon crítico caribeño que la antología construye, no que se discuta.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "aching",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Gerard Aching, Masking and Power: Carnival and Popular Culture in the Caribbean, 2002 (PDF, hoja 97 (p. 88)): «In The Wretched of the Earth, Fanon critiques the native intellectual who performs cultural work that corroborates the agendas of national political parties.».",
+      "id_lote": "FP03-R031",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Aching lee el carnaval de Trinidad con el capítulo de Fanon sobre el intelectual colonizado: el artista que pone su obra al servicio de los partidos nacionales.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "strachanparadise",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Ian Gregory Strachan, Paradise and Plantation: Tourism and Culture in the Anglophone Caribbean, 2002 (PDF, hoja 65 (p. 51)): «He is the absolute beginning: “This land was created by us”; he is the unceasing cause: “If we leave, all is lost, and the country will go back to the Middle Ages.” —Frantz Fanon, The Wretched of the Earth Foul jungles are cleared away, fair seedfields rise instead, and stately cities; and withal the man himself first ceases to be a jungle and foul unwholesome desert thereby.».",
+      "id_lote": "FP03-R032",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Strachan abre su capítulo sobre el Caribe como páramo con un epígrafe de Los condenados.",
+      "limite": "Funciona como epígrafe: da el tono del capítulo, pero el libro no se discute.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "gordoncreolizing",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Jane Anna Gordon, Creolizing Political Theory: Reading Rousseau through Fanon, 2014 (PDF, hoja 106 (p. 90)): «In his Les Damnés de la terre or Wretched of the Earth (hereafter WE), Fanon turns to an exploration of the context of colonial alienation, one of political illegitimacy and coercively created and maintained inequalities.».",
+      "id_lote": "FP03-R033",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Jane Gordon lee Los condenados como exploración de la alienación colonial y la ilegitimidad política, y lo cruza con la voluntad general de Rousseau.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "creolizingrousseau",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Jane Anna Gordon y Neil Roberts (eds.), Creolizing Rousseau, 2015 (PDF, hoja 142 (p. 135)): «This is how fields such as Ethnic Studies, understood as studies of and from the lived experience of the damned, are able not only to offer positivistic analysis and corrected facts about certain communities but can also offer a radical critique of the sciences themselves.5 From Black Skin to The Wretched of the Earth Fanon’s work maps and points to possible exits from the modern/colonial hell.».",
+      "id_lote": "FP03-R034",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El capítulo ve en la obra de Fanon, de Piel negra a Los condenados, un mapa de las salidas del infierno moderno/colonial.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "casimir",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Jean Casimir, The Haitians: A Decolonial History, 2020 (EPUB, hoja 12): «Beyond the categories exported by the modern colonial empire lay the counterpower of these “wretched of the earth” (Fanon 1961) and the path their negotiations took.».",
+      "id_lote": "FP03-R035",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Casimir nombra con la fórmula de Fanon a los cautivos de Saint-Domingue: su «contrapoder» queda fuera de las categorías del imperio colonial.",
+      "limite": "Toma la expresión de Fanon y la usa en otro terreno: el siglo XVIII haitiano.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "goldbergabolition",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Jess A. Goldberg, Abolition Time: Grammars of Law, Poetics of Justice, 2024 (PDF, hoja 245 (p. 230)): «On “civilization as a genocidal project of White Being,” see Rodríguez, White Reconstruction: Domestic Warfare and the Logics of Genocide (New York: Fordham University Press, 2020), and on “atmospheres of violence,” a phrase borrowed from Frantz Fanon’s Wretched of the Earth, see Stanley’s Atmospheres of Violence: Structuring Antagonisms and the Trans/Queer Ungovernable (Durham, N.C.: Duke University Press, 2021).».",
+      "id_lote": "FP03-R036",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El ensayo remite a la expresión «atmósferas de violencia», tomada de Los condenados.",
+      "limite": "Mención de paso: el libro aparece como referencia, no como objeto de discusión.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "mcconnellwalcott",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Justine McConnell, Derek Walcott and the Creation of a Classical Caribbean, 2023 (PDF, hoja 118 (p. 109)): «As Laurence Breiner has suggested, the play’s ﬁrst epigraph from Sartre’s prologue to Fanon’s The Wretched of the Earth provocatively ‘invites the view that black pride remains less a positive statement than the negation of a negation initiated by Europe’.34 Indeed, the epigraphs to both parts 1 and 2 of the play foreshadow the white Apparition in that Walcott quotes Sartre’s introduction to Fanon’s work, but Fanon himself is only obliquely (if unmissably) quoted wh».",
+      "id_lote": "FP03-R037",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El capítulo comenta el epígrafe que Walcott toma del prólogo de Sartre a Los condenados en Sueño en la montaña del mono.",
+      "limite": "La relación pasa por Sartre y por Walcott.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "gloverregarded",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Kaiama L. Glover, A Regarded Self: Caribbean Womanhood and the Ethics of Disorderly Being, 2021 (PDF, hoja 102 (p. 90)): «The zombie, Patrick writes, is “a perfect fit in the gallery of the wretched of the earth that the writings of Sartre, Memmi, Fanon, and Simone de Beauvoir, among others, have collaged together from various portraits of the colonized (black, Arab, yellow)—not to mention women and Jews” (169).».",
+      "id_lote": "FP03-R038",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Glover discute la tesis de que el zombi encaja en la galería de los «condenados de la tierra» que Sartre, Memmi y Fanon compusieron.",
+      "limite": "Lectura de segunda mano: Fanon llega a través de otro autor.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "quinnblackpower",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Kate Quinn (ed.), Black Power in the Caribbean, 2014 (PDF, hoja 85 (p. 78)): «In 1961, the year before Jamaica’s political independence, Fanon noted in his conclusion of The Wretched of the Earth that “a former European colony decided to catch up with Europe.».",
+      "id_lote": "FP03-R039",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Quinn cita la conclusión de Los condenados sobre la antigua colonia que quiso alcanzar a Europa, en vísperas de la independencia de Jamaica.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "yusoffbillion",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Kathryn Yusoff, A Billion Black Anthropocenes or None, 2018 (PDF, hoja 70): «Epochal thinking requires shattering its colonial legacy and the articulation of the fragmentary effects of its ruptures on the “wretched of the earth” (Fanon 1963): My name is Bordeaux and Nates and Liverpool and New York and San Francisco not a corner of this world but carries my thumb-print and my heel-mark on the backs of skyscrapers and my dirt (Césaire [1956] 1969, 29–30) Césaire continues, naming the geologies of racialized earth, concluding, Red earth, blood earth, blood brother earth (2».",
+      "id_lote": "FP03-R040",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Yusoff habla de los efectos geológicos de la colonización sobre los «condenados de la tierra» y enlaza a Fanon con Césaire.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "gordonfreedom",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Lewis R. Gordon, Freedom, Justice, and Decolonization, 2021 (PDF, hoja 27 (p. 14)): «It involves, as Frantz Fanon observed in Les damnés de la terre, which I will from here onward refer to as The Damned of the Earth, replacing former colonial governors.7 This replacement could also be epistemic.».",
+      "id_lote": "FP03-R041",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Gordon parte de Los condenados («The Damned of the Earth», en su traducción) para pensar la violencia intrínseca de la descolonización como sustitución de gobernantes.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "gordonexistentialism",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Lewis R. Gordon (Rozena Maart y Sayan Dey, eds.), Black Existentialism and Decolonizing Knowledge: Writings of Lewis R. Gordon, 2023 (PDF, hoja 222 (p. 205)): «Fanon paid attention to this message when he wrote the longest chapter of The Wretched of the Earth, namely, “The Pitfalls of National Consciousness.”13 The message is this: Those who are best suited for the transition from colonization/enslavement to the stage of initial liberty are not necessarily the best people for the next, more diﬃcult stage: Living the practice of freedom.».",
+      "id_lote": "FP03-R042",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Lewis Gordon lee «Las desventuras de la conciencia nacional», el capítulo más largo del libro: quienes hacen la transición no son los más aptos para vivir la libertad.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "loweintimacies",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Lisa Lowe, The Intimacies of Four Continents, 2015 (PDF, hoja 267 (p. 258)): «The two zones are opposed, but not in the service of a higher unity.” Fanon, Wretched, 37–38.».",
+      "id_lote": "FP03-R043",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Lowe cita la descripción de las dos zonas opuestas de la ciudad colonial, que «no están al servicio de una unidad superior».",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "ferdinandsaimer",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Malcom Ferdinand, S'aimer la Terre : défaire l'habiter colonial, 2024 (EPUB, hoja 43): «Prolongeant l’analyse anticoloniale de Frantz Fanon dans Les Damnés de la terre , cette partie montre que c’est à la condition de souiller et damner la Terre elle-même que les damnés de la Terre sont exploités, opprimés et empoisonnés.».",
+      "id_lote": "FP03-R044",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Ferdinand prolonga el análisis de Fanon: los «damnés de la Terre» son explotados a condición de envenenar y condenar la Tierra misma.",
+      "limite": "Desplaza a Fanon hacia la ecología; el título de una parte del libro retoma el suyo.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "vargassilicio",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Margarita Aurora Vargas Canales (coord.), Guerrero de silicio. Ecos a la obra de Frantz Fanon, 2018 (PDF, hoja 28 (p. 28)): «Desde su nacimiento está claro para él que el mundo tergiversado, plagado de prohibiciones, no puede ser cuestionado, más que con la violencia absoluta.”23 Otro de los conceptos clave en ese capítulo de Les damnés de la terre es el de conciencia, ya que es a partir de que el colonizado se da cuenta de quién es él frente al colonizador que, de acuerdo con Fanon, puede emprender acciones contra el colonialismo en el que está inmerso.».",
+      "id_lote": "FP03-R045",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Vargas expone la conciencia del colonizado como concepto clave del primer capítulo de Los condenados.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "creolizingarendt",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Marilyn Nissim-Sabat y Neil Roberts (eds.), Creolizing Hannah Arendt, 2024 (PDF, hoja 289 (p. 278)): «Fanon states in The Wretched of the Earth: The colonial world is a world divided into compartments.».",
+      "id_lote": "FP03-R046",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El libro pone a dialogar a Arendt y Fanon y cita la imagen del mundo colonial «dividido en compartimentos».",
+      "limite": "La relación de fondo es Arendt-Fanon; el Caribe entra por la criollización como método.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "dautvastey",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Marlene L. Daut, Baron de Vastey and the Origins of Black Atlantic Humanism, 2017 (PDF, hoja 192 (p. 157)): «Fanon’s statement in The Wretched of the Earth seems to capture the essence of Walcott’s portrayal of the problems with Christophe’s philosophy of Haitian work as the measure of black humanity: “At the very moment when the native intellectual is anxiously trying to create a cultural work,” Fanon writes, “he fails to realize that he is utilizing techniques and language which are borrowed from the».",
+      "id_lote": "FP03-R047",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El capítulo usa una frase de Los condenados sobre el intelectual colonizado que crea con técnicas prestadas para leer el Henri Christophe de Walcott.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "archipelagicthinking",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Michelle Stephens y Yolanda Martínez-San Miguel (eds.), Contemporary Archipelagic Thinking: Towards New Comparative Methodologies and Disciplinary Formations, 2020 (EPUB, hoja 9): «In his monumental book the Wretched of the Earth , Fanon (1967) usefully frames his criticism of intellectuals living in countries subjected to colonialism in terms of, on the one hand, those who do not challenge or seek to overthrow dominant powers but rather embrace the practices that support these powers and which these powers often forward and proliferate themselves; and, on the other hand,».",
+      "id_lote": "FP03-R048",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El capítulo usa la crítica de Fanon a los intelectuales colonizados que abrazan las prácticas del poder dominante para pensar el giro afirmativo de los estudios archipelágicos.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "islandfutures",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Mimi Sheller, Island Futures: Caribbean Survival in the Anthropocene, 2020 (EPUB, hoja 12): «James reflected poignantly upon Frantz Fanon’s The Wretched of the Earth —which he preferred to translate as The Condemned of the World : “If the condemned of the earth do not understand their pasts and know the responsibilities that lie upon them in the future, all on the earth will be condemned.».",
+      "id_lote": "FP03-R049",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El capítulo recoge el discurso de C. L. R. James en Detroit (1967): prefería traducir el título como «Los condenados del mundo».",
+      "limite": "Lectura de segunda mano: Fanon llega a través de otro autor.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "castorspiritual",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. N. Fadeke Castor, Spiritual Citizenship: Transnational Pathways from Black Power to Ifá in Trinidad, 2017 (PDF, hoja 63 (p. 37)): «Among these, texts such as Frantz Fanon’s Wretched of the Earth (1963) and Black Skin, White Masks (1967) were in wide circulation.».",
+      "id_lote": "FP03-R050",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Castor recuerda que en la Trinidad de los años setenta Los condenados y Piel negra circulaban de mano en mano entre los militantes del Black Power.",
+      "limite": "Dato de recepción: dice que el libro circulaba, no cómo se leía.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "murrellreligions",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Nathaniel Samuel Murrell, Afro-Caribbean Religions: An Introduction to Their Historical, Cultural, and Sacred Traditions, 2010 (PDF, hoja 30 (p. 7)): «… is this violence—which Fanon will describe as atmospheric—that The Wretched of the Earth is most concerned with.20 If anyone, it is Sartre (most famously in his preface to The Wretched of the Earth), and not Fanon, who romanticizes the violent “outbursts” of the colonized.».",
+      "id_lote": "FP03-R051",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El ensayo sostiene que fue Sartre, en su prefacio, y no Fanon, quien romantizó la violencia de los colonizados.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "roberts",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Neil Roberts, Freedom as Marronage, 2015 (PDF, hoja 133 (p. 118)): «… the experience of the unfree in the zone of nonbeing, which Fanon likens in his final treatise, The Wretched of the Earth, to that of the damnés (the damned), foments the trepidations and aspirations of the enslaved.».",
+      "id_lote": "FP03-R052",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Roberts usa la zona del no-ser y los damnés de Los condenados para pensar las aspiraciones de los esclavizados.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "maldonadoagainstwar",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Nelson Maldonado-Torres, Against War: Views from the Underside of Modernity, 2008 (PDF, hoja 183): «Yet it was in Paris, Dussel comments, where his philosophical experience truly began.3 Dussel arrived in Paris in 1961, the year in which both Levinas’s Totality and Infinity and Fanon’s The Wretched of the Earth were published.».",
+      "id_lote": "FP03-R053",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Maldonado-Torres sitúa la llegada de Dussel a París en 1961, el año de Totalidad e infinito y de Los condenados.",
+      "limite": "Sincronía biográfica; el diálogo de fondo con Fanon está en otros capítulos.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "pattersonconfounding",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Orlando Patterson, The Confounding Island: Jamaica and the Postcolonial Predicament, 2019 (EPUB, hoja 6): «These wretched of the earth (Fanon 1961), whom I once called the Children of Sisyphus (Patterson 1964), still toil without hope on the urban dunghills of their country.».",
+      "id_lote": "FP03-R054",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Patterson llama «condenados de la tierra» a los pobres urbanos de Jamaica, los mismos que antes llamó «hijos de Sísifo».",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "taylornarrative",
+      "b": "fanoncondenados",
+      "tipo": "disonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": true,
+        "clase": "crítica explícita",
+        "argumento": "Taylor sostiene que el primer capítulo de Los condenados subestima los elementos creativos y de protesta de la religión y la reduce a términos psicológicos (The Narrative of Liberation, p. 97)."
+      },
+      "fuente": "Verificada en el cuerpo del texto. Patrick Taylor, The Narrative of Liberation: Perspectives on Afro-Caribbean Literature, Popular Culture, and Politics, 1989 (PDF, hoja 119 (p. 97)): «Mythology and Resistance / 97 other imaginative creations, this consciousness cannot function.”2 In the first chapter of The Wretched of the Earth, in particular, Fanon tends to underemphasize the creative and protest elements in religion and to reduce complex religious processes to psychological terms.».",
+      "id_lote": "FP03-R055",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Taylor discute el primer capítulo de Los condenados: Fanon subestima los elementos creativos y de protesta de la religión y la reduce a términos psicológicos.",
+      "limite": "Crítica explícita y localizada; Taylor, por lo demás, defiende a Fanon de sus detractores.",
+      "objeto_disonancia": {
+        "texto": "Si la religión popular colonizada es sobre todo evasión psicológica o también una fuente de creación y protesta.",
+        "estado": "establecido",
+        "fecha": "2026-12-06"
+      },
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "pattullolast",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Polly Pattullo, Last Resorts: The Cost of Tourism in the Caribbean, 2005 (PDF, hoja 92 (p. 82)): «None has gone as far as some of these West Indian islands, which, in the name of tourism, are selling themselves into a new slavery.’*° Before Naipaul, the Martiniquan polemicist Frantz Fanon wrote in The Wretched of the Earth that tourism recreated the labour relations of slavery and the colonial situation.».",
+      "id_lote": "FP03-R056",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Pattullo recuerda que Fanon vio en el turismo una recreación de las relaciones de trabajo de la esclavitud.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "zambrana",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Rocío Zambrana, Colonial Debts: The Case of Puerto Rico, 2021 (EPUB, hoja 13): «In The Wretched of the Earth , Fanon argues that reparations are the site of a “dual consciousness.” 33 They express the awareness of the colonized that any such “aid” is their “due” but also the consciousness of “capitalist powers” that they must “pay up.” 34 Fanon’s critique of reparations is anchored in a rejection of the desire for a past to be recovered, one that in fact».",
+      "id_lote": "FP03-R057",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Zambrana lee la doble conciencia de las reparaciones en Los condenados y la «redistribución de la riqueza» del capítulo sobre la violencia.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "jacksonbeyond",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Shona N. Jackson, Beyond Constraint: Middle Passages of Blackness and Indigeneity, 2024 (PDF, hoja 317 (p. 297)): «I take seriously Frantz Fanon’s statements that “every ontology is made unavailable in a colonized and civilized society” (Wretched of the Earth, 109).».",
+      "id_lote": "FP03-R058",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Jackson toma en serio la frase de Fanon según la cual «toda ontología se vuelve imposible» en una sociedad colonizada.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "palmiewizards",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Stephan Palmié, Wizards and Scientists, 2002 (PDF, hoja 322 (p. 309)): «‘‘After centuries of unreality,’’ he wrote on one of the most desperately modernistic pages of The Wretched of the Earth (1968, 58), ‘‘after having wallowed in the most outlandish phantoms, at long last, the native, gun in hand, stands face to face with the only forces which contend for his life—the forces of colonialism.».",
+      "id_lote": "FP03-R059",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Palmié cita la página en que el colonizado, «fusil en mano», enfrenta por fin a las fuerzas del colonialismo, y la llama una de las más modernistas del libro.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "carmichaelready",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Stokely Carmichael y Ekwueme Michael Thelwell, Ready for Revolution: The Life and Struggles of Stokely Carmichael (Kwame Ture), 2003 (PDF, hoja 619 (p. 606)): «People forget that it was in Ghana that Fanon wrote Wretched of the Earth.».",
+      "id_lote": "FP03-R060",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Carmichael recuerda que Fanon escribió Los condenados en Ghana, y reivindica así el libro para la historia del panafricanismo.",
+      "limite": "Mención de paso: el libro aparece como referencia, no como objeto de discusión.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "hallmarxism",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Stuart Hall (Gregor McLennan, ed.), Selected Writings on Marxism, 2021 (PDF, hoja 230 (p. 219)): «And, so far as political role is concerned, it was, of course, just this group of urban dispossessed, in and out of work, chronically un-or under-employed, scraping a living by all means—straight, illegal, and in between—permanently on the border of survival, whom Fanon believed constituted “one of the most spontaneous and the most radically revolutionary forces of a colonised p eople.”53 They, with the peasantry, were the “wretched of the earth.” We have here two, apparently divergent ways of attempting to understand the nature and position of the black working class and of the types of political struggles and forms of political consciousness available to it.».",
+      "id_lote": "FP03-R061",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Hall contrasta el lumpenproletariado revolucionario de Fanon con la lectura marxista de la clase obrera negra.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "wynterblackmetamorphosis",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Sylvia Wynter, Black Metamorphosis: New Natives in a New World, 1970 (PDF, hoja 182): «… come to constitute, in fact, the marginal proletariat, They or as Fanon had termed them, the wretched of the earth.».",
+      "id_lote": "FP03-R062",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Wynter identifica al proletariado marginal con lo que Fanon llamó «los condenados de la tierra».",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "zips_nannysasafo",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Werner Zips, Nanny's Asafo Warriors: The Jamaican Maroons' African Experience, 2011 (EPUB, hoja 3): «It was not the historical sign presumed by Kant of a ‘publicly manifested enthusiasm for the ideals of the French revolution’ that pointed the way to a moral tendency of mankind in favour of his postulates of a purely practical rationality, but much rather the fight for liberty, equality and justice of the Wretched of the Earth (Fanon 1969).».",
+      "id_lote": "FP03-R063",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Zips opone al entusiasmo kantiano por la Revolución francesa la lucha de los condenados de la tierra (Fanon) como signo de progreso moral.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "beushausenpractices",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Wiebke Beushausen, Miriam Brandel, Joseph T. Farquharson, Marius Littschwager, Annika McPherson y Julia Roth (eds.), Practices of Resistance in the Caribbean: Narratives, Aesthetics and Politics, 2018 (PDF, hoja 156 (p. 139)): «Consequently, in his main oeuvre Les damnés de la terre (1961; translated into English in 1963 as The Wretched of the Earth), he raised arguments for reparation, arguing that European wealth “was stolen from the underdeveloped peoples” (Fanon 102).».",
+      "id_lote": "FP03-R064",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El capítulo apoya el argumento de las reparaciones en Fanon: la riqueza europea «fue robada a los pueblos subdesarrollados».",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "alvarezboro",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. William Álvarez Álvarez, “Esto es el boro”: vidas en la periferia, 2023 (PDF, hoja 27): «La ciudad del colonizado es una ciudad hambrienta, hambrienta de pan, de carne, de zapatos, de carbón, de luz. La ciudad del colonizado es una ciudad agachada, una ciudad de rodillas, una ciudad revolcada en el fango. Franz Fanon, Los condenados de la tierra».",
+      "id_lote": "FP03-R065",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Álvarez abre su crónica con la «ciudad del colonizado» de Fanon, la ciudad agachada y hambrienta, y la traslada a los barrios populares de Santo Domingo.",
+      "limite": "Funciona como epígrafe: da el tono del capítulo, pero el libro no se discute.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "bonilla",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Yarimar Bonilla, Non-Sovereign Futures, 2015 (PDF, hoja 194 (p. 175)): «—Frantz Fanon, The Wretched of the Earth».",
+      "id_lote": "FP03-R066",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Bonilla abre la coda de Non-Sovereign Futures con Fanon y su pregunta por Europa, antes de volver a Guadalupe.",
+      "limite": "Funciona como epígrafe: da el tono del capítulo, pero el libro no se discute.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "martinezsanmiguel",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Yolanda Martínez-San Miguel, Coloniality of Diasporas: Rethinking Intra-Colonial Migrations in a Pan Caribbean Context, 2014 (PDF, hoja 114 (p. 103)): «L’an V de la révolution algérienne (1959) and Les damnés de la terre (1961) are two important texts he produced during the French-Algerian war (1954–1962).».",
+      "id_lote": "FP03-R067",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Martínez-San Miguel presenta Los condenados como uno de los textos que Fanon escribió durante la guerra de Argelia.",
+      "limite": "Mención de paso: el libro aparece como referencia, no como objeto de discusión.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "vanderpijl_equaliberty",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Yvon van der Pijl y Francio Guadeloupe (eds.), Equaliberty in the Dutch Caribbean: Ways of Being Non/Sovereign, 2022 (EPUB, hoja 9): «3 Overwhelmingly, however, most of the bourgeoisie who emerged from what Fanon ([1961] 2004) termed “the wretched of the earth” are in the business of seeking more inclusion within the descriptive statement of Man.».",
+      "id_lote": "FP03-R068",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Van der Pijl usa la fórmula de Fanon para describir a la burguesía curazoleña que busca inclusión en la definición de «Hombre».",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "quinterosalsa",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Ángel G. Quintero Rivera, ¡Salsa, sabor y control! Sociología de la música “tropical”, 1998 (PDF, hoja 161 (p. 159)): «No es fortuito que fuera desde la metrópoli, Francia en este caso, pero combinando en sus análisis la lucha anticolonial con los procesos de la subjetividad entre los migrantes de este “nuevo” cuño, que un psiquiatra antillano, Frantz Fanón, intentaría articular teóricamente la voz de “los condenados de la tierra”.».",
+      "id_lote": "FP03-R069",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Quintero Rivera ve en Fanon al psiquiatra antillano que intentó articular la voz de «los condenados de la tierra» desde la metrópoli.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "belisodelirium",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Aisha M. Beliso-De Jesús, Excited Delirium: Race, Police Violence, and the Invention of a Disease, 2024 (PDF, hoja 277 (p. 264)): «Fanon, Wretched of the Earth, 41.».",
+      "id_lote": "FP03-R070",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Aisha M. Beliso-De Jesús cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "aftershocks",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Bonilla & LeBrón (eds.), Aftershocks of Disaster (huracán María), 2019 (PDF, hoja 359): «Frantz Fanon, The Wretched of the Earth, trans.».",
+      "id_lote": "FP03-R071",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Bonilla & LeBrón cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "robinsonmarxismo",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Cedric J. Robinson, Marxismo negro: la formación de la tradición radical negra, 1983 (PDF, hoja 304 (p. 303)): «8 Frantz Fanon, The Wretched of the Earth, Nueva York, Grove, 1963 [ed. cast.: Los condenados de la Tierra, Tafalla, Txalaparta, 1999].».",
+      "id_lote": "FP03-R072",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Cedric J. Robinson cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "millsracialcontract",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Charles W. Mills, The Racial Contract, 1997 (EPUB, hoja 11): «Jean-Paul Sartre, Preface to Frantz Fanon, The Wretched of the Earth , trans.».",
+      "id_lote": "FP03-R073",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Charles W. Mills cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "deere",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Don Thomas Deere, The Invention of Order: On the Coloniality of Space, 2025 (PDF, hoja 134 (p. 117)): «See Fanon, Wretched of the Earth, 113.».",
+      "id_lote": "FP03-R074",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Don Thomas Deere cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "jonesracialdiscourses",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Donna V. Jones, The Racial Discourses of Life Philosophy: Négritude, Vitalism, and Modernity, 2010 (PDF, hoja 215 (p. 207)): «Frantz Fanon, The Wretched of the Earth (New York: Grove Press, 1965).».",
+      "id_lote": "FP03-R075",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Donna V. Jones cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "ulysseWhyHaiti",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Gina Athena Ulysse, Why Haiti Needs New Narratives: A Post-Quake Chronicle, 2015 (PDF, hoja 437 (p. 400)): «23 C’est le titre de l’introduction de Jean-Paul Sartre aux Damnés de la Terre de Frantz Fanon (1961), qui fut réitéré dans « Nervous Conditions: The Stakes in Interdisciplinary Research” Improvising Theory: Process and Temporality, » dans Ethnographic Fieldwork, un livre de Lisa Malkki et Allaine Cerwonka (2007).».",
+      "id_lote": "FP03-R076",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Gina Athena Ulysse cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "mezilasbetween",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Glodel Mezilas (ed.), Between Two Worlds: Jean Price-Mars, Haiti, and Africa, 2018 (PDF, hoja 150 (p. 130)): «Frantz Fanon, The Wretched of the Earth (New York: Grove Press, 1963), trans.».",
+      "id_lote": "FP03-R077",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Glodel Mezilas cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "scottlewisscammers",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Jovan Scott Lewis, Scammer's Yard: The Crime of Black Repair in Jamaica, 2020 (PDF, hoja 209 (p. 200)): «Fanon, Wretched of the Earth, 15.».",
+      "id_lote": "FP03-R078",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Jovan Scott Lewis cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "kempadoo",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Kamala Kempadoo, Sexing the Caribbean: Gender, Race and Sexual Labor, 2004 (PDF, hoja 242 (p. 231)): «Frantz Fanon, The Wretched of the Earth (New York: Grove Press, 1963), 154.».",
+      "id_lote": "FP03-R079",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Kamala Kempadoo cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "mckittrickwynter",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Katherine McKittrick (ed.), Sylvia Wynter: On Being Human as Praxis, 2015 (PDF, hoja 93 (p. 78)): «Bourgeois ideology, however, which is the proclamation of an essential quality between men, manages to appear logical in its own eyes by inviting the sub-men to become human, and to take as their prototype Western humanity as incarnated in the Western bourgeoisie.” Fanon, The Wretched of the Earth, (trans.».",
+      "id_lote": "FP03-R080",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Katherine McKittrick cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "gordonfear",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Lewis R. Gordon, Fear of Black Consciousness, 2022 (PDF, hoja 254): «Frantz Fanon, Les damnés de la terre [The damned of the earth] (Paris: Éditions Gallimard, 1991 [1961]), 217; and Benjamin R.».",
+      "id_lote": "FP03-R081",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Lewis R. Gordon cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "graydemeaned",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Obika Gray, Demeaned but Empowered: The Social Power of the Urban Poor in Jamaica, 2004 (PDF, hoja 382 (p. 369)): «Frantz Fanon, The Wretched of the Earth (New York: Grove Press, 1966).».",
+      "id_lote": "FP03-R082",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Obika Gray cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "henrycaliban",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Paget Henry, Caliban's Reason: Introducing Afro-Caribbean Philosophy, 2000 (PDF, hoja 303 (p. 288)): «Frantz Fanon, The Wretched of the Earth (Baltimore: Penguin Books, 1973), 32.».",
+      "id_lote": "FP03-R083",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Paget Henry cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "burnettwalcott",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Paula Burnett, Derek Walcott: Politics and Poetics, 2000 (PDF, hoja 342 (p. 327)): «Fanon, The Wretched of the Earth, 187, 198.».",
+      "id_lote": "FP03-R084",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Paula Burnett cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "sanmigueltinoel",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Pedro L. San Miguel, Los desvaríos de Ti Noel: ensayos sobre la producción del saber en el Caribe, 2004 (PDF, hoja 80 (p. 78)): «105 Frantz Fanón, Los condenados de la Tierra (2a ed.; México, Fondo de Cultura Económica, 1972); ¡Escucha, blanco! (2a ed.; Barcelona, Editorial Nova Terra, 1970); y Albert Memmi, Retrato del colonizado.».",
+      "id_lote": "FP03-R085",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Pedro L. San Miguel cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "halltriangulo",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Stuart Hall (Kobena Mercer, ed.), El triángulo funesto: raza, etnia, nación, 2017 (PDF, hoja 117 (p. 115)): «por Iria Álvarez Moreno, Paloma Moleón Alonso, Ana Useros Martín, Ediciones Akal, Madrid, 2009]; Frantz Fanon, The Wretched of the Earth, Londres, Penguin, 1967, [ed.».",
+      "id_lote": "FP03-R086",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Stuart Hall cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "hazareesingh",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Sudhir Hazareesingh, Black Spartacus: The Epic Life of Toussaint Louverture, 2020 (EPUB, hoja 51): «Frantz Fanon, The Wretched of the Earth (London: Penguin, 2001), p.».",
+      "id_lote": "FP03-R087",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Sudhir Hazareesingh cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "sharpleynegritude",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. T. Denean Sharpley-Whiting, Negritude Women, 2002 (PDF, hoja 157 (p. 143)): «In his essay \"On National Culture,\" in The Wretched of the Earth, Fanon also challenged these \"men of culture\" to engage with the culture of the day and leveled a subtle critique of Leopold Senghor after the 1959 Black Writers and Artists Conference in Rome in a footnote of that essay.».",
+      "id_lote": "FP03-R088",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "T. Denean Sharpley-Whiting cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "adelekeactivism",
+      "b": "fanoncondenados",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Tunde Adeleke, Africa in Black Liberation Activism: Malcolm X, Stokely Carmichael and Walter Rodney, 2016 (EPUB, hoja 3): «See also Frantz Fanon, Wretched of the Earth .».",
+      "id_lote": "FP03-R089",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Tunde Adeleke cita Los condenados de la tierra en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "kamugishabeyond",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Aaron Kamugisha, Beyond Coloniality: Citizenship and Freedom in the Caribbean Intellectual Tradition, 2019 (PDF, hoja 22 (p. 7)): «Beyond Caribbean Coloniality | 7 White Masks (1952), George Lamming’s The Pleasures of Exile (1960), Elsa Goveia’s, Slave Society in the British Leeward Islands at the End of the Eighteenth Century (1965), George Beckford’s Persistent Poverty (1972), Kamau Brathwaite’s The Development of Creole Society in Jamaica, 1770–1820 (1971), Edouard Glissant’s Caribbean Discourse (1981), the uncollected Caribbean writings of Sylvia Wynter from 1968».",
+      "id_lote": "FP03-R122",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Kamugisha incluye el libro en la tradición crítica caribeña, junto a Piel negra, Goveia, Beckford y Brathwaite.",
+      "limite": "El título aparece en una enumeración de clásicos; no hay lectura del libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "nixon_resistingparadise",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Angelique V. Nixon, Resisting Paradise: Tourism, Diaspora, and Sexuality in Caribbean Culture, 2015 (EPUB, hoja 3): «1 Their writing on travel and tourism in the Caribbean constitutes a critical contestation of neocolonialism, paralleling in scope and significance the foundational work of Frantz Fanon’s Wretched of the Earth and George Lamming’s Pleasures of Exile .».",
+      "id_lote": "FP03-R123",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Nixon pone el libro, con Los condenados de Fanon, como antecedente de la crítica caribeña del turismo y del neocolonialismo.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "walmsleycam",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Anne Walmsley, The Caribbean Artists Movement, 1966-1972: A Literary and Cultural History, 1992 (PDF, hoja 117 (p. 95)): «For he pursued his initial concept of the conference as a ‘summit’, and his belief in CAM as forming a bridge between Caribbean and British writers and artists: Publishers, because we were not satisfied with how publishers were defining Caribbean literature; the English critics, because reviews had ceased appearing in the British press ever since George Lamming’s The Pleasures of Exile apparently upset certain members of the English establishment.».",
+      "id_lote": "FP03-R124",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Brathwaite, citado por Walmsley, dice que la crítica inglesa dejó de reseñar literatura caribeña tras The Pleasures of Exile.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "bogueslammingreader",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Anthony Bogues (ed.), The George Lamming Reader: The Aesthetics of Decolonisation, 2011 (PDF, hoja 400 (p. 362)): «James, the public intellectual, modifies Lamming’s earlier self-positioning in relation to James in The Pleasures of Exile, where he reads, reproduces, and links his ambitions as a writer to James’s The Black Jacobins in an elabourately argued commitment to a Caribbean-centred, text-based discourse.12 Between the publication of Castle in 1953 and the publication of Season of Adventure in 1960, the public role of the writer and intellectual in Lamming’s corpus does not».",
+      "id_lote": "FP03-R125",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El ensayo muestra cómo Lamming, en The Pleasures of Exile, liga su ambición de escritor a Los jacobinos negros de James.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "creolizingcritical",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Benjamin P. Davis y Kris F. Sealey (eds.), Creolizing Critical Theory: New Voices in Caribbean Philosophy, 2024 (EPUB, hoja 7): «13 Wynter begins by answering the question that she first finds posed by George Lamming about the self-imposed “peculiar pleasures of exile” that London appears to offer West Indian writers 14 and the “significance of their migration from the British Caribbean to the London Metropolis,” a migration that Wynter had already taken herself for a period to study at University College London.».",
+      "id_lote": "FP03-R126",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El capítulo muestra a Wynter respondiendo a la pregunta de Lamming por los «peculiares placeres del exilio» de los escritores antillanos en Londres.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "coopernoises",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Carolyn Cooper, Noises in the Blood: Orality, Gender, and the “Vulgar” Body of Jamaican Popular Culture, 1995 (PDF, hoja 203 (p. 183)): «In The Pleasures of Exile Lamming confirms the cultural significance of the discovery of West Indianness in Britain, and the later need he felt to extend the borders of affiliation to the wider, multi-lingual Caribbean: the Caricom sensibility.».",
+      "id_lote": "FP03-R127",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Cooper lee en el libro el descubrimiento de lo antillano en Gran Bretaña y su extensión al Caribe multilingüe.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "forsdickhogsbjergreader",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Charles Forsdick y Christian Høgsbjerg (eds.), The Black Jacobins Reader, 2017 (PDF, hoja 51 (p. 26)): «In an important reflective essay in The Pleasures of Exile, Lamming declared The Black Jacobins “a West Indian classic .».",
+      "id_lote": "FP03-R128",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El capítulo cita el ensayo de The Pleasures of Exile en que Lamming llama a Los jacobinos negros «un clásico antillano».",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "headleyafrocaribbean",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Clevis Headley, Afro-Caribbean Philosophy, 2011 (PDF, hoja 20): «Afro-Caribbean Philosophy representative figure who, having learned the master's language, pioneers “into regions Caesar never knew.” The Caribbean political novelist George Lamming, in Pleasures of Exile, … uses Caliban as representative of an anticolonial figure who contains “the seeds of revolt.” (Bogues 2003, 15) Lastly, Glissant describes Brathwaite's use of the metaphor of the submarine as indicative of the complex interplay of cultures in the Caribbean.».",
+      "id_lote": "FP03-R129",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Headley, siguiendo a Bogues, recuerda que Lamming hace de Calibán una figura anticolonial que lleva «las semillas de la revuelta».",
+      "limite": "Lectura de segunda mano: Fanon llega a través de otro autor.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "exceptviolence",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Deborah A. Thomas, Exceptional Violence: Embodied Citizenship in Transnational Jamaica, 2011 (PDF, hoja 107 (p. 107)): «Although James was writing in the late 1930s, George Lamming repeats this passage, among many others, in his treatment of history in Pleasures of Exile».",
+      "id_lote": "FP03-R130",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Thomas señala que Lamming retoma en el libro un pasaje de Los jacobinos negros sobre la historia.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "barriteauconfronting",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Eudine Barriteau (ed.), Confronting Power, Theorizing Gender: Interdisciplinary Perspectives in the Caribbean, 2003 (PDF, hoja 239 (p. 226)): «In teasing out th e links between these forms of feminist literar y theorizing an d Lamming' s practic e i n Castle and Th e Pleasures of Exile, I have pointed t o such a possibility for alliances.».",
+      "id_lote": "FP03-R131",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "El capítulo pone en diálogo la teoría literaria feminista con En el castillo y The Pleasures of Exile, y busca alianzas posibles.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "oostindieethnicity",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Gert Oostindie (ed.), Ethnicity in the Caribbean: Essays in Honor of Harry Hoetink, 1996 (PDF, hoja 235 (p. 218)): «The failure of Suriname's independence project; the painful trade-off between less autonomy and continued metropolitan assistance imposed on the Netherlands Antilles and Aruba; the irreversible trend of settlement in the metropolis, in spite of - to cite George Lamming (1984) - the lesser 'Pleasures of Exile': these sobering facts have frustrated once-formulated aims of nationalism, and undermined the project of nation-building.».",
+      "id_lote": "FP03-R132",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Oostindie cita, con ironía, los «placeres del exilio» de Lamming para hablar del asentamiento definitivo de los antillanos neerlandeses en la metrópoli.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "gloverregarded",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Kaiama L. Glover, A Regarded Self: Caribbean Womanhood and the Ethics of Disorderly Being, 2021 (PDF, hoja 253 (p. 241)): «Césaire, Lamming, and Retamar are the authors of the 1969 play A Tempest, the 1960 essay The Pleasures of Exile and its novelistic reversioning Water with Berries (1971), and the 1971 essay “Caliban: Notes toward a Discussion of Culture in Our America” (see Retamar 1989), respectively.».",
+      "id_lote": "FP03-R133",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Glover pone el libro junto a Una tempestad de Césaire y el «Calibán» de Fernández Retamar.",
+      "limite": "Mención de constelación, sin lectura del libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "quinnblackpower",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Kate Quinn (ed.), Black Power in the Caribbean, 2014 (PDF, hoja 139 (p. 132)): «See, among other interventions, the essays of The Pleasures of Exile; his description of the dangerous alienation between the political classes and the energies of the “Forest Reserve” in Season of Adventure; and his contrasting of the despotisms of European conquistadores and postcolonial political caciques in Natives of My Person.».",
+      "id_lote": "FP03-R134",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Quinn remite a los ensayos del libro como intervención de Lamming sobre la distancia entre clase política y pueblo.",
+      "limite": "Mención de paso: el libro aparece como referencia, no como objeto de discusión.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "shellerconsuming",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Mimi Sheller, Consuming the Caribbean: From Arawaks to Zombies, 2003 (EPUB, hoja 14): «As in Samuel Selvon’s The Lonely Londoners (1956) and George Lamming’s The Pleasures of Exile (1960), the moment of arrival in England becomes a significant act of decolonisation both through the embrace of Creole language as the powerful transformation of English and through the Caribbean infiltration of England.».",
+      "id_lote": "FP03-R135",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Sheller lee la llegada a Inglaterra en Lamming y Selvon como un acto de descolonización.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "taylornarrative",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Patrick Taylor, The Narrative of Liberation: Perspectives on Afro-Caribbean Literature, Popular Culture, and Politics, 1989 (PDF, hoja 205 (p. 183)): «George Lamming, The Pleasures of Exile G eorge Lamming published In the Castle of My Skin in 1953, in London.The year before, Fanon’s Peau noire, masques blancs had appeared in Paris.».",
+      "id_lote": "FP03-R136",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Taylor dedica un apartado del capítulo 6 al libro de Lamming.",
+      "limite": "El pasaje es el título del apartado; la lectura sigue en las páginas siguientes.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "burnettwalcott",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Paula Burnett, Derek Walcott: Politics and Poetics, 2000 (PDF, hoja 21 (p. 6)): «George Lamming in 1960 theorized his extended creative engagement, as novelist, with Shakespeare’s play in his collection of essays, The Pleasures of Exile, which both claims and renames the Calibanic experience.».",
+      "id_lote": "FP03-R137",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Burnett recuerda que Lamming teorizó en The Pleasures of Exile su trabajo con La tempestad y renombró la experiencia de Calibán.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "hillmandagostinocaribbean",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": true,
+        "clase": "desestabilización de una categoría",
+        "argumento": "Las autoras muestran que «los placeres del exilio» fueron un privilegio masculino y que la escritura de mujeres desplaza la dinámica exilio-retorno."
+      },
+      "fuente": "Verificada en el cuerpo del texto. Richard S. Hillman y Thomas J. D’Agostino (eds.), Understanding the Contemporary Caribbean, 2009 (PDF, hoja 376 (p. 362)): «Women have not always enjoyed access to the material resources—such as academic scholarships—that allowed earlier generations of men to leave the region and experience what George Lamming called “the pleasures of exile.” This is not to say that women have not traveled or that they have not contributed to the literature of exile and diasporic Caribbean living.».",
+      "id_lote": "FP03-R138",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Las autoras señalan que las escritoras no tuvieron acceso a los recursos que permitieron a los hombres vivir «los placeres del exilio», y cuestionan la dinámica exilio-retorno.",
+      "limite": "Fricción de género: la categoría de Lamming sirve para nombrar una exclusión.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "torressaillanthistory",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en el cuerpo del texto. Silvio Torres-Saillant, An Intellectual History of the Caribbean, 2006 (PDF, hoja 176 (p. 161)): «Through the inclusion of several Caribbean texts, among them three selections from the writings of Brathwaite and one, placed at the very start, from Lamming’s Pleasures of Exile, in their 86-chapter anthology The PostColonial Studies Reader (1995) Ashcroft, Griffiths, and Tiffin would seem to acknowledge that Antillean intellects have indeed had a meaningful say regarding the structure of the world that colonialism created.».",
+      "id_lote": "FP03-R139",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Torres-Saillant destaca que The Post-Colonial Studies Reader abre con un texto de The Pleasures of Exile.",
+      "limite": "El pasaje pone una idea del libro al servicio de un argumento propio; no es una lectura de conjunto.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "meekscritical",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Brian Meeks, Critical Interventions in Caribbean Politics and Theory, 2014 (PDF, hoja 254 (p. 241)): «The Pleasures of Exile.».",
+      "id_lote": "FP03-R140",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Brian Meeks cita The Pleasures of Exile en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "deloughrey",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Elizabeth M. DeLoughrey, Allegories of the Anthropocene, 2019 (PDF, hoja 222 (p. 211)): «George Lamming, The Pleasures of Exile (Ann Arbor: University of Michigan Press, 1992), 46.».",
+      "id_lote": "FP03-R141",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Elizabeth M. DeLoughrey cita The Pleasures of Exile en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "antologiacaribe",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Félix Valdés García (coord.), Antología del pensamiento crítico caribeño contemporáneo [West Indies, Antillas Francesas y Antillas Holandesas], 2017 (PDF, hoja 260 (p. 259)): «28 Los informes coloniales clásicos de esto son Peau noire, masques blancs (París, 1952) y The pleasures of exile (Londres, 1960), de Frantz Fanon y George Lamming, respectivamente.».",
+      "id_lote": "FP03-R142",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Félix Valdés García cita The Pleasures of Exile en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "strachanparadise",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Ian Gregory Strachan, Paradise and Plantation: Tourism and Culture in the Anglophone Caribbean, 2002 (PDF, hoja 287 (p. 273)): «Vaughan, “Caliban in the ‘Third World’”; Lamming, Pleasures of Exile; Césaire, Une Tempéte; Fernandez Retamar, Caliban and Other Essays.».",
+      "id_lote": "FP03-R143",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Ian Gregory Strachan cita The Pleasures of Exile en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "brownetropic",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Kevin Adonis Browne, Tropic Tendencies: Rhetoric, Popular Culture, and the Anglophone Caribbean, 2013 (PDF, hoja 200 (p. 181)): «Lamming, Pleasures of Exile, 38–39.».",
+      "id_lote": "FP03-R144",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Kevin Adonis Browne cita The Pleasures of Exile en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "jamespadmore",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Leslie James, George Padmore and Decolonization from Below: Pan-Africanism, the Cold War, and the End of Empire, 2015 (PDF, hoja 218 (p. 207)): «George Lamming, Pleasures of Exile (Ann Arbor, MI: University of Michigan Press, 1992), p 155.».",
+      "id_lote": "FP03-R145",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Leslie James cita The Pleasures of Exile en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "dautvastey",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Marlene L. Daut, Baron de Vastey and the Origins of Black Atlantic Humanism, 2017 (PDF, hoja 184 (p. 149)): «The best example of a writer laying blame at the feet of Dessalines comes from Langston Hughes’s The Emperor of Haiti, a play ordinarily 13 Among Lamming’s most well-known works are a novel entitled, In the Castle of My Skin (1953), and a collection of essays called, The Pleasures of Exile (1960).».",
+      "id_lote": "FP03-R146",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Marlene L. Daut cita The Pleasures of Exile en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "roberts",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Neil Roberts, Freedom as Marronage, 2015 (PDF, hoja 201 (p. 186)): «George lamming, The Pleasures of Exile, 1991, 118– 50.».",
+      "id_lote": "FP03-R147",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Neil Roberts cita The Pleasures of Exile en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "henrycaliban",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Paget Henry, Caliban's Reason: Introducing Afro-Caribbean Philosophy, 2000 (PDF, hoja 298 (p. 283)): «George Lamming, The Pleasures of Exile (London: Allison and Busby, 1984), 13.».",
+      "id_lote": "FP03-R148",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Paget Henry cita The Pleasures of Exile en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "mintzarea",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Sidney W. Mintz, El Caribe como área sociocultural, 1966 (PDF, hoja 28 (p. 88)): «Las colonias caribeñas no eran posesiones imperiales europeas erigidas sobre masivas bases autóctonas en áreas de grandes civilizaciones letradas en decadencia, como ocurrió en 29 George Lamming, The Pleasures of Exile.».",
+      "id_lote": "FP03-R149",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Sidney W. Mintz cita The Pleasures of Exile en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
+        "fecha": "2026-12-06"
+      }
+    },
+    {
+      "a": "romayaltea",
+      "b": "lammingpleasures",
+      "tipo": "resonancia",
+      "estado": "corroborada",
+      "friccion": {
+        "hay": false
+      },
+      "fuente": "Verificada en las notas. Zuleica Romay Guerra, Elogio de la altea o las paradojas de la racialidad, 2014 (PDF, hoja 77 (p. 81)): «2 George Lamming: Los placeres del exilio, La Habana, Fondo Editorial, Casa de las Américas, 2007, p.».",
+      "id_lote": "FP03-R150",
+      "lote_incorporacion": "FP03-2026-12-06",
+      "apoyo": "documentada",
+      "aspecto": "Zuleica Romay Guerra cita The Pleasures of Exile en una nota.",
+      "limite": "La cita está en nota: apoya un punto del argumento sin discutir el libro.",
+      "revision_interna": {
+        "responsable": "Dirección académica de Pensamiento Caribe (dictamen de las fichas pendientes FP03, propuesta asistida)",
         "fecha": "2026-12-06"
       }
     }
