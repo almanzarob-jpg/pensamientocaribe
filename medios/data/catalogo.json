@@ -40,7 +40,14 @@
       "Homi Bhabha"
     ],
     "nota_academica": "Pone en imagen la escisión fanoniana del esquema corporal: la negrura no como identidad sino como régimen de sensibilidad producido por la mirada blanca. Interlocutor directo para el Calibán despojado y para la fractura del cuerpo negro bajo la blanquitud.",
-    "relevancia": "alta"
+    "relevancia": "alta",
+    "nota_dato": "52′ es la versión que distribuye California Newsreel; la versión original de 1996 dura 70′ (British Council).",
+    "circulo": "orillas",
+    "orilla": "martinica",
+    "puentes_atlas": [
+      "fanon",
+      "fanoncondenados"
+    ]
   },
   {
     "id": "cpc-002",
@@ -50,7 +57,10 @@
       "Göran Hugo Olsson"
     ],
     "pais": [
-      "Suecia"
+      "Suecia",
+      "Finlandia",
+      "Dinamarca",
+      "Estados Unidos"
     ],
     "anio": 2014,
     "duracion_min": 89,
@@ -80,7 +90,13 @@
       "Fanon"
     ],
     "nota_academica": "Montaje de archivo sobre 'Los condenados de la tierra'; la violencia colonial como estructura y la descolonización como proceso encarnado. Sirve para tensionar la porosidad del despojo con la cuestión de la agencia y la ruptura.",
-    "relevancia": "alta"
+    "relevancia": "alta",
+    "nota_dato": "Año, duración o país corregidos tras la verificación de diciembre de 2026.",
+    "circulo": "contracampo",
+    "orilla": "África colonial",
+    "puentes_atlas": [
+      "fanoncondenados"
+    ]
   },
   {
     "id": "cpc-003",
@@ -122,7 +138,13 @@
       "Glissant"
     ],
     "nota_academica": "Retrato-collage de Hall como pensador de la diáspora caribeña y de la identidad como posición, no esencia. Archivo audiovisual de una vida negra que teoriza su propio desplazamiento: identidad como ruta y no como raíz.",
-    "relevancia": "alta"
+    "relevancia": "alta",
+    "circulo": "diaspora",
+    "orilla": "Londres",
+    "puentes_atlas": [
+      "hallidentidaddiaspora",
+      "hallsingarantias"
+    ]
   },
   {
     "id": "cpc-004",
@@ -136,7 +158,7 @@
       "Reino Unido"
     ],
     "anio": 1986,
-    "duracion_min": 59,
+    "duracion_min": 61,
     "genero": [
       "cine_ensayo",
       "documental"
@@ -165,7 +187,13 @@
       "Stuart Hall"
     ],
     "nota_academica": "Ensayo sobre las revueltas de 1985 y la memoria migrante caribeña en Gran Bretaña. Trabaja el archivo estatal contra sí mismo: materia para pensar la blanquitud monumental como dispositivo que administra qué cuerpos aparecen y cómo.",
-    "relevancia": "alta"
+    "relevancia": "alta",
+    "nota_dato": "Año, duración o país corregidos tras la verificación de diciembre de 2026.",
+    "circulo": "diaspora",
+    "orilla": "Birmingham",
+    "puentes_atlas": [
+      "halltriangulo"
+    ]
   },
   {
     "id": "cpc-005",
@@ -205,7 +233,13 @@
       "Glissant"
     ],
     "nota_academica": "Conversación fílmica con Glissant sobre la Relación, la opacidad y el archipiélago como forma de pensar. Fuente primaria para la poética de la Relación y para la orilla como categoría: interlocutor axial del segundo volumen.",
-    "relevancia": "alta"
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "martinica",
+    "puentes_atlas": [
+      "glissant",
+      "glissantdiscours"
+    ]
   },
   {
     "id": "cpc-006",
@@ -218,7 +252,7 @@
       "Cuba"
     ],
     "anio": 1974,
-    "duracion_min": 78,
+    "duracion_min": 79,
     "genero": [
       "cine_narrativo",
       "documental"
@@ -245,7 +279,10 @@
     ],
     "interlocutores": [],
     "nota_academica": "Único largometraje de la cineasta afrocubana; híbrido de ficción y documental sobre marginalidad, machismo y raza en la Cuba revolucionaria. Archivo de vidas negras que examina la promesa y los límites de la emancipación desde el barrio.",
-    "relevancia": "alta"
+    "relevancia": "alta",
+    "nota_dato": "Rodaje terminado en 1974; se estrenó en 1977, tras la muerte de Sara Gómez.",
+    "circulo": "orillas",
+    "orilla": "cuba"
   },
   {
     "id": "cpc-007",
@@ -258,7 +295,7 @@
       "Cuba"
     ],
     "anio": 1965,
-    "duracion_min": 6,
+    "duracion_min": 5,
     "genero": [
       "cortometraje",
       "archivo"
@@ -282,7 +319,10 @@
     ],
     "interlocutores": [],
     "nota_academica": "Cinepanfleto de montaje sobre la violencia racial en Estados Unidos, musicalizado con Lena Horne. Seis minutos que condensan la solidaridad tricontinental con la lucha negra: negrura como grito y como denuncia.",
-    "relevancia": "media"
+    "relevancia": "media",
+    "nota_dato": "Año, duración o país corregidos tras la verificación de diciembre de 2026.",
+    "circulo": "contracampo",
+    "orilla": "Estados Unidos"
   },
   {
     "id": "cpc-008",
@@ -295,7 +335,7 @@
       "Cuba"
     ],
     "anio": 1969,
-    "duracion_min": 25,
+    "duracion_min": 23,
     "genero": [
       "cortometraje",
       "archivo"
@@ -319,7 +359,10 @@
     ],
     "interlocutores": [],
     "nota_academica": "Elegía a Ho Chi Minh y al anticolonialismo tricontinental. Referencial para el imaginario descolonial caribeño del período y su gramática visual de montaje.",
-    "relevancia": "referencial"
+    "relevancia": "referencial",
+    "nota_dato": "Año, duración o país corregidos tras la verificación de diciembre de 2026.",
+    "circulo": "contracampo",
+    "orilla": "Vietnam"
   },
   {
     "id": "cpc-009",
@@ -329,8 +372,7 @@
       "Euzhan Palcy"
     ],
     "pais": [
-      "Francia",
-      "Martinica"
+      "Francia"
     ],
     "anio": 1983,
     "duracion_min": 103,
@@ -364,7 +406,10 @@
       "Fanon"
     ],
     "nota_academica": "Adaptación de Zobel: la plantación martiniquesa como archivo material del despojo y la infancia negra como umbral de conciencia. La plantación no como pasado sino como estructura persistente; materia para la orilla y la porosidad del despojo.",
-    "relevancia": "alta"
+    "relevancia": "alta",
+    "nota_dato": "País de producción: Francia. Martinica es la orilla filmada, no el país productor.",
+    "circulo": "orillas",
+    "orilla": "martinica"
   },
   {
     "id": "cpc-010",
@@ -378,7 +423,7 @@
       "Argelia"
     ],
     "anio": 1966,
-    "duracion_min": 121,
+    "duracion_min": 120,
     "genero": [
       "cine_narrativo",
       "archivo"
@@ -405,7 +450,10 @@
       "Fanon"
     ],
     "nota_academica": "Reconstrucción de la insurgencia anticolonial argelina; contrapunto visual de 'Los condenados de la tierra'. Referencial para la dialéctica colonial de la violencia y para situar el Caribe en la constelación tricontinental.",
-    "relevancia": "referencial"
+    "relevancia": "referencial",
+    "nota_dato": "Circulan dos versiones: 120′ (estreno en salas) y 136′ (original).",
+    "circulo": "contracampo",
+    "orilla": "Argelia"
   },
   {
     "id": "cpc-011",
@@ -445,8 +493,10 @@
       "porosidad_del_despojo"
     ],
     "interlocutores": [],
-    "nota_academica": "Etnografía militante sobre las familias chircaleras y la explotación del trabajo del barro en la periferia bogotana; método participativo pionero. Referencia metodológica para tu propia práctica etnográfica y (de forma casi literal) para la figura de Juan Albañil: el que amasa el barro y sostiene lo que no habita.",
-    "relevancia": "alta"
+    "nota_academica": "Etnografía militante sobre las familias chircaleras y la explotación del trabajo del barro en la periferia bogotana; método participativo pionero. Referencia metodológica para la etnografía del grupo y, casi literalmente, para la figura de Juan Albañil: el que amasa el barro y sostiene lo que no habita.",
+    "relevancia": "alta",
+    "circulo": "contracampo",
+    "orilla": "Bogotá"
   },
   {
     "id": "cpc-012",
@@ -460,7 +510,7 @@
       "Colombia"
     ],
     "anio": 1981,
-    "duracion_min": 95,
+    "duracion_min": 90,
     "genero": [
       "etnografia_visual",
       "documental"
@@ -487,7 +537,10 @@
     ],
     "interlocutores": [],
     "nota_academica": "Documental sobre la resistencia indígena y campesina y la memoria del despojo territorial en Colombia. Cartografía audiovisual de la lucha por la tierra; interlocutor para la memoria colectiva y para la orilla como geografía en disputa.",
-    "relevancia": "media"
+    "relevancia": "media",
+    "nota_dato": "Las filmografías dan 90′; la ficha de la Berlinale 2019 (copia restaurada) da 108′.",
+    "circulo": "contracampo",
+    "orilla": "Cauca"
   },
   {
     "id": "cpc-013",
@@ -500,7 +553,7 @@
       "Estados Unidos",
       "Haití"
     ],
-    "anio": 1985,
+    "anio": 1981,
     "duracion_min": 52,
     "genero": [
       "etnografia_visual",
@@ -527,7 +580,13 @@
     ],
     "interlocutores": [],
     "nota_academica": "Registro etnográfico del vodú haitiano (filmado 1947–1954, montado póstumamente); el cuerpo poseído como archivo de la cosmología afroatlántica. Fuente para la negrura como régimen de sensibilidad, y a la vez objeto de crítica de la mirada etnográfica blanca.",
-    "relevancia": "media"
+    "relevancia": "media",
+    "nota_dato": "Filmado por Maya Deren entre 1947 y 1954; Teiji Ito y Cherel Winett Ito completaron el montaje en 1981. Algunas ediciones lo fechan en 1985.",
+    "circulo": "orillas",
+    "orilla": "haiti",
+    "puentes_atlas": [
+      "pricemars"
+    ]
   },
   {
     "id": "cpc-014",
@@ -539,10 +598,12 @@
     "pais": [
       "Estados Unidos",
       "Ghana",
-      "Burkina Faso"
+      "Burkina Faso",
+      "Alemania",
+      "Reino Unido"
     ],
     "anio": 1993,
-    "duracion_min": 125,
+    "duracion_min": 124,
     "genero": [
       "cine_narrativo"
     ],
@@ -569,7 +630,10 @@
     ],
     "interlocutores": [],
     "nota_academica": "Viaje de retorno a la plantación esclavista: el pasado no como memoria sino como presencia que reclama el cuerpo. 'Sankofa' (volver por lo dejado atrás) como figura de la memoria negra y de la temporalidad del despojo.",
-    "relevancia": "alta"
+    "relevancia": "alta",
+    "nota_dato": "Año, duración o país corregidos tras la verificación de diciembre de 2026.",
+    "circulo": "diaspora",
+    "orilla": "Ghana · plantación"
   },
   {
     "id": "cpc-015",
@@ -579,7 +643,8 @@
       "Göran Hugo Olsson"
     ],
     "pais": [
-      "Suecia"
+      "Suecia",
+      "Estados Unidos"
     ],
     "anio": 2011,
     "duracion_min": 100,
@@ -610,8 +675,11 @@
       "Angela Davis",
       "Stokely Carmichael"
     ],
-    "nota_academica": "Archivo sueco redescubierto del movimiento Black Power narrado por sus voces. Archivo de vidas negras en su momento insurgente; útil para historizar el pensamiento radical negro que dialoga con tu marco.",
-    "relevancia": "media"
+    "nota_academica": "Archivo sueco redescubierto del movimiento Black Power, narrado por sus propias voces. Archivo de vidas negras en su momento insurgente; sirve para historizar el pensamiento radical negro con el que dialoga el marco del grupo, y para recordar que Stokely Carmichael nació en Trinidad.",
+    "relevancia": "media",
+    "nota_dato": "Año, duración o país corregidos tras la verificación de diciembre de 2026.",
+    "circulo": "contracampo",
+    "orilla": "Estados Unidos"
   },
   {
     "id": "cpc-016",
@@ -623,10 +691,11 @@
     "pais": [
       "Estados Unidos",
       "Francia",
-      "Haití"
+      "Bélgica",
+      "Suiza"
     ],
     "anio": 2016,
-    "duracion_min": 93,
+    "duracion_min": 95,
     "genero": [
       "cine_ensayo",
       "documental"
@@ -655,7 +724,10 @@
       "James Baldwin"
     ],
     "nota_academica": "Ensayo fílmico sobre el manuscrito inconcluso de Baldwin: la mirada blanca y el lugar del negro en el imaginario nacional. La blanquitud como estructura de la visión, dirigida por un cineasta haitiano: negrura y blanquitud monumental en clave diaspórica.",
-    "relevancia": "alta"
+    "relevancia": "alta",
+    "nota_dato": "Haití no es país de producción: lo haitiano es la biografía de Raoul Peck.",
+    "circulo": "contracampo",
+    "orilla": "Estados Unidos"
   },
   {
     "id": "cpc-017",
@@ -667,6 +739,7 @@
     "pais": [
       "Francia",
       "Bélgica",
+      "Alemania",
       "Haití"
     ],
     "anio": 2000,
@@ -695,7 +768,10 @@
     ],
     "interlocutores": [],
     "nota_academica": "Reconstrucción del ascenso y asesinato de Patrice Lumumba y la descolonización del Congo. Referencial para la violencia de la blanquitud monumental (estatal, colonial) y su gestión de las vidas negras que amenazan el orden.",
-    "relevancia": "referencial"
+    "relevancia": "referencial",
+    "nota_dato": "Año, duración o país corregidos tras la verificación de diciembre de 2026.",
+    "circulo": "contracampo",
+    "orilla": "Congo"
   },
   {
     "id": "cpc-018",
@@ -737,7 +813,9 @@
     ],
     "interlocutores": [],
     "nota_academica": "Un joven afrocolombiano desplazado del Pacífico sobrevive en Bogotá: la ciudad como dispositivo de blanquitud y el cuerpo negro como extranjero interno. Cine colombiano contemporáneo directamente conectado con vidas negras, desplazamiento y porosidad del despojo.",
-    "relevancia": "alta"
+    "relevancia": "alta",
+    "circulo": "contracampo",
+    "orilla": "Bogotá"
   },
   {
     "id": "cpc-019",
@@ -785,7 +863,13 @@
       "Benkos Biohó"
     ],
     "nota_academica": "Dos jóvenes de San Basilio de Palenque viajan a Senegal tras las huellas de Benkos Biohó; el África imaginada choca con el África real (deportación, olvido de la esclavitud americana). Pone en acto la distinción glissantiana entre Raíz y Relación: el Caribe no se explica por el regreso al origen sino por lo que hizo con el despojo. El Lumbalú y la tri-alma palenquera como archivo vivo de la negrura.",
-    "relevancia": "alta"
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "palenque",
+    "puentes_atlas": [
+      "escalante",
+      "friedemannlengua"
+    ]
   },
   {
     "id": "cpc-020",
@@ -797,8 +881,8 @@
     "pais": [
       "Colombia"
     ],
-    "anio": 2016,
-    "duracion_min": 90,
+    "anio": 2017,
+    "duracion_min": 87,
     "genero": [
       "cine_narrativo"
     ],
@@ -827,7 +911,13 @@
     ],
     "interlocutores": [],
     "nota_academica": "Rodada en Providencia con actores raizales no profesionales, en criollo sanandresano: una familia rota se reúne por la desaparición del padre pescador. Introduce el Caribe anglófono-criollo colombiano (el archipiélago raizal, descendiente de africanos, ingleses y piratas), una negrura insular que descentra la ecuación 'Caribe = costa Atlántica'. Vidas negras isleñas y su lengua propia como archivo.",
-    "relevancia": "alta"
+    "relevancia": "alta",
+    "nota_dato": "Año, duración o país corregidos tras la verificación de diciembre de 2026.",
+    "circulo": "orillas",
+    "orilla": "sanandres",
+    "puentes_atlas": [
+      "parsonssanandres"
+    ]
   },
   {
     "id": "cpc-021",
@@ -840,7 +930,7 @@
       "Colombia"
     ],
     "anio": 2013,
-    "duracion_min": 89,
+    "duracion_min": 87,
     "genero": [
       "documental",
       "etnografia_visual"
@@ -868,7 +958,10 @@
     ],
     "interlocutores": [],
     "nota_academica": "El encierro de casi un año de una niña wayúu de La Guajira tras su primera menstruación, filmado con método de observación participante y con la honestidad de mostrar que algunas mujeres lo leen como sometimiento. Trae el Caribe indígena y el cuerpo femenino como territorio de un rito ancestral; recuerda que el Caribe Colombiano no es solo afro: su negrura convive con otras corporalidades y regímenes de sensibilidad.",
-    "relevancia": "media"
+    "relevancia": "media",
+    "nota_dato": "Año, duración o país corregidos tras la verificación de diciembre de 2026.",
+    "circulo": "orillas",
+    "orilla": "guajira"
   },
   {
     "id": "cpc-022",
@@ -914,6 +1007,1723 @@
       "Benkos Biohó"
     ],
     "nota_academica": "La historia de 'Las Alegres Ambulancias' de San Basilio de Palenque (fundado por afros cimarrones en el siglo XVII) y del reencuentro entre la cantadora Graciela Salgado y su hermano, el tamborero Paulino Salgado 'Batata'. Donde Marímbula filma la diáspora que sale a buscar África, esta filma la memoria que permanece y suena en el pueblo: el son palenquero y el Lumbalú como archivo vivo de la negrura, y el cimarronaje no como pasado heroico sino como forma presente de habitar el despojo.",
-    "relevancia": "alta"
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "palenque",
+    "puentes_atlas": [
+      "friedemanncrossmangombe",
+      "friedemannlengua"
+    ]
+  },
+  {
+    "id": "cpc-023",
+    "titulo": "Memorias del subdesarrollo",
+    "titulo_original": "Memorias del subdesarrollo",
+    "director": [
+      "Tomás Gutiérrez Alea"
+    ],
+    "pais": [
+      "Cuba"
+    ],
+    "anio": 1968,
+    "duracion_min": 97,
+    "genero": [
+      "cine_narrativo",
+      "cine_ensayo"
+    ],
+    "idioma_original": "Español",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "blanquitud_monumental",
+      "memoria_colectiva"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Sergio se queda en La Habana cuando su familia parte a Miami y mira la revolución desde el balcón, con el desdén del letrado que se cree más lúcido que su época. Basada en la novela de Edmundo Desnoes. El subdesarrollo aparece aquí como forma de la mirada antes que como cifra económica, y la película no absuelve a su narrador.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "cuba",
+    "puentes_atlas": [
+      "benitez"
+    ]
+  },
+  {
+    "id": "cpc-024",
+    "titulo": "Lucía",
+    "titulo_original": "Lucía",
+    "director": [
+      "Humberto Solás"
+    ],
+    "pais": [
+      "Cuba"
+    ],
+    "anio": 1968,
+    "duracion_min": 160,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Español",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "memoria_colectiva",
+      "porosidad_del_despojo"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Tres mujeres llamadas Lucía en tres momentos de Cuba: la guerra de independencia, los años treinta bajo Machado y los primeros años de la revolución. Cada episodio cambia de estilo, y ese cambio dice que la historia nacional se cuenta distinto según qué cuerpo la padece.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "cuba"
+  },
+  {
+    "id": "cpc-025",
+    "titulo": "Ociel del Toa",
+    "titulo_original": "Ociel del Toa",
+    "director": [
+      "Nicolás Guillén Landrián"
+    ],
+    "pais": [
+      "Cuba"
+    ],
+    "anio": 1965,
+    "duracion_min": 16,
+    "genero": [
+      "documental",
+      "cortometraje"
+    ],
+    "idioma_original": "Español",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "antropologia",
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "materialidad",
+      "vidas_negras"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Un adolescente que estudia y trabaja de balsero en el río Toa, en el oriente cubano. Guillén Landrián filma el trabajo y el sueño con un montaje poético que se aparta de la pedagogía del documental de su tiempo. Primer premio en Valladolid en 1966.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "cuba"
+  },
+  {
+    "id": "cpc-026",
+    "titulo": "Maluala",
+    "titulo_original": "Maluala",
+    "director": [
+      "Sergio Giral"
+    ],
+    "pais": [
+      "Cuba"
+    ],
+    "anio": 1979,
+    "duracion_min": 95,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Español",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "negrura",
+      "memoria_colectiva",
+      "caliban"
+    ],
+    "interlocutores": [],
+    "nota_academica": "En los palenques de las montañas orientales el gobierno colonial ofrece una libertad recortada a cambio de desmantelar las aldeas rebeldes, y la oferta divide a los jefes cimarrones. Cierra la trilogía de Giral sobre la esclavitud, junto a El otro Francisco y Rancheador. El cimarronaje como problema político y no solo como fuga.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "cuba",
+    "puentes_atlas": [
+      "morenofraginals"
+    ]
+  },
+  {
+    "id": "cpc-027",
+    "titulo": "Soy Cuba",
+    "titulo_original": "Soy Cuba",
+    "director": [
+      "Mijaíl Kalatózov"
+    ],
+    "pais": [
+      "Cuba",
+      "Unión Soviética"
+    ],
+    "anio": 1964,
+    "duracion_min": 141,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Español, inglés y ruso",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "blanquitud_monumental",
+      "memoria_colectiva"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Cuatro relatos de la Cuba anterior a 1959 enlazados por una voz que se presenta como la isla misma; guion de Enrique Pineda Barnet y Yevgueni Yevtushenko. La crítica de La Habana la encontró estereotipada y la de Moscú ingenua. Sirve para preguntar quién habla cuando la isla dice yo con cámara extranjera.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "cuba"
+  },
+  {
+    "id": "cpc-028",
+    "titulo": "Haitian Corner",
+    "titulo_original": "Haitian Corner",
+    "director": [
+      "Raoul Peck"
+    ],
+    "pais": [
+      "Alemania Occidental",
+      "Estados Unidos"
+    ],
+    "anio": 1987,
+    "duracion_min": 98,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Criollo haitiano",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "memoria_colectiva",
+      "vidas_negras"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Un poeta haitiano que pasó por la cárcel duvalierista vive exiliado en Nueva York y un día reconoce en la calle a su torturador. Primer largo de Peck. La dictadura sigue operando en el exilio como memoria del cuerpo y como tentación de la venganza.",
+    "relevancia": "alta",
+    "circulo": "diaspora",
+    "orilla": "Nueva York",
+    "puentes_atlas": [
+      "trouillothaitistate"
+    ]
+  },
+  {
+    "id": "cpc-029",
+    "titulo": "El hombre del muelle",
+    "titulo_original": "L'Homme sur les quais",
+    "director": [
+      "Raoul Peck"
+    ],
+    "pais": [
+      "Francia",
+      "Haití",
+      "Alemania",
+      "Canadá"
+    ],
+    "anio": 1993,
+    "duracion_min": 106,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Criollo haitiano y francés",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "memoria_colectiva",
+      "vidas_negras"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Los primeros años del duvalierismo vistos por Sarah, una niña de ocho años, y su familia bajo la amenaza de los tonton macoutes. Compitió en Cannes en 1993. Peck filma el terror de Estado desde la casa, donde la política entra sin pedir permiso.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "haiti",
+    "puentes_atlas": [
+      "trouillothaitistate"
+    ]
+  },
+  {
+    "id": "cpc-030",
+    "titulo": "Asistencia mortal",
+    "titulo_original": "Assistance mortelle",
+    "director": [
+      "Raoul Peck"
+    ],
+    "pais": [
+      "Francia",
+      "Haití",
+      "Estados Unidos",
+      "Bélgica"
+    ],
+    "anio": 2013,
+    "duracion_min": 99,
+    "genero": [
+      "documental"
+    ],
+    "idioma_original": "Por verificar",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "antropologia",
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "porosidad_del_despojo",
+      "blanquitud_monumental"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Dos años de seguimiento a la reconstrucción tras el terremoto de 2010, que mató a unas 250.000 personas, y a la ayuda internacional prometida que no llegó a quienes debía. Presentada en la Berlinale 2013. La caridad global examinada como forma de tutela sobre la primera república negra.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "haiti",
+    "puentes_atlas": [
+      "trouillotsilencing"
+    ]
+  },
+  {
+    "id": "cpc-031",
+    "titulo": "Ayiti mon amour",
+    "titulo_original": "Ayiti mon amour",
+    "director": [
+      "Guetty Felin"
+    ],
+    "pais": [
+      "Haití"
+    ],
+    "anio": 2016,
+    "duracion_min": 88,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Criollo, francés e inglés",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "memoria_colectiva",
+      "vidas_negras"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Cinco años después del terremoto, un adolescente descubre un poder, un viejo pescador busca en el mar la cura de su mujer y un personaje de ficción intenta escapar de su autora. Haití la eligió como su candidata al Óscar. Frente al Haití de la catástrofe que exportan los noticieros, una imaginación que se niega a ser solo víctima.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "haiti"
+  },
+  {
+    "id": "cpc-032",
+    "titulo": "Stateless",
+    "titulo_original": "Stateless",
+    "director": [
+      "Michèle Stephenson"
+    ],
+    "pais": [
+      "Canadá"
+    ],
+    "anio": 2020,
+    "duracion_min": 97,
+    "genero": [
+      "documental"
+    ],
+    "idioma_original": "Español, criollo e inglés",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "antropologia",
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "negrura",
+      "blanquitud_monumental",
+      "porosidad_del_despojo"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Dominicanos de ascendencia haitiana despojados de su ciudadanía por la sentencia del Tribunal Constitucional de 2013. Premio especial del jurado en Hot Docs 2020. La frontera de La Española trazada otra vez, ahora sobre los papeles y sobre la piel.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "dominicana"
+  },
+  {
+    "id": "cpc-033",
+    "titulo": "Carpinteros",
+    "titulo_original": "Carpinteros",
+    "director": [
+      "José María Cabral"
+    ],
+    "pais": [
+      "República Dominicana"
+    ],
+    "anio": 2017,
+    "duracion_min": null,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Por verificar",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "vidas_negras",
+      "materialidad"
+    ],
+    "interlocutores": [],
+    "nota_academica": "En la cárcel de Najayo los presos de los pabellones de hombres y de mujeres se hablan a golpes de mano contra el muro, un código que el recién llegado tiene que aprender. Compitió en Sundance 2017. El encierro produce su propia lengua, como la plantación produjo la suya.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "dominicana"
+  },
+  {
+    "id": "cpc-034",
+    "titulo": "Life and Debt",
+    "titulo_original": "Life and Debt",
+    "director": [
+      "Stephanie Black"
+    ],
+    "pais": [
+      "Estados Unidos"
+    ],
+    "anio": 2001,
+    "duracion_min": 86,
+    "genero": [
+      "documental"
+    ],
+    "idioma_original": "Inglés",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "antropologia",
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "porosidad_del_despojo",
+      "materialidad"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Jamaica bajo los programas de ajuste del FMI y el Banco Mundial, contada desde quienes pagan sus efectos. El texto de apertura es de A Small Place de Jamaica Kincaid. La deuda como continuación de la plantación por medios financieros.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "jamaica",
+    "puentes_atlas": [
+      "kincaidsmallplace"
+    ]
+  },
+  {
+    "id": "cpc-035",
+    "titulo": "Rockers",
+    "titulo_original": "Rockers",
+    "director": [
+      "Theodoros Bafaloukos"
+    ],
+    "pais": [
+      "Jamaica"
+    ],
+    "anio": 1978,
+    "duracion_min": 100,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Inglés y patois jamaiquino",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "vidas_negras",
+      "memoria_colectiva"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Horsemouth, baterista de Kingston, compra a crédito una moto para repartir discos de reggae por la isla y se la roban los matones de un hotelero. Actúan músicos del propio reggae. Una fábula de redistribución hecha desde el sound system y no desde el Estado.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "jamaica",
+    "puentes_atlas": [
+      "coopersoundclash"
+    ]
+  },
+  {
+    "id": "cpc-036",
+    "titulo": "Dancehall Queen",
+    "titulo_original": "Dancehall Queen",
+    "director": [
+      "Don Letts",
+      "Rick Elgood"
+    ],
+    "pais": [
+      "Jamaica"
+    ],
+    "anio": 1997,
+    "duracion_min": 98,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Inglés y patois jamaiquino",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "vidas_negras",
+      "negrura"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Marcia, vendedora ambulante y madre sola, acosada por un hombre rico que pretende a su hija y por un matón, se inventa una bailarina enmascarada y entra a un concurso de dancehall. El cuerpo de la mujer negra pobre como escena de poder y de cálculo, no solo de exhibición.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "jamaica",
+    "puentes_atlas": [
+      "niaahdancehall",
+      "coopersoundclash"
+    ]
+  },
+  {
+    "id": "cpc-037",
+    "titulo": "Pressure",
+    "titulo_original": "Pressure",
+    "director": [
+      "Horace Ové"
+    ],
+    "pais": [
+      "Reino Unido"
+    ],
+    "anio": 1976,
+    "duracion_min": 136,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Inglés",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "negrura",
+      "vidas_negras",
+      "memoria_colectiva"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Tony, hijo de trinitenses nacido en Londres, no encaja en la Inglaterra blanca ni en la tradición de sus padres, mientras su hermano milita en el Black Power. Escrita con Samuel Selvon. Se considera el primer largo de ficción dirigido por un cineasta negro en el Reino Unido.",
+    "relevancia": "alta",
+    "circulo": "diaspora",
+    "orilla": "Londres",
+    "puentes_atlas": [
+      "lammingpleasures"
+    ]
+  },
+  {
+    "id": "cpc-038",
+    "titulo": "Babylon",
+    "titulo_original": "Babylon",
+    "director": [
+      "Franco Rosso"
+    ],
+    "pais": [
+      "Reino Unido"
+    ],
+    "anio": 1980,
+    "duracion_min": 95,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Inglés y patois",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "vidas_negras",
+      "negrura"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Blue, DJ del sound system Ital Lion en el sur de Londres, se abre paso entre patrones racistas, vecinos, policía y el National Front. El sound system como institución de una diáspora que el Estado británico solo ve como problema de orden público.",
+    "relevancia": "alta",
+    "circulo": "diaspora",
+    "orilla": "Londres",
+    "puentes_atlas": [
+      "halltriangulo"
+    ]
+  },
+  {
+    "id": "cpc-039",
+    "titulo": "Burning an Illusion",
+    "titulo_original": "Burning an Illusion",
+    "director": [
+      "Menelik Shabazz"
+    ],
+    "pais": [
+      "Reino Unido"
+    ],
+    "anio": 1981,
+    "duracion_min": 105,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Inglés",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "vidas_negras",
+      "negrura"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Pat, londinense negra de veintidós años, pasa de la pareja que la controla a la lectura política que la transforma. Segundo largo británico de un director negro, después de Pressure. Stephen Bourne lo llamó la primera película británica que da voz a una mujer negra.",
+    "relevancia": "alta",
+    "circulo": "diaspora",
+    "orilla": "Londres",
+    "puentes_atlas": [
+      "hallidentidaddiaspora"
+    ]
+  },
+  {
+    "id": "cpc-040",
+    "titulo": "Forward Ever: The Killing of a Revolution",
+    "titulo_original": "Forward Ever: The Killing of a Revolution",
+    "director": [
+      "Bruce Paddington"
+    ],
+    "pais": [
+      "Trinidad y Tobago"
+    ],
+    "anio": 2013,
+    "duracion_min": 113,
+    "genero": [
+      "documental",
+      "archivo"
+    ],
+    "idioma_original": "Inglés",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "antropologia",
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "memoria_colectiva"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Logros y fracasos del Gobierno Revolucionario del Pueblo en Granada hasta octubre de 1983, cuando Maurice Bishop y sus colaboradores fueron ejecutados y vino la invasión estadounidense. Entrevistas con protagonistas, incluidos quienes admitieron las muertes. La revolución anglocaribeña que la región todavía no termina de nombrar.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "granada",
+    "puentes_atlas": [
+      "grenaderevolution"
+    ]
+  },
+  {
+    "id": "cpc-041",
+    "titulo": "Tula: The Revolt",
+    "titulo_original": "Tula: The Revolt",
+    "director": [
+      "Jeroen Leinders"
+    ],
+    "pais": [
+      "Países Bajos",
+      "Curaçao"
+    ],
+    "anio": 2013,
+    "duracion_min": 100,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Inglés y neerlandés",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "negrura",
+      "memoria_colectiva",
+      "caliban"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Tula, esclavizado que encabezó la rebelión de Curaçao en 1795. Las fichas disponibles la registran en inglés y neerlandés, y eso abre una pregunta para el aula: quién cuenta la revuelta y en qué lengua.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "curazao",
+    "puentes_atlas": [
+      "kloostercuracao",
+      "rupertcreolization"
+    ]
+  },
+  {
+    "id": "cpc-042",
+    "titulo": "Aimé Césaire, una voz para la historia",
+    "titulo_original": "Aimé Césaire, une voix pour l'histoire",
+    "director": [
+      "Euzhan Palcy"
+    ],
+    "pais": [
+      "Francia"
+    ],
+    "anio": 1994,
+    "duracion_min": 165,
+    "genero": [
+      "documental"
+    ],
+    "idioma_original": "Por verificar",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "antropologia",
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "negrura",
+      "memoria_colectiva"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Tres partes (L'Île veilleuse, Au rendez-vous de la conquête, La force de regarder demain) sobre la vida, la poesía, Tropiques, la política y la negritud de Césaire, filmadas por quien lo tuvo como mentor. Puente directo con el Discurso sobre el colonialismo del atlas.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "martinica",
+    "puentes_atlas": [
+      "cesaire",
+      "cesairedogs"
+    ]
+  },
+  {
+    "id": "cpc-043",
+    "titulo": "Sucre amer",
+    "titulo_original": "Sucre amer",
+    "director": [
+      "Christian Lara"
+    ],
+    "pais": [
+      "Francia"
+    ],
+    "anio": 1997,
+    "duracion_min": 90,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Por verificar",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "negrura",
+      "memoria_colectiva",
+      "blanquitud_monumental"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Un juicio ante el tribunal de la Historia: Ignace, liberto y oficial del ejército francés, es acusado de traición por combatir a las tropas que vinieron a restablecer la esclavitud en Guadalupe. Siete de los ocho jurados son figuras del pasado guadalupeño. Producida en 1997, estrenada en Francia en 2002.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "guadalupe",
+    "puentes_atlas": [
+      "cesairetoussaint"
+    ]
+  },
+  {
+    "id": "cpc-044",
+    "titulo": "Biguine",
+    "titulo_original": "Biguine",
+    "director": [
+      "Guy Deslauriers"
+    ],
+    "pais": [
+      "Francia"
+    ],
+    "anio": 2004,
+    "duracion_min": 90,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Por verificar",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "memoria_colectiva",
+      "materialidad"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Martinica a fines del siglo XIX: dos músicos dejan la plantación para vivir de su música en Saint-Pierre, donde manda la música europea, y en ese desvío nace un sonido nuevo. La criollización filmada como trabajo y no como mezcla espontánea.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "martinica"
+  },
+  {
+    "id": "cpc-045",
+    "titulo": "Lo que le pasó a Santiago",
+    "titulo_original": "Lo que le pasó a Santiago",
+    "director": [
+      "Jacobo Morales"
+    ],
+    "pais": [
+      "Puerto Rico"
+    ],
+    "anio": 1989,
+    "duracion_min": 105,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Español",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "memoria_colectiva"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Un viudo recién jubilado conoce a una mujer joven y misteriosa que le desordena la rutina. Es la única producción puertorriqueña nominada al Óscar de habla no inglesa. Cine de un país sin Estado propio, que la Academia tuvo que nombrar como nación.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "puertorico"
+  },
+  {
+    "id": "cpc-046",
+    "titulo": "Box 25",
+    "titulo_original": "Caja 25",
+    "director": [
+      "Mercedes Arias",
+      "Delfina Vidal"
+    ],
+    "pais": [
+      "Panamá"
+    ],
+    "anio": 2015,
+    "duracion_min": 72,
+    "genero": [
+      "documental",
+      "archivo"
+    ],
+    "idioma_original": "Español",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "antropologia",
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "materialidad",
+      "porosidad_del_despojo",
+      "vidas_negras"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Las cartas de los hombres que construyeron el Canal de Panamá. El archivo de la obra que cambió el comercio mundial leído desde los cuerpos que la cavaron. Se cruza con los estudios de Conniff, Corinealdi y Flores-Villalobos del atlas.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "panama",
+    "puentes_atlas": [
+      "conniffcanal",
+      "corinealdipanama",
+      "floresvillalobos"
+    ]
+  },
+  {
+    "id": "cpc-047",
+    "titulo": "El espíritu de mi mamá",
+    "titulo_original": "El espíritu de mi mamá",
+    "director": [
+      "Ali Allié"
+    ],
+    "pais": [
+      "Honduras"
+    ],
+    "anio": 1999,
+    "duracion_min": 78,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Español, con cantos garífunas",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "memoria_colectiva",
+      "negrura"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Sonia, madre sola en Los Ángeles, pierde su empleo de niñera y vuelve a la costa hondureña a cumplir la ceremonia garífuna que su madre muerta le pidió. Los mayores le enseñan el rito. La diáspora garífuna como movimiento de ida y vuelta, no como pérdida definitiva.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "honduras",
+    "puentes_atlas": [
+      "andersonblackindigenous",
+      "cosgrovegarifuna"
+    ]
+  },
+  {
+    "id": "cpc-048",
+    "titulo": "Trouble the Water",
+    "titulo_original": "Trouble the Water",
+    "director": [
+      "Tia Lessin",
+      "Carl Deal"
+    ],
+    "pais": [
+      "Estados Unidos"
+    ],
+    "anio": 2008,
+    "duracion_min": 93,
+    "genero": [
+      "documental"
+    ],
+    "idioma_original": "Inglés",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "antropologia",
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "vidas_negras",
+      "porosidad_del_despojo"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Kimberly Rivers Roberts y su esposo Scott sobreviven al Katrina atrapados en el ático de su casa del Noveno Distrito. Gran premio del jurado en Sundance 2008 y nominada al Óscar. Nueva Orleans como orilla caribeña del Golfo, donde el Estado llega tarde a los barrios negros.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "nola"
+  },
+  {
+    "id": "cpc-049",
+    "titulo": "Los viajes del viento",
+    "titulo_original": "Los viajes del viento",
+    "director": [
+      "Ciro Guerra"
+    ],
+    "pais": [
+      "Colombia",
+      "Alemania",
+      "Países Bajos",
+      "Argentina"
+    ],
+    "anio": 2009,
+    "duracion_min": 117,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Español, palenquero, wayuunaiki e ikun",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "memoria_colectiva",
+      "materialidad"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Un acordeonero viudo atraviesa la región Caribe colombiana para devolver a su maestro un acordeón que dicen maldito, con un muchacho que quiere ser su aprendiz. Va de Majagual a Taroa, en La Guajira, y pasa por el primer Festival de la Leyenda Vallenata. Premio Ciudad de Roma en Un Certain Regard, Cannes 2009.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "valledupar",
+    "puentes_atlas": [
+      "wademusica"
+    ]
+  },
+  {
+    "id": "cpc-050",
+    "titulo": "From the Heart of the World: The Elder Brothers' Warning",
+    "titulo_original": "From the Heart of the World: The Elder Brothers' Warning",
+    "director": [
+      "Alan Ereira"
+    ],
+    "pais": [
+      "Reino Unido"
+    ],
+    "anio": 1990,
+    "duracion_min": null,
+    "genero": [
+      "documental",
+      "etnografia_visual"
+    ],
+    "idioma_original": "Por verificar",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "antropologia",
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "materialidad",
+      "memoria_colectiva"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Producido para la BBC, recoge la advertencia de los kogui de la Sierra Nevada de Santa Marta, que se llaman a sí mismos hermanos mayores, sobre la destrucción del mundo por los hermanos menores. Es la primera película de esta filmoteca anclada en Santa Marta, y exige leerla con cuidado: la voz indígena llega mediada por la cámara de la televisión británica.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "santamarta"
+  },
+  {
+    "id": "cpc-051",
+    "titulo": "Pelo malo",
+    "titulo_original": "Pelo malo",
+    "director": [
+      "Mariana Rondón"
+    ],
+    "pais": [
+      "Venezuela",
+      "Alemania",
+      "Perú",
+      "Argentina"
+    ],
+    "anio": 2013,
+    "duracion_min": 93,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Español",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "negrura",
+      "blanquitud_monumental",
+      "vidas_negras"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Junior, de nueve años, quiere alisarse el pelo para la foto escolar, y su madre lee en ese gesto una amenaza a la masculinidad del hijo. Caracas, 2011. La raza y el género se disciplinan en la misma cabeza y desde la casa.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "caracas"
+  },
+  {
+    "id": "cpc-052",
+    "titulo": "Guiana 1838",
+    "titulo_original": "Guiana 1838",
+    "director": [
+      "Rohit Jagessar"
+    ],
+    "pais": [
+      "Guyana",
+      "Estados Unidos"
+    ],
+    "anio": 2004,
+    "duracion_min": 120,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Inglés",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "porosidad_del_despojo",
+      "materialidad",
+      "memoria_colectiva"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Tras la abolición británica, una firma de Calcuta recluta trabajadores indios con promesas de riqueza en la Guayana Británica, donde los contratos de cinco años resultan otra servidumbre. La plantación cambia de mano de obra sin cambiar de lógica: el contrapunto indocaribeño que la filmoteca no tenía.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "guyana",
+    "puentes_atlas": [
+      "kalefragments",
+      "bahadurcoolie"
+    ]
+  },
+  {
+    "id": "cpc-053",
+    "titulo": "La última cena",
+    "titulo_original": "La última cena",
+    "director": [
+      "Tomás Gutiérrez Alea"
+    ],
+    "pais": [
+      "Cuba"
+    ],
+    "anio": 1976,
+    "duracion_min": 120,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Español",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "blanquitud_monumental",
+      "porosidad_del_despojo",
+      "materialidad"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Un conde habanero de la década de 1790 sienta a doce esclavizados a su mesa el Jueves Santo y se hace Cristo; al día siguiente rompe cada promesa y caza a los que se alzan. La plantación azucarera aparece como teología del amo: la caridad es la forma más fina de la dominación. Materia directa para la blanquitud monumental y para leer el ingenio con el Contrapunteo de Ortiz.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "cuba",
+    "puentes_atlas": [
+      "ortiz"
+    ]
+  },
+  {
+    "id": "cpc-054",
+    "titulo": "El otro Francisco",
+    "titulo_original": "El otro Francisco",
+    "director": [
+      "Sergio Giral"
+    ],
+    "pais": [
+      "Cuba"
+    ],
+    "anio": 1975,
+    "duracion_min": null,
+    "genero": [
+      "cine_narrativo",
+      "cine_ensayo"
+    ],
+    "idioma_original": "Español",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "caliban",
+      "negrura",
+      "memoria_colectiva"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Giral filma la novela abolicionista de Anselmo Suárez y Romero y luego la desmonta: debajo del melodrama sentimental del esclavo enamorado aparece el ingenio que el novelista omitió y una rebelión que el libro no podía imaginar. Cine sobre cómo se escribe al Calibán desde el salón letrado.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "cuba"
+  },
+  {
+    "id": "cpc-055",
+    "titulo": "Araya",
+    "titulo_original": "Araya",
+    "director": [
+      "Margot Benacerraf"
+    ],
+    "pais": [
+      "Venezuela"
+    ],
+    "anio": 1959,
+    "duracion_min": 90,
+    "genero": [
+      "documental"
+    ],
+    "idioma_original": "Español",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "antropologia",
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "materialidad",
+      "porosidad_del_despojo",
+      "memoria_colectiva"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Las salinas de la península de Araya, donde la sal se arranca al mar a mano desde hace siglos, hasta que llega la planta mecanizada. Compartió en Cannes 1959 el premio de la crítica con Hiroshima mon amour. El trabajo de la materia como forma de vida de una orilla entera.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "araya"
+  },
+  {
+    "id": "cpc-056",
+    "titulo": "The Harder They Come",
+    "titulo_original": "The Harder They Come",
+    "director": [
+      "Perry Henzell"
+    ],
+    "pais": [
+      "Jamaica"
+    ],
+    "anio": 1972,
+    "duracion_min": 110,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Inglés (Jamaica)",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "vidas_negras",
+      "negrura",
+      "memoria_colectiva"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Un muchacho del campo llega a Kingston, graba un disco que la industria le roba y termina convertido en forajido y en ídolo. Con Jimmy Cliff y una banda sonora que llevó el reggae al mundo. El gueto como escena donde la vida negra se vuelve espectáculo y amenaza a la vez.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "jamaica",
+    "puentes_atlas": [
+      "rodneygroundings",
+      "niaahdancehall"
+    ]
+  },
+  {
+    "id": "cpc-057",
+    "titulo": "Bim",
+    "titulo_original": "Bim",
+    "director": [
+      "Hugh A. Robertson"
+    ],
+    "pais": [
+      "Trinidad y Tobago"
+    ],
+    "anio": 1974,
+    "duracion_min": 100,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Inglés (Trinidad)",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "porosidad_del_despojo",
+      "memoria_colectiva"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Bim Singh, adolescente indotrinitense de Caroni, pierde al padre sindicalista y deriva entre Puerto España, el contrabando y la política. Guion de Raoul Pantin. Trae al catálogo lo que hoy le falta del todo: el Caribe de la contrata asiática y su tensión con el Caribe afro.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "trinidad"
+  },
+  {
+    "id": "cpc-058",
+    "titulo": "La operación",
+    "titulo_original": "La operación",
+    "director": [
+      "Ana María García"
+    ],
+    "pais": [
+      "Puerto Rico"
+    ],
+    "anio": 1982,
+    "duracion_min": 40,
+    "genero": [
+      "documental"
+    ],
+    "idioma_original": "Por verificar",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "antropologia",
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "porosidad_del_despojo",
+      "blanquitud_monumental",
+      "memoria_colectiva"
+    ],
+    "interlocutores": [],
+    "nota_academica": "La esterilización masiva de mujeres puertorriqueñas en las décadas de 1950 y 1960, leída junto a la Operación Manos a la Obra. Mujeres de distintas clases cuentan la operación en primera persona. El cuerpo femenino como territorio de la política poblacional colonial.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "puertorico"
+  },
+  {
+    "id": "cpc-059",
+    "titulo": "Wan Pipel",
+    "titulo_original": "Wan Pipel",
+    "director": [
+      "Pim de la Parra"
+    ],
+    "pais": [
+      "Surinam",
+      "Países Bajos"
+    ],
+    "anio": 1976,
+    "duracion_min": 111,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Neerlandés / sranan tongo / sarnami",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "memoria_colectiva",
+      "porosidad_del_despojo"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Roy, estudiante afrosurinamés en Holanda, vuelve a Paramaribo por su madre moribunda y se enamora de una enfermera indosurinamesa. Rodada un año después de la independencia, en cuatro lenguas. Abre la orilla neerlandesa, la que el atlas señala como hueco.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "suriname"
+  },
+  {
+    "id": "cpc-060",
+    "titulo": "Cristo Rey",
+    "titulo_original": "Cristo Rey",
+    "director": [
+      "Leticia Tonos"
+    ],
+    "pais": [
+      "República Dominicana"
+    ],
+    "anio": 2013,
+    "duracion_min": 96,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Español",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia",
+      "estudios_afrodescendientes"
+    ],
+    "categorias_cpc": [
+      "blanquitud_monumental",
+      "negrura",
+      "vidas_negras"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Dos medios hermanos, uno haitiano y otro dominicano, en el barrio Cristo Rey de Santo Domingo. La frontera de la isla reaparece dentro de la ciudad: el antihaitianismo como blanquitud de los que no son blancos.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "dominicana"
+  },
+  {
+    "id": "cpc-061",
+    "titulo": "La langosta azul",
+    "titulo_original": "La langosta azul",
+    "director": [
+      "Álvaro Cepeda Samudio",
+      "Enrique Grau",
+      "Luis Vicens",
+      "Gabriel García Márquez"
+    ],
+    "pais": [
+      "Colombia"
+    ],
+    "anio": 1954,
+    "duracion_min": 29,
+    "genero": [
+      "cortometraje",
+      "cine_narrativo"
+    ],
+    "idioma_original": "Por verificar",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "memoria_colectiva",
+      "materialidad"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Un agente gringo busca langostas radiactivas en La Playa, cerca de Barranquilla, y un gato se le lleva la prueba. Corto en 16 mm del Grupo de Barranquilla. Considerada la primera película vanguardista del Caribe colombiano: la costa filmándose con ironía frente a la mirada que llega de fuera.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "barranquilla"
+  },
+  {
+    "id": "cpc-062",
+    "titulo": "Pájaros de verano",
+    "titulo_original": "Pájaros de verano",
+    "director": [
+      "Cristina Gallego",
+      "Ciro Guerra"
+    ],
+    "pais": [
+      "Colombia",
+      "México",
+      "Dinamarca",
+      "Francia"
+    ],
+    "anio": 2018,
+    "duracion_min": 125,
+    "genero": [
+      "cine_narrativo"
+    ],
+    "idioma_original": "Por verificar",
+    "subtitulos": [
+      "por_verificar"
+    ],
+    "fuente": {
+      "nombre": "Acceso por verificar",
+      "tipo": "por_verificar",
+      "acceso": "por_verificar",
+      "verificacion": "por_verificar"
+    },
+    "campo_disciplinar": [
+      "cine",
+      "historia"
+    ],
+    "categorias_cpc": [
+      "porosidad_del_despojo",
+      "materialidad",
+      "memoria_colectiva"
+    ],
+    "interlocutores": [],
+    "nota_academica": "Una familia wayúu entra en la bonanza marimbera de los años sesenta y setenta y la palabra empeñada, el clan y el sueño se deshacen bajo el dinero. Se estrenó en la Quincena de Cineastas de Cannes en 2018. El Caribe indígena como escena de la economía de la extracción.",
+    "relevancia": "alta",
+    "circulo": "orillas",
+    "orilla": "guajira"
   }
 ]

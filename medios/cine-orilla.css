@@ -1,0 +1,102 @@
+/* Cine de orilla · capa de la filmoteca crítica. Paleta tomada del atlas
+   «Con el agua de por medio» (css/con-el-agua-de-por-medio.css). */
+.or-sec,.ficha,.card{
+  --or-gold:#c9a24d; --or-teal:#4a9db0; --or-corr:#bcdcec; --or-line:#2c2e24; --or-panel:#11130d;
+  --or-bg2:#070806; --or-dim:#6f6a5e; --or-green:#3f8a35; --or-gray:#b9b09f; --or-cream:#f2ead8;
+  --or-ease:cubic-bezier(.25,.46,.45,.94);
+}
+.or-sec{border-top:1px solid var(--or-line)}
+.or-sec .mono,.or-mono{font-family:var(--ff-mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase}
+
+/* leyenda */
+.or-leyenda{display:flex;flex-wrap:wrap;gap:1.4rem;margin:0 0 1.6rem}
+.or-ley{display:flex;align-items:center;gap:.55rem;font-family:var(--ff-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--or-gray)}
+.or-ley i,.or-dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex-shrink:0}
+.or-ley i.orillas,.or-dot.orillas{background:var(--or-gold)}
+.or-ley i.diaspora,.or-dot.diaspora{background:var(--or-green)}
+.or-ley i.contracampo,.or-dot.contracampo{background:transparent;border:1px solid var(--or-gray)}
+.or-ley i.vacia{background:transparent;border:1px dashed var(--or-dim)}
+
+/* mar de orillas */
+.or-mar{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:1.6rem;align-items:start}
+.or-lienzo{position:relative;border:1px solid var(--or-line);border-radius:3px;overflow:hidden;
+  background:radial-gradient(ellipse at 40% 45%,rgba(74,157,176,.09),transparent 70%),var(--or-bg2)}
+.or-lienzo svg{display:block;width:100%;height:auto}
+.or-lienzo .paralelo{stroke:rgba(185,176,159,.07);stroke-width:1}
+.or-lienzo .paralelo-t{fill:rgba(185,176,159,.28);font-family:var(--ff-mono);font-size:10px;letter-spacing:.1em}
+.or-lienzo .ola-fondo{fill:none;stroke:var(--or-teal);stroke-opacity:.08;stroke-width:1}
+.or-lienzo .punto{cursor:pointer;outline:none}
+.or-lienzo .punto .halo{fill:var(--or-gold);opacity:.13;transition:opacity .3s var(--or-ease)}
+.or-lienzo .punto .nuc{fill:var(--or-gold)}
+.or-lienzo .punto .onda{fill:none;stroke:var(--or-gold);stroke-width:1;opacity:0;transform-box:fill-box;transform-origin:center;animation:or-onda 4.5s ease-out infinite}
+.or-lienzo .punto.vacia{cursor:default}
+.or-lienzo .punto.vacia .nuc{fill:none;stroke:var(--or-dim);stroke-dasharray:2 2}
+.or-lienzo .punto text{font-family:var(--ff-mono);font-size:10.5px;letter-spacing:.08em;fill:var(--or-gray);text-transform:uppercase;pointer-events:none}
+.or-lienzo .punto:hover .halo,.or-lienzo .punto.on .halo,.or-lienzo .punto:focus-visible .halo{opacity:.38}
+.or-lienzo .punto.on text,.or-lienzo .punto:focus-visible text{fill:var(--or-cream)}
+.or-lienzo .arco{fill:none;stroke:var(--or-corr);stroke-width:1.3;stroke-linecap:round;stroke-dasharray:1.5 6;opacity:0;transition:opacity .35s var(--or-ease)}
+.or-lienzo .arco.on{opacity:.85}
+@keyframes or-onda{0%{opacity:.55;transform:scale(.4)}100%{opacity:0;transform:scale(2.2)}}
+.or-fuera{position:absolute;right:0;top:0;bottom:0;width:132px;border-left:1px dashed rgba(185,176,159,.18);
+  padding:14px 12px;display:flex;flex-direction:column;gap:6px;background:linear-gradient(90deg,transparent,rgba(5,6,4,.55))}
+.or-fuera .mono{font-size:.62rem;color:var(--or-gray);margin-bottom:4px;line-height:1.5}
+.or-fuera button{all:unset;cursor:pointer;font-family:var(--ff-mono);font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:var(--or-dim);line-height:1.35}
+.or-fuera button.diaspora{color:var(--or-green)}
+.or-fuera button:hover,.or-fuera button.on,.or-fuera button:focus-visible{color:var(--or-cream)}
+.or-fuera button b{color:var(--or-gray);font-weight:600}
+.or-panel{border:1px solid var(--or-line);border-radius:3px;background:var(--or-panel);padding:1.2rem 1.2rem 1rem;min-height:100%}
+.or-panel h3{font-size:1.7rem;margin-bottom:.15rem}
+.or-panel .mono{color:var(--or-gray);font-size:.66rem;margin:0}
+.or-panel ul{list-style:none;margin:1rem 0 0;padding:0}
+.or-panel li{border-top:1px solid var(--or-line)}
+.or-panel li button{all:unset;cursor:pointer;display:block;width:100%;padding:.6rem 0}
+.or-panel li button:hover .t,.or-panel li button:focus-visible .t{color:var(--or-gold)}
+.or-panel .t{font-family:var(--ff-display);font-size:1.15rem;line-height:1.2;display:block;transition:color .2s}
+.or-panel .m{font-family:var(--ff-mono);font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:var(--or-gray)}
+.or-panel .vacio{font-family:var(--ff-display);font-style:italic;color:var(--or-gray);font-size:1.1rem;margin-top:1rem}
+@media(max-width:900px){.or-mar{grid-template-columns:1fr}.or-fuera{position:static;width:auto;flex-direction:row;flex-wrap:wrap;border-left:0;border-top:1px dashed rgba(185,176,159,.18);background:none}}
+
+/* contraplanos */
+.or-contras{display:grid;gap:1.4rem}
+.contra{display:grid;grid-template-columns:1fr 170px 1fr;border:1px solid var(--or-line);border-radius:3px;background:var(--or-panel);overflow:hidden;transition:border-color .3s var(--or-ease);scroll-margin-top:calc(var(--nav-height) + 1rem)}
+.contra:hover{border-color:var(--or-gold)}
+.contra .lado{all:unset;cursor:pointer;padding:1.3rem 1.4rem;display:flex;flex-direction:column;gap:.25rem}
+.contra .lado:hover h3,.contra .lado:focus-visible h3{color:var(--or-gold)}
+.contra .lado.b{text-align:right;align-items:flex-end}
+.contra .mini{width:100%;aspect-ratio:21/9;border-radius:3px;overflow:hidden;margin-bottom:.9rem;box-shadow:inset 0 0 0 1px rgba(242,234,216,.06)}
+.contra .mini svg{display:block;width:100%;height:100%}
+.contra .lado.b .mini svg{transform:scaleX(-1)}
+.contra .y{font-family:var(--ff-display);font-size:2.2rem;line-height:1;color:var(--or-dim)}
+.contra h3{font-size:1.4rem;transition:color .2s}
+.contra .m{font-family:var(--ff-mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--or-gray)}
+.contra .corte{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1rem .6rem;text-align:center}
+.contra .corte::before{content:'';position:absolute;top:0;bottom:0;left:50%;width:1px;background:repeating-linear-gradient(to bottom,var(--or-corr) 0 2px,transparent 2px 8px);opacity:.6}
+.contra .corte span{position:relative;background:var(--or-bg2);padding:.35rem .5rem;font-family:var(--ff-mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--or-gold);line-height:1.5}
+.contra .preg{grid-column:1/-1;border-top:1px solid var(--or-line);padding:1rem 1.4rem 1.2rem;display:grid;grid-template-columns:210px 1fr;gap:1.2rem}
+.contra .preg h4{margin:0;font-family:var(--ff-display);font-style:italic;font-weight:500;font-size:1.25rem;color:var(--or-cream)}
+.contra .preg p{margin:0;color:var(--or-gray);font-size:.97rem}
+.contra .olas{animation:or-vaiven 11s ease-in-out infinite alternate}
+@keyframes or-vaiven{from{transform:translateX(0)}to{transform:translateX(-26px)}}
+@media(max-width:760px){.contra{grid-template-columns:1fr}.contra .lado.b{text-align:left;align-items:flex-start}.contra .lado.b .mini svg{transform:none}.contra .corte{padding:.4rem}.contra .corte::before{display:none}.contra .preg{grid-template-columns:1fr}}
+
+/* mareas */
+.or-mareas{border:1px solid var(--or-line);border-radius:3px;background:var(--or-panel);padding:1.4rem 1.4rem .8rem;overflow-x:auto}
+.or-mareas svg{display:block;min-width:760px;width:100%;height:auto}
+.or-mareas .eje{stroke:rgba(185,176,159,.25)}
+.or-mareas .dec{font-family:var(--ff-mono);font-size:11px;fill:var(--or-gray);letter-spacing:.1em}
+.or-mareas .area-a{fill:url(#orMareaA)} .or-mareas .area-b{fill:url(#orMareaB)}
+.or-mareas .film{cursor:pointer;outline:none}
+.or-mareas .film:hover circle,.or-mareas .film:focus-visible circle{stroke:var(--or-cream);stroke-width:2}
+.or-nota{font-family:var(--ff-display);font-style:italic;color:var(--or-gray);margin:.8rem 0 0;font-size:1.05rem}
+
+/* tarjeta y ficha */
+.card .or-l{font-family:var(--ff-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--or-gray);display:flex;align-items:center;gap:.45rem;margin:.2rem 0 .1rem}
+.card .or-l .or-dot{width:7px;height:7px}
+.ficha .or-orilla{display:flex;align-items:center;gap:.55rem;font-family:var(--ff-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--or-gray);margin:.2rem 0 1rem}
+.ficha .or-orilla b{color:var(--or-cream);font-weight:600}
+.ficha .or-caja{border:1px solid var(--or-line);border-radius:3px;padding:.8rem 1rem;margin:0 0 1rem;display:flex;flex-direction:column;gap:.35rem}
+.ficha .or-caja>b{font-family:var(--ff-mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--or-gold);font-weight:500}
+.ficha .or-caja a,.ficha .or-enl{all:unset;cursor:pointer;color:var(--or-green);font-size:.95rem;line-height:1.45}
+.ficha .or-caja a:hover,.ficha .or-enl:hover,.ficha .or-enl:focus-visible,.ficha .or-caja a:focus-visible{color:var(--or-cream)}
+.ficha .or-dato p{margin:0;color:var(--or-gray);font-size:.92rem}
+@media(prefers-reduced-motion:reduce){.or-lienzo .punto .onda,.contra .olas{animation:none}}

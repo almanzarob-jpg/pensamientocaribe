@@ -59,6 +59,12 @@ node scripts/generar-bibliografia-vaiven.mjs >/tmp/pc-biblio.txt 2>&1 \
 paso "Bibliografía del vaivén: $(tail -1 /tmp/pc-biblio.txt)"
 grep '^⚠' /tmp/pc-biblio.txt || true
 
+# La filmoteca repite su catálogo en las dos páginas (copia incrustada y JSON-LD) y en la capa
+# «Cine de orilla». Se regenera aquí desde medios/data/ para que nunca se separen.
+python3 scripts/generar-filmoteca.py >/tmp/pc-filmo.txt 2>&1 \
+  || { cat /tmp/pc-filmo.txt; falla "La filmoteca tiene datos incoherentes (catálogo, contraplanos u orillas)."; }
+paso "$(tail -1 /tmp/pc-filmo.txt)"
+
 # Datos del mapa sonoro (rutas, puertos, corrientes, ramajes, travesías) y las
 # cifras que sus páginas repiten en letras.
 if [ -f scripts/validar-vaiven.mjs ]; then
