@@ -115,7 +115,7 @@
     "claves": [
       "Marineros kru",
       "Guitarra de dos dedos",
-      "Raíz del highlife"
+      "Suelo del highlife"
     ],
     "cancion": {
       "titulo": "All For You",
@@ -129,7 +129,7 @@
     "claves_en": [
       "Kru sailors",
       "Two-finger guitar",
-      "Root of highlife"
+      "Ground of highlife"
     ],
     "zoteroKeys": [
       "MontesPizarro2018",
@@ -263,7 +263,7 @@
       "titulo": "Cantos a los orishas",
       "artista": "Lázaro Ros"
     },
-    "fuente": "Matory 2005",
+    "fuente": "Matory 2005 · Daniel 2011, p. 148",
     "titulo_en": "The Atlantic orisha: the Lucumí nation",
     "anos_en": "1890–1940",
     "desc_en": "The orisha religion did not survive in Cuba as an isolated relic. Matory shows a transatlantic Yoruba nation sustained by travelers, letters, and books: Lagos's cultural renaissance of the late nineteenth century fed the orthodoxy of the Lucumí nation on both shores. The sacred, too, traveled by correspondence.",
@@ -273,9 +273,16 @@
       "A traveling religion"
     ],
     "zoteroKeys": [
-      "Matory2005"
+      "Matory2005",
+      "Daniel2011"
     ],
-    "corriente": "espiritus"
+    "corriente": "espiritus",
+    "novedad": true,
+    "precision": "El viaje también fue de vuelta. Según Daniel, parte de los yoruba que habían regresado a África Occidental volvió después a Brasil y a Cuba, y su aporte dio forma a la práctica religiosa.",
+    "precision_en": "The journey also ran the other way. According to Daniel, some of the Yoruba who had returned to West Africa later went back to Brazil and Cuba, where they helped shape religious practice.",
+    "precision_nivel": "A",
+    "limite": "Daniel sigue a Matory, la fuente de esta ficha, y por eso no es un respaldo independiente. No nombra Lagos ni La Habana.",
+    "limite_en": "Daniel follows Matory, the source of this card, so this is not independent support. The passage names neither Lagos nor Havana."
   },
   {
     "id": "e09",
@@ -462,7 +469,7 @@
       "Présence Africaine",
       "Dakar 1966"
     ],
-    "fuente": "Shain 2018 · Gilroy 1993",
+    "fuente": "Shain 2018 · Gilroy 1993 · Gilroy 2014, p. 262 · Gerstin 2003, p. 294",
     "titulo_en": "Négritude: the route of the word",
     "anos_en": "1935–1966",
     "desc_en": "Césaire from Martinique, Senghor from Senegal, Damas from Guiana: négritude was woven together by way of Paris and Présence Africaine, and culminated in the First World Festival of Negro Arts in Dakar (1966). Shain recalls that this encounter had a dance floor too: the Afro-Cuban clubs of Montmartre were a laboratory for the idea. The word also travels by ship.",
@@ -473,9 +480,17 @@
     ],
     "zoteroKeys": [
       "Shain2018",
-      "Gilroy1993"
+      "Gilroy1993",
+      "Gilroy2014",
+      "Gerstin2003"
     ],
-    "corriente": "palabras"
+    "corriente": "palabras",
+    "novedad": true,
+    "precision": "La négritude pasó por París, aunque la línea vaya directa a Dakar. Gilroy recoge el testimonio de Senghor: el movimiento se lanzó desde París en los años treinta. Gerstin presenta a Césaire como cofundador en esa década.",
+    "precision_en": "Négritude passed through Paris, although the line runs straight to Dakar. Gilroy quotes Senghor: the movement was launched from Paris in the 1930s. Gerstin presents Césaire as a cofounder in that decade.",
+    "precision_nivel": "B",
+    "limite": "París solo consta en Gilroy, y ninguna de las dos fuentes documenta el tramo hasta Dakar.",
+    "limite_en": "Only Gilroy mentions Paris, and neither source documents the stretch to Dakar."
   },
   {
     "id": "e29",
@@ -487,16 +502,16 @@
     "curva": 0.2,
     "titulo": "Présence Africaine llega a Dakar",
     "anos": "1947–1966",
-    "desc": "La négritude se pensó en París desde 1947, cuando Alioune Diop fundó ahí la revista y editorial Présence Africaine, punto de encuentro de Césaire, Senghor y Damas con estudiantes africanos y antillanos. Esa conversación parisina culminó en 1966 con el Festival Mundial de Artes Negras de Dakar, convocado por el propio Senghor: la idea escrita en París se volvió allí fiesta continental.",
+    "desc": "La négritude se lanzó desde París en la década de 1930, según recordó Senghor. En 1947 Alioune Diop fundó ahí la revista y editorial Présence Africaine, punto de encuentro de Césaire, Senghor y Damas con estudiantes africanos y antillanos. Esa conversación parisina culminó en 1966 con el Festival Mundial de Artes Negras de Dakar, convocado por el propio Senghor: la idea escrita en París se volvió allí fiesta continental.",
     "claves": [
       "Présence Africaine, 1947",
       "Alioune Diop",
       "FESMAN 1966"
     ],
-    "fuente": "Shain 2018 · Gilroy 1993",
+    "fuente": "Shain 2018 · Gilroy 1993 · Gilroy 2014, p. 262",
     "titulo_en": "Présence Africaine reaches Dakar",
     "anos_en": "1947–1966",
-    "desc_en": "Négritude was thought through in Paris starting in 1947, when Alioune Diop founded the journal and publishing house Présence Africaine there, a meeting ground for Césaire, Senghor, and Damas with African and Antillean students. That Parisian conversation culminated in 1966 with the First World Festival of Negro Arts in Dakar, convened by Senghor himself: the idea written in Paris became, there, a continental celebration.",
+    "desc_en": "Négritude was launched from Paris in the 1930s, as Senghor recalled. In 1947 Alioune Diop founded the journal and publishing house Présence Africaine there, a meeting ground for Césaire, Senghor, and Damas with African and Antillean students. That Parisian conversation culminated in 1966 with the First World Festival of Negro Arts in Dakar, convened by Senghor himself: the idea written in Paris became, there, a continental celebration.",
     "claves_en": [
       "Présence Africaine, 1947",
       "Alioune Diop",
@@ -504,9 +519,13 @@
     ],
     "zoteroKeys": [
       "Shain2018",
-      "Gilroy1993"
+      "Gilroy1993",
+      "Gilroy2014"
     ],
-    "corriente": "palabras"
+    "corriente": "palabras",
+    "novedad": true,
+    "correccion": "La négritude se fecha en los años treinta. 1947 es el año de Présence Africaine; antes esta ficha confundía las dos fechas.",
+    "correccion_en": "Négritude is dated to the 1930s. 1947 is the year of Présence Africaine; this card used to confuse the two dates."
   },
   {
     "id": "e15",
@@ -518,7 +537,7 @@
     "curva": 0.28,
     "titulo": "Etiopía: el retorno sagrado",
     "anos": "1930–hoy",
-    "desc": "La coronación de Haile Selassie (1930) confirmó para el etiopianismo jamaiquino una profecía: un rey negro en África. Sobre la concesión de tierras de Shashemene, los primeros repatriados (Helen y James Piper) llegaron en 1948, y Bonacci ha reconstruido esa historia con archivo en tres continentes. El rastafari hizo de Etiopía horizonte espiritual y del reggae su vehículo planetario.",
+    "desc": "La coronación de Haile Selassie (1930) confirmó para el etiopianismo jamaiquino una profecía: un rey negro en África. Sobre la concesión de tierras de Shashemene, los primeros repatriados (Helen y James Piper) llegaron en 1948, y Bonacci ha reconstruido esa historia con archivo en tres continentes. El rastafari hizo de Etiopía horizonte espiritual y del reggae su vehículo planetario. El retorno no terminó con ellos: las Doce Tribus de Israel, organización rastafari formada en los años setenta, llevaban tres décadas enviando miembros a establecerse allí, según escribió Barry Chevannes en un artículo de 2011.",
     "claves": [
       "Etiopianismo",
       "Shashemene 1948",
@@ -529,10 +548,10 @@
       "artista": "Bob Marley & The Wailers",
       "youtubeId": "OSOqWgqwynQ"
     },
-    "fuente": "Bonacci 2015 · Adi 2018",
+    "fuente": "Bonacci 2015 · Adi 2018 · Chevannes 2011, pp. 568-569",
     "titulo_en": "Ethiopia: the sacred return",
     "anos_en": "1930–now",
-    "desc_en": "The coronation of Haile Selassie (1930) confirmed, for Jamaican Ethiopianism, a prophecy: a Black king in Africa. On land granted at Shashemene, the first repatriates — Helen and James Piper — arrived in 1948, and Bonacci has reconstructed that history from archives on three continents. Rastafari made Ethiopia a spiritual horizon and reggae its planetary vehicle.",
+    "desc_en": "The coronation of Haile Selassie (1930) confirmed, for Jamaican Ethiopianism, a prophecy: a Black king in Africa. On land granted at Shashemene, the first repatriates — Helen and James Piper — arrived in 1948, and Bonacci has reconstructed that history from archives on three continents. Rastafari made Ethiopia a spiritual horizon and reggae its planetary vehicle. The return did not end with them: the Twelve Tribes of Israel, a Rastafari organization formed in the 1970s, had for three decades been sending members to settle there, as Barry Chevannes wrote in a 2011 article.",
     "claves_en": [
       "Ethiopianism",
       "Shashemene, 1948",
@@ -540,9 +559,13 @@
     ],
     "zoteroKeys": [
       "Bonacci2015",
-      "Adi2018"
+      "Adi2018",
+      "Chevannes2011"
     ],
-    "corriente": "espiritus"
+    "corriente": "espiritus",
+    "novedad": true,
+    "ampliacion": "Se añade el asentamiento de las Doce Tribus. Chevannes coincide con el mapa en la coronación de 1930 y fecha en 1948 la donación de tierra; no nombra a Helen y James Piper. El resto de la ficha sigue por cotejar.",
+    "ampliacion_en": "The settlement of the Twelve Tribes has been added. Chevannes agrees with the map on the 1930 coronation and dates the land grant to 1948; the article does not name Helen and James Piper. The rest of the card is still to be checked."
   },
   {
     "id": "e16",
@@ -654,7 +677,7 @@
     "curva": 0.26,
     "titulo": "Fania en Zaire 74: la salsa vuelve al Congo",
     "anos": "1974",
-    "desc": "Del 22 al 24 de septiembre de 1974, el festival Zaire 74 reunió en el Stade du 20 Mai de Kinshasa a James Brown, B.B. King, Miriam Makeba, la TPOK Jazz de Franco y la Fania All Stars con Celia Cruz, como antesala del combate Ali–Foreman. Celia cantó «Quimbara» y «Guantanamera» ante el público kinés. El círculo se cerró esa noche: el son que había sembrado la rumba congoleña en discos GV volvía convertido en salsa, al mismo estadio donde reinaban sus nietos congoleños.",
+    "desc": "Del 22 al 24 de septiembre de 1974, el festival Zaire 74 reunió en el Stade du 20 Mai de Kinshasa a James Brown, B.B. King, Miriam Makeba, la TPOK Jazz de Franco y la Fania All Stars con Celia Cruz, como antesala del combate Ali–Foreman. Celia cantó «Quimbara» y «Guantanamera» ante el público kinés. El círculo se cerró esa noche: el son que había sembrado la rumba congoleña en discos GV volvía convertido en salsa, al mismo estadio donde tocaba la TPOK Jazz de Franco.",
     "claves": [
       "Stade du 20 Mai",
       "Celia Cruz · «Quimbara»",
@@ -668,7 +691,7 @@
     "fuente": "Gast 1974 (Live in Africa) · Manuel 1995 (Fania)",
     "titulo_en": "Fania at Zaire 74: salsa returns to the Congo",
     "anos_en": "1974",
-    "desc_en": "From September 22 to 24, 1974, the Zaire 74 festival brought James Brown, B.B. King, Miriam Makeba, Franco's TPOK Jazz, and the Fania All Stars with Celia Cruz to Kinshasa's Stade du 20 Mai, as a prelude to the Ali–Foreman fight. Celia sang \"Quimbara\" and \"Guantanamera\" before a Kinois crowd. The circle closed that night: the son that had planted Congolese rumba by way of GV records came back transformed into salsa, in the very stadium where its Congolese grandchildren now reigned.",
+    "desc_en": "From September 22 to 24, 1974, the Zaire 74 festival brought James Brown, B.B. King, Miriam Makeba, Franco's TPOK Jazz, and the Fania All Stars with Celia Cruz to Kinshasa's Stade du 20 Mai, as a prelude to the Ali–Foreman fight. Celia sang \"Quimbara\" and \"Guantanamera\" before a Kinois crowd. The circle closed that night: the son that had planted Congolese rumba by way of GV records came back transformed into salsa, in the very stadium where Franco's TPOK Jazz was playing.",
     "claves_en": [
       "Stade du 20 Mai",
       "Celia Cruz · \"Quimbara\"",
@@ -688,28 +711,35 @@
     "target_nombre": "Fort-de-France",
     "epoca": 3,
     "curva": 0.2,
-    "titulo": "Konpa direk: la raíz de la cadence",
+    "titulo": "Konpa direk: una rama de la cadence",
     "anos": "1955–1967",
-    "desc": "En 1955 Nemours Jean-Baptiste bautizó en Puerto Príncipe el konpa direk. De esa cadencia haitiana salió toda una familia rítmica antillana: Guilbault y Manuel documentan cómo Gordon Henderson y su grupo Exile One —de músicos dominiqueses, radicado en Guadalupe desde 1972— la retomaron como cadence-lypso, y cómo esa cadence llegó hasta Martinica, donde se cruzó con la biguine y germinó lo que después sería el zouk.",
+    "desc": "En 1955 Nemours Jean-Baptiste bautizó en Puerto Príncipe el konpa direk. Esa cadencia haitiana se injertó en otras músicas antillanas: Guilbault y Manuel documentan cómo Gordon Henderson y su grupo Exile One —de músicos dominiqueses, radicado en Guadalupe desde 1972— la retomaron como cadence-lypso, y cómo esa cadence llegó hasta Martinica, donde se cruzó con la biguine y germinó lo que después sería el zouk.",
     "claves": [
       "Konpa direk, 1955",
       "Nemours Jean-Baptiste",
-      "Raíz de la cadence"
+      "Rama de la cadence"
     ],
-    "fuente": "Guilbault 1993 · Manuel 1995",
-    "titulo_en": "Konpa direk: the root of cadence",
+    "fuente": "Guilbault 1993 · Manuel 1995 · Quintero Rivera 2009, pp. 175-176",
+    "titulo_en": "Konpa direk: a branch of cadence",
     "anos_en": "1955–1967",
-    "desc_en": "In 1955 Nemours Jean-Baptiste christened konpa direk in Port-au-Prince. That Haitian cadence gave rise to a whole Antillean rhythmic family: Guilbault and Manuel document how Gordon Henderson and his group Exile One — mainly Dominican musicians, based in Guadeloupe from 1972 — took it up as cadence-lypso, and how that cadence reached Martinique, where it crossed with biguine and seeded what would later become zouk.",
+    "desc_en": "In 1955 Nemours Jean-Baptiste christened konpa direk in Port-au-Prince. That Haitian cadence was grafted onto other Antillean musics: Guilbault and Manuel document how Gordon Henderson and his group Exile One — mainly Dominican musicians, based in Guadeloupe from 1972 — took it up as cadence-lypso, and how that cadence reached Martinique, where it crossed with biguine and seeded what would later become zouk.",
     "claves_en": [
       "Konpa direk, 1955",
       "Nemours Jean-Baptiste",
-      "Cadence's root"
+      "Branch of cadence"
     ],
     "zoteroKeys": [
       "Guilbault1993",
-      "Manuel1995"
+      "Manuel1995",
+      "QuinteroRivera2009"
     ],
-    "corriente": "escenarios"
+    "corriente": "escenarios",
+    "novedad": true,
+    "precision": "Quintero Rivera sitúa la cadence en los años setenta. Las fechas de esta ruta terminan en 1967 y dejan fuera la parte del relato que habla de Exile One, desde 1972.",
+    "precision_en": "Quintero Rivera places cadence in the 1970s. The dates of this route end in 1967 and leave out the part of the story about Exile One, from 1972 onward.",
+    "precision_nivel": "A",
+    "limite": "El respaldo vale solo para la década. Quintero Rivera deriva la cadence de la biguine y no nombra el konpa, así que no confirma el origen haitiano.",
+    "limite_en": "The support covers only the decade. Quintero Rivera derives cadence from the biguine and does not name konpa, so this does not confirm the Haitian origin."
   },
   {
     "id": "e20",
@@ -929,11 +959,11 @@
     "curva": 0.18,
     "titulo": "Cadence y zouk: el eco caboverdiano",
     "anos": "1970–1990",
-    "desc": "La cadence antillana (con Exile One de Dominica al frente) caló en el África occidental francesa y portuguesa. En Cabo Verde el grupo Apollo se formó como copia fiel de Exile One. Y cuando Kassav&#39; llevó el zouk a la costa africana, su éxito se comparó allá con el de los Beatles. La raíz de toda esa familia rítmica es haitiana: el konpa direk que Nemours Jean-Baptiste bautizó en 1955.",
+    "desc": "La cadence antillana (con Exile One de Dominica al frente) caló en el África occidental francesa y portuguesa. En Cabo Verde el grupo Apollo se formó como copia fiel de Exile One. Y cuando Kassav&#39; llevó el zouk a la costa africana, su éxito se comparó allá con el de los Beatles. Una de las ramas que se injertan en esa historia es haitiana: el konpa direk que Nemours Jean-Baptiste bautizó en 1955.",
     "claves": [
       "Exile One → Apollo",
       "Kassav&#39; en África",
-      "Raíz konpa"
+      "Rama konpa"
     ],
     "cancion": {
       "titulo": "Cadence-lypso",
@@ -943,11 +973,11 @@
     "fuente": "Guilbault 1993 · Manuel 1995",
     "titulo_en": "Cadence and zouk: the Cabo Verdean echo",
     "anos_en": "1970–1990",
-    "desc_en": "Antillean cadence — with Dominica's Exile One leading the way — struck deep in francophone and lusophone West Africa. In Cabo Verde, the group Apollo formed as a faithful copy of Exile One. And when Kassav&#39; brought zouk to the African coast, its success there was compared to the Beatles'. The root of that whole rhythmic family is Haitian: the konpa direk Nemours Jean-Baptiste christened in 1955.",
+    "desc_en": "Antillean cadence — with Dominica's Exile One leading the way — struck deep in francophone and lusophone West Africa. In Cabo Verde, the group Apollo formed as a faithful copy of Exile One. And when Kassav&#39; brought zouk to the African coast, its success there was compared to the Beatles'. One of the branches grafted into that history is Haitian: the konpa direk Nemours Jean-Baptiste christened in 1955.",
     "claves_en": [
       "Exile One → Apollo",
       "Kassav&#39; in Africa",
-      "Konpa's root"
+      "Konpa branch"
     ],
     "zoteroKeys": [
       "Guilbault1993",
@@ -1045,7 +1075,14 @@
     "zoteroKeys": [
       "MontesPizarro2018",
       "Aranzadi2010"
-    ]
+    ],
+    "novedad": true,
+    "certeza": "A",
+    "limite": "El libro sigue a Aranzadi y sitúa la llegada en el siglo XIX, sin años precisos.",
+    "limite_en": "The book follows Aranzadi and places the arrival in the nineteenth century, without exact years.",
+    "respaldo": "una",
+    "contraste": "El nivel se apoya en Montes Pizarro, el libro que esta ficha ya citaba. Ninguna otra obra leída lo confirma.",
+    "contraste_en": "The level rests on Montes Pizarro, the book this card already cited. No other work read so far confirms it."
   },
   {
     "id": "e32",
@@ -1058,17 +1095,17 @@
     "corriente": "cuerpos",
     "titulo": "De Cuba a Fernando Poo: emancipados y ñáñigos",
     "anos": "1862–1897",
-    "desc": "Entre 1862 y 1897 llegaron de La Habana a Fernando Poo negros emancipados, deportados políticos y ñáñigos, miembros de la sociedad abakuá. Con ellos cruzaron prácticas musicales del Calabar que habían seguido vivas en Cuba y que volvían así al golfo de Guinea, a poca distancia de donde habían salido. El baile ritual que en Bioko y Annobón se llama bonkó o ñánkue viene de ahí.",
+    "desc": "Entre 1862 y 1897 llegaron de La Habana a Fernando Poo negros emancipados, deportados políticos y ñáñigos, miembros de la sociedad abakuá. Con ellos cruzaron prácticas musicales del Calabar que habían seguido vivas en Cuba y que volvían así al golfo de Guinea, a poca distancia de donde habían salido. El baile ritual que en Bioko y Annobón se llama bonkó o ñánkue tiene en esa llegada una de sus vías. Hubo otras desde el Calabar: esclavizados que desembarcaron los ingleses, un criollo procedente de Sierra Leona que compró allí el grado Ñankue y el comercio entre Calabar y la isla.",
     "claves": [
       "Emancipados y deportados",
       "Abakuá → bonkó",
       "Del Calabar a Cuba, y de vuelta"
     ],
     "cancion": null,
-    "fuente": "Montes Pizarro 2018, p. 79 · Aranzadi 2010 · Aranzadi 2014 · Aranzadi 2021",
+    "fuente": "Montes Pizarro 2018, pp. 79-80 · Aranzadi 2010 · Aranzadi 2014 · Aranzadi 2021",
     "titulo_en": "From Cuba to Fernando Po: the emancipated and the ñáñigos",
     "anos_en": "1862–1897",
-    "desc_en": "Between 1862 and 1897, emancipated Black people, political deportees, and ñáñigos, members of the Abakuá society, arrived on Fernando Po from Havana. With them crossed musical practices from Calabar that had stayed alive in Cuba and so returned to the Gulf of Guinea, a short distance from where they had set out. The ritual dance known on Bioko and Annobón as bonkó or ñánkue comes from there.",
+    "desc_en": "Between 1862 and 1897, emancipated Black people, political deportees, and ñáñigos, members of the Abakuá society, arrived on Fernando Po from Havana. With them crossed musical practices from Calabar that had stayed alive in Cuba and so returned to the Gulf of Guinea, a short distance from where they had set out. That arrival was one of the paths behind the ritual dance known on Bioko and Annobón as bonkó or ñánkue. There were others from Calabar: enslaved people landed by the British, a Creole from Sierra Leone who bought the Ñankue grade there, and trade between Calabar and the island.",
     "claves_en": [
       "The emancipated and the deported",
       "Abakuá → bonkó",
@@ -1079,7 +1116,10 @@
       "Aranzadi2010",
       "Aranzadi2014",
       "Aranzadi2021"
-    ]
+    ],
+    "novedad": true,
+    "correccion": "La vía cubana es una entre varias; antes esta ficha la daba como único origen del baile. Las fechas y la llegada de deportados políticos siguen por cotejar.",
+    "correccion_en": "The Cuban path is one of several; this card used to give it as the only origin of the dance. The dates and the arrival of political deportees are still to be checked."
   },
   {
     "id": "e33",
@@ -1110,7 +1150,15 @@
     ],
     "zoteroKeys": [
       "MontesPizarro2018"
-    ]
+    ],
+    "novedad": true,
+    "certeza": "A",
+    "limite": "Consta la migración laboral, no la música. El libro no dice desde qué puerto salieron hacia Panamá.",
+    "limite_en": "What is documented is labor migration, not music. The book does not say from which port they left for Panama.",
+    "respaldo": "una",
+    "contraste": "El nivel se apoya en Montes Pizarro, el libro que esta ficha ya citaba. Ninguna otra obra leída lo confirma.",
+    "contraste_en": "The level rests on Montes Pizarro, the book this card already cited. No other work read so far confirms it.",
+    "trazo": "intermedio"
   },
   {
     "id": "e34",
@@ -1145,7 +1193,14 @@
     ],
     "zoteroKeys": [
       "MontesPizarro2018"
-    ]
+    ],
+    "novedad": true,
+    "certeza": "A",
+    "limite": "El libro dice que la orquesta regresó a Malí, sin nombrar Bamako.",
+    "limite_en": "The book says the orchestra returned to Mali, without naming Bamako.",
+    "respaldo": "una",
+    "contraste": "El nivel se apoya en Montes Pizarro, el libro que esta ficha ya citaba. Ninguna otra obra leída lo confirma.",
+    "contraste_en": "The level rests on Montes Pizarro, the book this card already cited. No other work read so far confirms it."
   },
   {
     "id": "e35",
@@ -1176,7 +1231,14 @@
     ],
     "zoteroKeys": [
       "MontesPizarro2018"
-    ]
+    ],
+    "novedad": true,
+    "certeza": "A",
+    "limite": "El libro nombra Guinea-Conakry como país, no la ciudad de partida.",
+    "limite_en": "The book names Guinea-Conakry as a country, not the city of departure.",
+    "respaldo": "una",
+    "contraste": "El nivel se apoya en Montes Pizarro, el libro que esta ficha ya citaba. Ninguna otra obra leída lo confirma.",
+    "contraste_en": "The level rests on Montes Pizarro, the book this card already cited. No other work read so far confirms it."
   },
   {
     "id": "e36",
@@ -1211,7 +1273,14 @@
     ],
     "zoteroKeys": [
       "MontesPizarro2018"
-    ]
+    ],
+    "novedad": true,
+    "certeza": "A",
+    "limite": "El libro no explica cómo llegó la canción a la Aragón ni nombra Brazzaville.",
+    "limite_en": "The book does not explain how the song reached Aragón, nor does it name Brazzaville.",
+    "respaldo": "una",
+    "contraste": "El nivel se apoya en Montes Pizarro, el libro que esta ficha ya citaba. Ninguna otra obra leída lo confirma.",
+    "contraste_en": "The level rests on Montes Pizarro, the book this card already cited. No other work read so far confirms it."
   },
   {
     "id": "e37",
@@ -1246,7 +1315,15 @@
     ],
     "zoteroKeys": [
       "MontesPizarro2018"
-    ]
+    ],
+    "novedad": true,
+    "certeza": "A",
+    "limite": "Consta la influencia de la música afrocubana y el bolero en su obra. El libro no dice que le llegaran desde La Habana.",
+    "limite_en": "What is documented is the influence of Afro-Cuban music and bolero on his work. The book does not say that they reached him from Havana.",
+    "respaldo": "una",
+    "contraste": "El nivel se apoya en Montes Pizarro, el libro que esta ficha ya citaba. Ninguna otra obra leída lo confirma.",
+    "contraste_en": "The level rests on Montes Pizarro, the book this card already cited. No other work read so far confirms it.",
+    "trazo": "intermedio"
   },
   {
     "id": "e38",
@@ -1259,10 +1336,10 @@
     "corriente": "ondas",
     "titulo": "Makossa y zouk",
     "anos": "1970–1990",
-    "desc": "El makossa nació en Duala a comienzos de los sesenta y desde los setenta se grabó sobre todo en París, donde músicos cameruneses y antillanos trabajaron juntos: el guadalupeño Jean-Claude Naimro, luego fundador de Kassav', grabó con Moni Bile. «Amie», «Essele Mba» y «African Typic Collection» sonaron mucho en el Caribe francófono e influyeron en el zouk. Y el zouk volvió a Camerún convertido en makassi, con Sam Fan Thomas.",
+    "desc": "El makossa nació en Duala a comienzos de los sesenta y desde los setenta se grabó sobre todo en París, donde músicos cameruneses y antillanos trabajaron juntos: el guadalupeño Jean-Claude Naimro, luego fundador de Kassav', grabó con Moni Bile. «Amie» y «Essele Mba», en la voz de Bebe Manga, y «African Typic Collection» sonaron mucho en el Caribe francófono e influyeron en el zouk. Y el zouk volvió a Camerún convertido en makassi, con Sam Fan Thomas.",
     "claves": [
       "París como estudio común",
-      "Kassav' · Moni Bile",
+      "Kassav' · Moni Bile · Bebe Manga",
       "Makassi"
     ],
     "cancion": {
@@ -1273,15 +1350,23 @@
     "fuente": "Montes Pizarro 2018, pp. 221-224",
     "titulo_en": "Makossa and zouk",
     "anos_en": "1970–1990",
-    "desc_en": "Makossa was born in Douala in the early 1960s and from the 1970s was recorded mostly in Paris, where Cameroonian and Antillean musicians worked side by side: the Guadeloupean Jean-Claude Naimro, later a founder of Kassav', recorded with Moni Bile. “Amie,” “Essele Mba,” and “African Typic Collection” were widely heard in the French-speaking Caribbean and influenced zouk. And zouk went back to Cameroon as makassi, with Sam Fan Thomas.",
+    "desc_en": "Makossa was born in Douala in the early 1960s and from the 1970s was recorded mostly in Paris, where Cameroonian and Antillean musicians worked side by side: the Guadeloupean Jean-Claude Naimro, later a founder of Kassav', recorded with Moni Bile. “Amie” and “Essele Mba,” sung by Bebe Manga, and “African Typic Collection” were widely heard in the French-speaking Caribbean and influenced zouk. And zouk went back to Cameroon as makassi, with Sam Fan Thomas.",
     "claves_en": [
       "Paris as a shared studio",
-      "Kassav' · Moni Bile",
+      "Kassav' · Moni Bile · Bebe Manga",
       "Makassi"
     ],
     "zoteroKeys": [
       "MontesPizarro2018"
-    ]
+    ],
+    "novedad": true,
+    "certeza": "A",
+    "limite": "El encuentro entre músicos cameruneses y antillanos ocurrió en París, que la línea no muestra.",
+    "limite_en": "Cameroonian and Antillean musicians met in Paris, which the line does not show.",
+    "respaldo": "una",
+    "contraste": "El nivel se apoya en Montes Pizarro, el libro que esta ficha ya citaba. Ninguna otra obra leída lo confirma.",
+    "contraste_en": "The level rests on Montes Pizarro, the book this card already cited. No other work read so far confirms it.",
+    "trazo": "intermedio"
   },
   {
     "id": "e39",
@@ -1316,7 +1401,14 @@
     ],
     "zoteroKeys": [
       "MontesPizarro2018"
-    ]
+    ],
+    "novedad": true,
+    "certeza": "A",
+    "limite": "El libro nombra Sudáfrica, no Johannesburgo.",
+    "limite_en": "The book names South Africa, not Johannesburg.",
+    "respaldo": "una",
+    "contraste": "El nivel se apoya en Montes Pizarro, el libro que esta ficha ya citaba. Ninguna otra obra leída lo confirma.",
+    "contraste_en": "The level rests on Montes Pizarro, the book this card already cited. No other work read so far confirms it."
   },
   {
     "id": "e40",
@@ -1352,5 +1444,495 @@
     "zoteroKeys": [
       "MontesPizarro2018"
     ]
+  },
+  {
+    "id": "e41",
+    "source": "paris",
+    "target": "cartagena-de-indias",
+    "curva": -0.14,
+    "titulo": "París, escala del disco africano",
+    "anos": "1989 y otros viajes sin fecha",
+    "desc": "La música africana del picó también pasó por Europa. Chica Geliz señala que esas obras se prensaban en París, Londres y Lisboa, y que cuando los muelles no bastaron hubo que viajar por ellas. Humberto Castillo cuenta 16 viajes a esas tres ciudades. Entre África y Cartagena hubo también capitales imperiales.",
+    "claves": [
+      "Prensaje en Europa",
+      "Humberto Castillo",
+      "Makossa · Soukous"
+    ],
+    "limite": "Un solo testimonio para los viajes. Lisboa no es todavía un puerto del mapa.",
+    "titulo_en": "Paris, a stopover for the African record",
+    "anos_en": "1989 and other undated trips",
+    "desc_en": "The African music heard on the picós also passed through Europe. Chica Geliz notes that these works were pressed in Paris, London, and Lisbon, and that when the docks were not enough, people had to travel for them. Humberto Castillo recalls 16 trips to those three cities. Between Africa and Cartagena there were also imperial capitals.",
+    "claves_en": [
+      "Pressed in Europe",
+      "Humberto Castillo",
+      "Makossa · Soukous"
+    ],
+    "limite_en": "A single testimony for the trips. Lisbon is not yet a port on this map.",
+    "respaldo": "parcial",
+    "contraste": "Gutiérrez Sierra (2013, p. 92) incluye a París entre los lugares que conectó el festival de 1982. El prensaje y los viajes de compra siguen con una sola fuente.",
+    "contraste_en": "Gutiérrez Sierra (2013, p. 92) lists Paris among the places connected by the 1982 festival. The pressing and the buying trips still rest on a single source.",
+    "source_nombre": "París",
+    "target_nombre": "Cartagena de Indias",
+    "epoca": 4,
+    "corriente": "discos",
+    "fuente": "Chica Geliz 2013, pp. 25-26",
+    "zoteroKeys": [
+      "ChicaGeliz2013"
+    ],
+    "certeza": "A",
+    "novedad": true
+  },
+  {
+    "id": "e42",
+    "source": "londres",
+    "target": "cartagena-de-indias",
+    "curva": -0.24,
+    "titulo": "Londres, la otra prensa del picó",
+    "anos": "1989 y otros viajes sin fecha",
+    "desc": "Londres fue, con París y Lisboa, una de las ciudades donde se prensaba la música africana que llegó a Cartagena. También figura entre los destinos de los 16 viajes que Humberto Castillo hizo a Europa en busca de discos.",
+    "claves": [
+      "Prensaje en Europa",
+      "Viajes de compra"
+    ],
+    "limite": "La fuente nombra las tres ciudades juntas: no dice qué discos salieron de cada una.",
+    "titulo_en": "London, the picó's other pressing plant",
+    "anos_en": "1989 and other undated trips",
+    "desc_en": "With Paris and Lisbon, London was one of the cities where the African music that reached Cartagena was pressed. It is also among the destinations of the 16 trips Humberto Castillo made to Europe in search of records.",
+    "claves_en": [
+      "Pressed in Europe",
+      "Buying trips"
+    ],
+    "limite_en": "The source names the three cities together: it does not say which records came from each.",
+    "respaldo": "una",
+    "contraste": "Una sola fuente. En cuatro obras publicadas que se revisaron para contrastarla no se halló ningún pasaje que la respalde.",
+    "contraste_en": "A single source. No supporting passage was found in four published works checked for this purpose.",
+    "source_nombre": "Londres",
+    "target_nombre": "Cartagena de Indias",
+    "epoca": 4,
+    "corriente": "discos",
+    "fuente": "Chica Geliz 2013, pp. 25-26",
+    "zoteroKeys": [
+      "ChicaGeliz2013"
+    ],
+    "certeza": "A",
+    "novedad": true
+  },
+  {
+    "id": "e43",
+    "source": "lagos",
+    "target": "cartagena-de-indias",
+    "curva": 0.12,
+    "titulo": "Lagos: el viaje por el exclusivo",
+    "anos": "1989",
+    "desc": "En 1989 Humberto Castillo extendió por primera vez a África uno de sus viajes europeos. Lagos fue una de las cuatro ciudades visitadas. Buscaba exclusivos para El Conde, el picó de Pacho Manjón, y para dos picós de Barranquilla, El Freddy y El Raspy.",
+    "claves": [
+      "Exclusivos",
+      "El Conde",
+      "El Freddy · El Raspy"
+    ],
+    "limite": "Documenta el viaje de compra. La fuente no dice que de Lagos salieran highlife o jùjú.",
+    "titulo_en": "Lagos: traveling for the exclusive",
+    "anos_en": "1989",
+    "desc_en": "In 1989 Humberto Castillo extended one of his European trips to Africa for the first time. Lagos was one of the four cities he visited. He was after exclusives for El Conde, Pacho Manjón's picó, and for two Barranquilla picós, El Freddy and El Raspy.",
+    "claves_en": [
+      "Exclusives",
+      "El Conde",
+      "El Freddy · El Raspy"
+    ],
+    "limite_en": "It documents the buying trip. The source does not say that highlife or jùjú came from Lagos.",
+    "respaldo": "parcial",
+    "contraste": "Wade (2002, p. 273) cuenta la highlife nigeriana entre las músicas que forman la champeta. No nombra Lagos ni el viaje de 1989, que siguen con una sola fuente.",
+    "contraste_en": "Wade (2002, p. 273) counts Nigerian highlife among the musics that make up champeta. He does not name Lagos or the 1989 trip, which still rest on a single source.",
+    "source_nombre": "Lagos",
+    "target_nombre": "Cartagena de Indias",
+    "epoca": 4,
+    "corriente": "discos",
+    "fuente": "Chica Geliz 2013, p. 26",
+    "zoteroKeys": [
+      "ChicaGeliz2013"
+    ],
+    "certeza": "A",
+    "novedad": true
+  },
+  {
+    "id": "e44",
+    "source": "duala",
+    "target": "cartagena-de-indias",
+    "curva": 0.05,
+    "titulo": "Duala: la makossa en el muelle",
+    "anos": "1989",
+    "desc": "Duala estuvo en el itinerario africano de Humberto Castillo en 1989. La makossa es, con el soukous, uno de los dos géneros que Chica Geliz destaca entre la música que llegaba de África a Cartagena.",
+    "claves": [
+      "Makossa",
+      "Viaje de 1989"
+    ],
+    "limite": "La visita y el género están documentados por separado: la makossa pudo llegar prensada en París.",
+    "titulo_en": "Douala: makossa at the docks",
+    "anos_en": "1989",
+    "desc_en": "Douala was on Humberto Castillo's African itinerary in 1989. Makossa is, with soukous, one of the two genres Chica Geliz singles out in the music that reached Cartagena from Africa.",
+    "claves_en": [
+      "Makossa",
+      "The 1989 trip"
+    ],
+    "limite_en": "The visit and the genre are documented separately: makossa may have arrived pressed in Paris.",
+    "respaldo": "una",
+    "contraste": "Una sola fuente. En cuatro obras publicadas que se revisaron para contrastarla no se halló ningún pasaje que la respalde.",
+    "contraste_en": "A single source. No supporting passage was found in four published works checked for this purpose.",
+    "source_nombre": "Duala",
+    "target_nombre": "Cartagena de Indias",
+    "epoca": 4,
+    "corriente": "discos",
+    "fuente": "Chica Geliz 2013, pp. 25-26",
+    "zoteroKeys": [
+      "ChicaGeliz2013"
+    ],
+    "certeza": "A",
+    "novedad": true
+  },
+  {
+    "id": "e45",
+    "source": "johannesburgo",
+    "target": "cartagena-de-indias",
+    "curva": -0.1,
+    "titulo": "Johannesburgo: seis viajes",
+    "anos": "desde 1989",
+    "desc": "Johannesburgo fue la ciudad africana a la que más volvió Humberto Castillo. La visitó en 1989 y los cinco viajes siguientes a África fueron exclusivamente allí, siempre tras los exclusivos de los picós de Cartagena y Barranquilla.",
+    "claves": [
+      "Seis viajes",
+      "Exclusivos"
+    ],
+    "limite": "Los cinco viajes posteriores no tienen fecha. La fuente no nombra el mbaqanga.",
+    "titulo_en": "Johannesburg: six trips",
+    "anos_en": "from 1989",
+    "desc_en": "Johannesburg was the African city Humberto Castillo returned to most. He visited it in 1989, and his next five trips to Africa went there alone, always in pursuit of exclusives for the picós of Cartagena and Barranquilla.",
+    "claves_en": [
+      "Six trips",
+      "Exclusives"
+    ],
+    "limite_en": "The five later trips are undated. The source does not name mbaqanga.",
+    "respaldo": "una",
+    "contraste": "Una sola fuente. En cuatro obras publicadas que se revisaron para contrastarla no se halló ningún pasaje que la respalde.",
+    "contraste_en": "A single source. No supporting passage was found in four published works checked for this purpose.",
+    "source_nombre": "Johannesburgo",
+    "target_nombre": "Cartagena de Indias",
+    "epoca": 4,
+    "corriente": "discos",
+    "fuente": "Chica Geliz 2013, p. 26",
+    "zoteroKeys": [
+      "ChicaGeliz2013"
+    ],
+    "certeza": "A",
+    "novedad": true
+  },
+  {
+    "id": "e46",
+    "source": "puerto-principe",
+    "target": "cartagena-de-indias",
+    "de_rotulo": "Haití",
+    "de_rotulo_en": "Haiti",
+    "curva": 0.3,
+    "titulo": "El konpa entra por los muelles",
+    "anos": "fecha por establecer",
+    "desc": "El konpa de Haití está entre las músicas del Caribe francófono y anglófono que comenzaron a llegar a Cartagena por los muelles. El picó fue también un archivo del Caribe.",
+    "claves": [
+      "Konpa",
+      "Muelles de Cartagena"
+    ],
+    "limite": "La fuente nombra Haití, no el puerto de salida. El arco se ancla en Puerto Príncipe solo para poder dibujarlo.",
+    "titulo_en": "Konpa comes in through the docks",
+    "anos_en": "date to be established",
+    "desc_en": "Haitian konpa is among the musics of the French- and English-speaking Caribbean that began to reach Cartagena through its docks. The picó was also an archive of the Caribbean.",
+    "claves_en": [
+      "Konpa",
+      "The docks of Cartagena"
+    ],
+    "limite_en": "The source names Haiti, not the port of departure. The arc is anchored in Port-au-Prince only so that it can be drawn.",
+    "respaldo": "parcial",
+    "contraste": "Wade (2002, p. 273) cuenta el konpa haitiano entre las músicas que forman la champeta, y Gutiérrez Sierra (2013, p. 92) incluye a Haití en la red del festival de 1982. La llegada por los muelles sigue con una sola fuente.",
+    "contraste_en": "Wade (2002, p. 273) counts Haitian konpa among the musics that make up champeta, and Gutiérrez Sierra (2013, p. 92) places Haiti in the network of the 1982 festival. Arrival through the docks still rests on a single source.",
+    "source_nombre": "Puerto Príncipe",
+    "target_nombre": "Cartagena de Indias",
+    "epoca": 4,
+    "corriente": "discos",
+    "fuente": "Chica Geliz 2013, p. 25",
+    "zoteroKeys": [
+      "ChicaGeliz2013"
+    ],
+    "certeza": "A",
+    "novedad": true,
+    "fecha_pendiente": true
+  },
+  {
+    "id": "e47",
+    "source": "kingston",
+    "target": "cartagena-de-indias",
+    "de_rotulo": "Jamaica",
+    "de_rotulo_en": "Jamaica",
+    "curva": -0.3,
+    "titulo": "Ska, mento y reggae en el puerto",
+    "anos": "fecha por establecer",
+    "desc": "El ska, el mento y el reggae de Jamaica llegaron a Cartagena por los muelles, junto con otras músicas del Caribe anglófono y francófono.",
+    "claves": [
+      "Ska · Mento · Reggae",
+      "Muelles de Cartagena"
+    ],
+    "limite": "La fuente nombra Jamaica, no el puerto de salida. Pudo haber escalas intermedias.",
+    "titulo_en": "Ska, mento, and reggae in the port",
+    "anos_en": "date to be established",
+    "desc_en": "Jamaican ska, mento, and reggae reached Cartagena through its docks, along with other musics of the English- and French-speaking Caribbean.",
+    "claves_en": [
+      "Ska · Mento · Reggae",
+      "The docks of Cartagena"
+    ],
+    "limite_en": "The source names Jamaica, not the port of departure. There may have been stops along the way.",
+    "respaldo": "parcial",
+    "contraste": "Wade (2002, p. 273) cuenta el reggae entre las músicas que forman la champeta, y Gutiérrez Sierra (2013, p. 92) incluye a Jamaica en la red del festival de 1982. El ska, el mento y la llegada por los muelles siguen con una sola fuente.",
+    "contraste_en": "Wade (2002, p. 273) counts reggae among the musics that make up champeta, and Gutiérrez Sierra (2013, p. 92) places Jamaica in the network of the 1982 festival. Ska, mento, and arrival through the docks still rest on a single source.",
+    "source_nombre": "Kingston",
+    "target_nombre": "Cartagena de Indias",
+    "epoca": 4,
+    "corriente": "discos",
+    "fuente": "Chica Geliz 2013, p. 25",
+    "zoteroKeys": [
+      "ChicaGeliz2013"
+    ],
+    "certeza": "A",
+    "novedad": true,
+    "fecha_pendiente": true
+  },
+  {
+    "id": "e48",
+    "source": "fort-de-france",
+    "target": "cartagena-de-indias",
+    "de_rotulo": "Martinica",
+    "de_rotulo_en": "Martinique",
+    "curva": 0.2,
+    "titulo": "El zouk llega al picó",
+    "anos": "fecha por establecer",
+    "desc": "El zouk de Martinica figura entre las músicas antillanas que entraron a Cartagena por los muelles.",
+    "claves": [
+      "Zouk",
+      "Muelles de Cartagena"
+    ],
+    "limite": "La fuente nombra Martinica, no el puerto de salida.",
+    "titulo_en": "Zouk reaches the picó",
+    "anos_en": "date to be established",
+    "desc_en": "Martinican zouk is among the Antillean musics that entered Cartagena through its docks.",
+    "claves_en": [
+      "Zouk",
+      "The docks of Cartagena"
+    ],
+    "limite_en": "The source names Martinique, not the port of departure.",
+    "respaldo": "una",
+    "contraste": "Una sola fuente. En cuatro obras publicadas que se revisaron para contrastarla no se halló ningún pasaje que la respalde.",
+    "contraste_en": "A single source. No supporting passage was found in four published works checked for this purpose.",
+    "source_nombre": "Fort-de-France",
+    "target_nombre": "Cartagena de Indias",
+    "epoca": 4,
+    "corriente": "discos",
+    "fuente": "Chica Geliz 2013, p. 25",
+    "zoteroKeys": [
+      "ChicaGeliz2013"
+    ],
+    "certeza": "A",
+    "novedad": true,
+    "fecha_pendiente": true
+  },
+  {
+    "id": "e49",
+    "source": "kingston",
+    "target": "canal-de-panama",
+    "de_rotulo": "Jamaica",
+    "de_rotulo_en": "Jamaica",
+    "a_rotulo": "Panamá",
+    "a_rotulo_en": "Panama",
+    "curva": 0.16,
+    "titulo": "El reggae aprende español en Panamá",
+    "anos": "desde los años 1970",
+    "desc": "Migrantes jamaiquinos llevaron su música a Panamá. En los años setenta, artistas panameños empezaron a grabar y a tocar lo que se llamó «Spanish reggae». En las dos décadas siguientes la pusieron al día con los ritmos del dancehall.",
+    "claves": [
+      "Migración jamaiquina",
+      "Spanish reggae",
+      "Dancehall"
+    ],
+    "limite": "La fuente nombra Jamaica y Panamá, no los puertos. El arco llega al Canal porque es el único punto panameño del mapa. No continúa la historia de los obreros kru de la década de 1880: comparten el lugar, no el proceso.",
+    "titulo_en": "Reggae learns Spanish in Panama",
+    "anos_en": "from the 1970s",
+    "desc_en": "Jamaican migrants took their music to Panama. In the 1970s Panamanian artists began to record and perform what was called “Spanish reggae.” Over the next two decades they updated it with dancehall rhythms.",
+    "claves_en": [
+      "Jamaican migration",
+      "Spanish reggae",
+      "Dancehall"
+    ],
+    "limite_en": "The source names Jamaica and Panama, not the ports. The arc ends at the Canal because it is the only Panamanian point on the map. It does not continue the story of the Kru workers of the 1880s: they share the place, not the process.",
+    "respaldo": "parcial",
+    "contraste": "Quintero Rivera (2009, p. 193) presenta a El General, panameño, como hijo de una mujer de ascendencia antillana anglófona. Respalda el vínculo antillano; no fecha en los años setenta las primeras grabaciones.",
+    "contraste_en": "Quintero Rivera (2009, p. 193) presents El General, a Panamanian, as the son of a woman of English-speaking Antillean descent. This supports the Antillean link; it does not date the first recordings to the 1970s.",
+    "source_nombre": "Kingston",
+    "target_nombre": "Canal de Panamá",
+    "epoca": 4,
+    "corriente": "cuerpos",
+    "fuente": "Stanley Niaah 2010, p. 185",
+    "zoteroKeys": [
+      "StanleyNiaah2010"
+    ],
+    "certeza": "A",
+    "novedad": true
+  },
+  {
+    "id": "e50",
+    "source": "canal-de-panama",
+    "target": "nueva-york",
+    "de_rotulo": "Panamá",
+    "de_rotulo_en": "Panama",
+    "curva": 0.2,
+    "titulo": "Del reggae en español al reggaetón",
+    "anos": "años 1980 y 1990",
+    "desc": "El reggae en español viajó con la migración latina a ciudades como Nueva York. Allí se encontró con raperos puertorriqueños, que ya conocían el dancehall por artistas como Shabba Ranks y Buju Banton. De ese encuentro salió una nueva relación musical.",
+    "claves": [
+      "Reggae en español",
+      "Raperos puertorriqueños",
+      "Reggaetón"
+    ],
+    "limite": "El encuentro ocurre en Nueva York: el mapa no dibuja un viaje directo de Panamá a San Juan. Daniel (2011, p. 93) explica el reggaetón de otro modo, como mezcla de son cubano y reggae jamaiquino.",
+    "titulo_en": "From Spanish reggae to reggaetón",
+    "anos_en": "1980s and 1990s",
+    "desc_en": "Spanish reggae traveled with Latino migration to cities such as New York. There it met Puerto Rican rappers, who already knew dancehall through artists such as Shabba Ranks and Buju Banton. A new musical relationship came out of that encounter.",
+    "claves_en": [
+      "Spanish reggae",
+      "Puerto Rican rappers",
+      "Reggaetón"
+    ],
+    "limite_en": "The encounter takes place in New York: the map does not draw a direct trip from Panama to San Juan. Daniel (2011, p. 93) explains reggaetón differently, as a blend of Cuban son and Jamaican reggae.",
+    "respaldo": "parcial",
+    "contraste": "Quintero Rivera (2009, pp. 193-194) sitúa el reggaetón entre Panamá y Puerto Rico, lo deriva del dancehall y habla de jóvenes de ambos lugares que habían vivido como emigrantes en Nueva York. Lo hace nacer del hip-hop; Stanley Niaah parte del reggae en español.",
+    "contraste_en": "Quintero Rivera (2009, pp. 193-194) places reggaetón between Panama and Puerto Rico, derives it from dancehall, and speaks of young people from both places who had lived as migrants in New York. He has it grow out of hip-hop; Stanley Niaah starts from Spanish reggae.",
+    "source_nombre": "Canal de Panamá",
+    "target_nombre": "Nueva York",
+    "epoca": 4,
+    "corriente": "cuerpos",
+    "fuente": "Stanley Niaah 2010, pp. 185-186",
+    "zoteroKeys": [
+      "StanleyNiaah2010"
+    ],
+    "certeza": "A",
+    "novedad": true
+  },
+  {
+    "id": "e51",
+    "source": "kingston",
+    "target": "johannesburgo",
+    "de_rotulo": "Jamaica",
+    "de_rotulo_en": "Jamaica",
+    "a_rotulo": "Sudáfrica",
+    "a_rotulo_en": "South Africa",
+    "curva": -0.12,
+    "titulo": "El dancehall llega al kwaito",
+    "anos": "desde los años 1990",
+    "desc": "El dancehall influyó en el kwaito, la música de la Sudáfrica posterior al apartheid. Junior Dread, líder del grupo Boom Shaka, cuenta que creció oyendo los discos de reggae de su tío, soldado del brazo armado del Congreso Nacional Africano.",
+    "claves": [
+      "Kwaito",
+      "Junior Dread · Boom Shaka",
+      "Dancehall"
+    ],
+    "limite": "Documenta influencia y escucha, no un viaje ni el camino de los discos. La autora también presenta kwaito y dancehall como desarrollos paralelos.",
+    "titulo_en": "Dancehall reaches kwaito",
+    "anos_en": "from the 1990s",
+    "desc_en": "Dancehall influenced kwaito, the music of post-apartheid South Africa. Junior Dread, leader of the group Boom Shaka, recalls growing up with the reggae records of his uncle, a soldier in the armed wing of the African National Congress.",
+    "claves_en": [
+      "Kwaito",
+      "Junior Dread · Boom Shaka",
+      "Dancehall"
+    ],
+    "limite_en": "It documents influence and listening, not a trip or the path the records took. The author also presents kwaito and dancehall as parallel developments.",
+    "respaldo": "parcial",
+    "contraste": "Henriques (2011, p. 127) cuenta el kwaito entre las músicas construidas sobre la base rítmica del reggae y el dub. El testimonio de Junior Dread sigue con una sola fuente.",
+    "contraste_en": "Henriques (2011, p. 127) counts kwaito among the musics built on the rhythmic foundation of reggae and dub. Junior Dread's testimony still rests on a single source.",
+    "source_nombre": "Kingston",
+    "target_nombre": "Johannesburgo",
+    "epoca": 4,
+    "corriente": "discos",
+    "fuente": "Stanley Niaah 2010, pp. 152, 177-179, 184",
+    "zoteroKeys": [
+      "StanleyNiaah2010"
+    ],
+    "certeza": "A",
+    "novedad": true
+  },
+  {
+    "target": "dominica",
+    "anos": "fecha por establecer",
+    "anos_en": "date to be established",
+    "respaldo": "una",
+    "id": "e52",
+    "source": "puerto-principe",
+    "de_rotulo": "Haití",
+    "de_rotulo_en": "Haiti",
+    "curva": 0.03,
+    "titulo": "La kadans se vuelve cadence-lypso",
+    "desc": "La kadans de Haití se mezcló con el calipso de Trinidad y dio en Dominica la cadence-lypso. Dominica tiene así un lugar propio en una historia que el mapa contaba desde Puerto Príncipe y Fort-de-France.",
+    "claves": [
+      "Kadans",
+      "Cadence-lypso"
+    ],
+    "limite": "La fuente no dice quién llevó la música, por qué medio ni cuándo. La corriente y la época son asignaciones provisionales de este mapa.",
+    "titulo_en": "Kadans becomes cadence-lypso",
+    "desc_en": "Haitian kadans blended with Trinidadian calypso and became cadence-lypso in Dominica. Dominica thus gains its own place in a story the map had told from Port-au-Prince and Fort-de-France.",
+    "claves_en": [
+      "Kadans",
+      "Cadence-lypso"
+    ],
+    "limite_en": "The source does not say who carried the music, by what means, or when. The current and the era are provisional assignments made by this map.",
+    "contraste": "La ruta «Konpa direk» ya atribuye un dato cercano a Guilbault (1993) y Manuel (1995), que falta cotejar. Quintero Rivera (2009, pp. 175-176) describe la cadence de otra manera, a partir de la biguine, y no nombra a Haití ni a Dominica.",
+    "contraste_en": "The “Konpa direk” route already attributes a related claim to Guilbault (1993) and Manuel (1995), still to be checked. Quintero Rivera (2009, pp. 175-176) describes cadence differently, starting from the biguine, and names neither Haiti nor Dominica.",
+    "source_nombre": "Puerto Príncipe",
+    "target_nombre": "Dominica",
+    "epoca": 4,
+    "corriente": "escenarios",
+    "fuente": "Daniel 2011, pp. 17, 93",
+    "zoteroKeys": [
+      "Daniel2011"
+    ],
+    "certeza": "A",
+    "novedad": true,
+    "fecha_pendiente": true
+  },
+  {
+    "target": "dominica",
+    "anos": "fecha por establecer",
+    "anos_en": "date to be established",
+    "respaldo": "una",
+    "id": "e53",
+    "source": "puerto-espana",
+    "de_rotulo": "Trinidad",
+    "de_rotulo_en": "Trinidad",
+    "curva": 0.25,
+    "titulo": "El calipso, la otra parte de la cadence-lypso",
+    "desc": "El calipso de Trinidad es la segunda música que nombra la fuente en el origen de la cadence-lypso de Dominica, junto con la kadans de Haití.",
+    "claves": [
+      "Calipso",
+      "Cadence-lypso"
+    ],
+    "limite": "La fuente no dice quién llevó la música, por qué medio ni cuándo. La corriente y la época son asignaciones provisionales de este mapa.",
+    "titulo_en": "Calypso, the other part of cadence-lypso",
+    "desc_en": "Trinidadian calypso is the second music the source names in the origin of Dominica's cadence-lypso, together with Haitian kadans.",
+    "claves_en": [
+      "Calypso",
+      "Cadence-lypso"
+    ],
+    "limite_en": "The source does not say who carried the music, by what means, or when. The current and the era are provisional assignments made by this map.",
+    "contraste": "En las obras consultadas no se halló otra que nombre el calipso en el origen de la cadence. Quintero Rivera (2009, pp. 175-176) describe la cadence de otra manera, a partir de la biguine, y no nombra a Haití ni a Dominica.",
+    "contraste_en": "Among the works consulted, no other was found to name calypso in the origin of cadence. Quintero Rivera (2009, pp. 175-176) describes cadence differently, starting from the biguine, and names neither Haiti nor Dominica.",
+    "source_nombre": "Puerto España",
+    "target_nombre": "Dominica",
+    "epoca": 4,
+    "corriente": "escenarios",
+    "fuente": "Daniel 2011, pp. 17, 93",
+    "zoteroKeys": [
+      "Daniel2011"
+    ],
+    "certeza": "A",
+    "novedad": true,
+    "fecha_pendiente": true
   }
 ]

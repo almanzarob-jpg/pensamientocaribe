@@ -11,11 +11,11 @@ mismo modelo.
 
 ## Archivos
 
-- **`nodes.json`** — 32 nodos (puertos; eran 24 en julio de 2026). Cada uno conserva sus campos originales
+- **`nodes.json`** — 33 nodos (puertos; eran 24 en julio de 2026). Cada uno conserva sus campos originales
   (`nombre`, `lat`, `lng`, `categoria`, `desc`/`desc_en`, `claves`, `cultura`,
   `cancion`, `fuente`) y añade `id` (slug estable) y `zoteroKeys`.
   Estado: solo 2 de los 24 declaran `fuente`. Completarlos es trabajo pendiente.
-- **`edges.json`** — 40 arcos (eran 26 en julio de 2026). Desde la versión 1.1.0 cada uno lleva `corriente`, el vehículo en que viajó la música. `source`/`target` apuntan al `id`
+- **`edges.json`** — 53 arcos (eran 26 en julio de 2026). `fecha_pendiente: true` declara una ruta sin fecha establecida; `certeza`, `limite` y `trazo` describen la prueba. Desde la versión 1.1.0 cada uno lleva `corriente`, el vehículo en que viajó la música. `source`/`target` apuntan al `id`
   del nodo, con `source_nombre`/`target_nombre` para lectura humana. Conserva
   `epoca`, `curva`, `titulo`, `anos`, `desc`, `claves`, `cancion`, `fuente`.
 - **`fuentes-sonora.json`** — **bibliografía única del mapa** (desde 17-oct-2026,

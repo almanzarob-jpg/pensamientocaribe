@@ -28,6 +28,10 @@ function renderizar(r, lang) {
   if (r.tipo === 'articulo') {
     return `${cabeza}${esc(r.titulo)}. <em>${esc(r.contenedor)}</em>, ${esc(r.numero)}.`;
   }
+  if (r.tipo === 'capitulo') {
+    const ed = esc(lang === 'en' ? r.editores_texto_en : r.editores_texto);
+    return `${cabeza}${esc(r.titulo)}. ${lang === 'en' ? 'In' : 'En'} ${ed}, <em>${esc(r.contenedor)}</em> (${esc(r.numero)}). ${esc(r.editorial)}.`;
+  }
   const t = esc(r.titulo);
   let s = `${cabeza}<em>${t}</em>`;
   if (r.editorial) s += (/[!?]$/.test(r.titulo) ? ' ' : '. ') + esc(r.editorial) + '.';

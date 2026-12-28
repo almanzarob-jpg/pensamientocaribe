@@ -132,6 +132,7 @@
       '<button type="button" class="filter-btn filter-btn--lectura" data-vv="ramajes" aria-pressed="false">&#10547; ' + t('Ramajes', 'Branchings') + '</button>' +
       '<button type="button" class="filter-btn filter-btn--lectura" data-vv="travesias" aria-pressed="false">&#9998; ' + t('Travesías de escucha', 'Listening journeys') + '</button>' +
       '<button type="button" class="filter-btn" data-vv="mar" aria-pressed="true">&#8776; ' + t('Mar de fondo', 'The sea beneath') + '</button>';
+    h += '<button type="button" class="filter-btn filter-btn--lectura" data-vv="novedades" aria-pressed="false">&#10022; ' + t('Novedades', 'What is new') + '</button>';
     barra.innerHTML = h;
     if (filtros && filtros.parentNode) filtros.parentNode.insertBefore(barra, filtros.nextSibling);
     var btnMar = barra.querySelector('[data-vv="mar"]');
@@ -140,6 +141,8 @@
       barra.querySelector('[data-vv="ramajes"]').setAttribute('aria-pressed', modo === 'ramaje' ? 'true' : 'false');
       barra.querySelector('[data-vv="travesias"]').setAttribute('aria-pressed', modo === 'travesia' ? 'true' : 'false');
     }
+    var marcarBase = marcarBarra;
+    marcarBarra = function () { marcarBase(); barra.querySelector('[data-vv="novedades"]').setAttribute('aria-pressed', modo === 'novedades' ? 'true' : 'false'); };
     barra.addEventListener('click', function (ev) {
       var b = ev.target.closest('button'); if (!b) return;
       var c = b.getAttribute('data-corr'), v = b.getAttribute('data-vv');
@@ -147,6 +150,7 @@
       else if (v === 'ramajes') verRamajes();
       else if (v === 'travesias') verTravesias();
       else if (v === 'mar') ponerMar(!marOn);
+      else if (v === 'novedades') verNovedades();
     });
 
     /* ── Piezas de panel ── */
@@ -155,11 +159,35 @@
     function ficha(r) {
       var c = corr[r.corriente], color = M.epocas[r.epoca].color;
       return '<h3 class="atlantico-panel-title">' + tx(r, 'titulo') + '</h3>' +
-        '<p class="atlantico-panel-sub">' + esc(M.nombreDisp(r.de)) + ' &harr; ' + esc(M.nombreDisp(r.a)) + ' &nbsp;·&nbsp; ' + tx(r, 'anos') + '</p>' +
+        '<p class="atlantico-panel-sub">' + esc(r.de_rotulo ? tx(r, 'de_rotulo') : M.nombreDisp(r.de)) + ' &harr; ' + esc(r.a_rotulo ? tx(r, 'a_rotulo') : M.nombreDisp(r.a)) + ' &nbsp;·&nbsp; ' + tx(r, 'anos') + '</p>' +
         '<p class="atlantico-panel-desc">' + tx(r, 'desc') + '</p>' +
         M.panelCancion(r.cancion) + M.panelTags(tx(r, 'claves'), color) +
         (c ? publico.lineaCorriente(r) : '') +
         (r.fuente ? '<p class="atlantico-panel-fuente">' + t('Fuente:', 'Source:') + ' ' + r.fuente + '</p>' : '');
+    }
+    function certeza(r) {
+      if (r.correccion) return '<p class="vaiven-certeza"><b>' + t('Corrección', 'Correction') + '</b> ' + esc(tx(r, 'correccion')) + '</p>';
+      if (r.ampliacion) return '<p class="vaiven-certeza"><b>' + t('Ampliación', 'Addition') + '</b> ' + esc(tx(r, 'ampliacion')) + '</p>';
+      if (r.precision) return '<p class="vaiven-certeza"><b>' + t('Precisión · nivel ', 'Clarification · level ') + r.precision_nivel + '</b> ' + esc(tx(r, 'precision')) + ' <b>' + t('Límite:', 'Limit:') + '</b> ' + esc(tx(r, 'limite')) + ' ' + t('El resto de la ficha sigue por cotejar.', 'The rest of the card is still to be checked.') + '</p>';
+      if (!r.certeza) return '<p class="vaiven-certeza vaiven-certeza--sin">' + t('Certeza documental: por cotejar', 'Documentary certainty: to be checked') + '</p>';
+      return '<p class="vaiven-certeza"><b>' + (r.trazo === 'intermedio' ? t('Nivel A · la línea muestra más de lo que consta', 'Level A · the line shows more than is documented') : r.certeza === 'A' ? t('Nivel A · conexión explícitamente documentada', 'Level A · explicitly documented connection') : t('Nivel B · conexión reconstruida', 'Level B · reconstructed connection')) + '</b> ' +
+        (r.limite ? t('Límite: ', 'Limit: ') + esc(tx(r, 'limite')) : '') + '</p>' +
+        (r.contraste ? '<p class="vaiven-certeza vaiven-certeza--' + r.respaldo + '"><b>' + (r.respaldo === 'parcial' ? t('Contraste · respaldo parcial de otra fuente', 'Cross-check · partial support from another source') : t('Contraste · sin segunda fuente', 'Cross-check · no second source')) + '</b> ' + esc(tx(r, 'contraste')) + '</p>' : '');
+    }
+    /* ── Novedades ── */
+    function verNovedades() {
+      entrar('novedades');
+      var ids = M.arcos.filter(function (a) { return a.rutaData.novedad; }).map(function (a) { return a.rutaData.id; });
+      pintar([], ids); vistaAtlantico();
+      M.mostrarPanel(cab('#C9A24D', t('Esta versión · ', 'This version · ') + (ids.length + 1) + ' ' + t('cambios', 'changes')) +
+        '<h3 class="atlantico-panel-title">' + t('Novedades', 'What is new') + '</h3>' +
+        '<p class="atlantico-panel-desc">' + t('Trece rutas nuevas, un puerto nuevo (Dominica), dos correcciones, una ampliación, tres precisiones y ocho rutas ya publicadas que se cotejaron con su fuente. Otras cuatro fichas dejan de hablar de raíces y nietos. El trazo continuo indica una conexión explícitamente documentada; el de raya y punto, una conexión documentada que no coincide del todo con la línea; el punteado, una ruta ya publicada que falta cotejar.', 'Thirteen new routes, one new port (Dominica), two corrections, one addition, three clarifications, and eight published routes checked against their source. Four other cards no longer speak of roots and grandchildren. A solid line marks an explicitly documented connection; a dash-dot line, a documented connection that does not fully match the line; a dotted one, a published route still to be checked.') + '</p>' + lista(ids, false));
+      alTodos('[data-ruta]', function (b) {
+        var rid = b.getAttribute('data-ruta'), a = arcoDe[rid];
+        pintar([rid], ids); M.volarAArco(a); M.navegarArco(a);
+        M.mostrarPanel(cab('#C9A24D', t('Novedades', 'What is new')) + volver(t('Novedades', 'What is new')) + ficha(a.rutaData));
+        var v = al('[data-vv="volver"]', verNovedades); if (v) v.focus({ preventScroll: true });
+      });
     }
     function lista(ids, conCancion) {
       return '<ul class="vaiven-lista">' + ids.map(function (id, i) {
@@ -229,7 +257,7 @@
       entrar('ramaje'); pintar([], []); vistaAtlantico();
       M.mostrarPanel(cab('#E8935A', t('Ramajes', 'Branchings')) +
         '<h3 class="atlantico-panel-title">' + t('Más ramas que raíces, puesto en movimiento', 'More branches than roots, set in motion') + '</h3>' +
-        '<p class="atlantico-panel-desc">' + t('Un puerto que recibe una música después la emite convertida en otra. Los ramajes siguen esa cadena con rutas que ya están en el mapa: cada eslabón tiene su fuente, y leerlos juntos es la tesis de Montes Pizarro hecha recorrido.', 'A port that receives a music later sends it out transformed into another. The branchings follow that chain through routes already on the map: each link has its source, and reading them together is Montes Pizarro\'s thesis turned into a journey.') + '</p>' +
+        '<p class="atlantico-panel-desc">' + t('Un puerto que recibe una música después la emite convertida en otra. Los ramajes siguen esa cadena con rutas que ya están en el mapa: cada eslabón remite a su ficha, y leerlos juntos es la tesis de Montes Pizarro hecha recorrido.', 'A port that receives a music later sends it out transformed into another. The branchings follow that chain through routes already on the map: each link leads to its card, and reading them together is Montes Pizarro\'s thesis turned into a journey.') + '</p>' +
         '<div class="vaiven-menu">' + D.ramajes.map(function (x) {
           return '<button type="button" data-id="' + x.id + '"><b>' + esc(tx(x, 'nombre')) + '</b><span>' + esc(cadena(x)) + '</span><small>' + esc(tx(x, 'anos')) + '</small></button>';
         }).join('') + '</div>');
@@ -307,7 +335,7 @@
     /* ── Lo que el mapa principal le pide al módulo ── */
     publico.lineaCorriente = function (r) {
       var c = corr[r.corriente]; if (!c) return '';
-      return '<p class="vaiven-corriente"><span style="background:' + c.color + '"></span>' + t('Corriente', 'Current') + ' · ' + esc(tx(c, 'nombre')) + ' <em>' + esc(tx(c, 'desc')) + '</em></p>';
+      return '<p class="vaiven-corriente"><span style="background:' + c.color + '"></span>' + t('Corriente', 'Current') + ' · ' + esc(tx(c, 'nombre')) + ' <em>' + esc(tx(c, 'desc')) + '</em></p>' + certeza(r);
     };
     publico.notaUmbral = function () {
       return '<p class="vaiven-nota">' + t('En el mapa quedan encendidas la corriente de Canarias y la Norecuatorial, que corren de la costa africana hacia las Antillas. Vientos y corrientes marcaron el rumbo de la trata (Eltis y Richardson 2010).', 'On the map the Canary Current and the North Equatorial Current stay lit; they run from the African coast toward the Antilles. Winds and currents set the course of the trade (Eltis & Richardson 2010).') + '</p>';

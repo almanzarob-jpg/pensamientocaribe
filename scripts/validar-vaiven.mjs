@@ -31,7 +31,7 @@ for (const r of rutas) {
   if (r.source_nombre !== n(r.source) || r.target_nombre !== n(r.target)) err(`${r.id}: source_nombre/target_nombre no coinciden con los puertos.`);
   if (!idCorr.has(r.corriente)) err(`${r.id}: corriente «${r.corriente}» no está en lecturas.json.`);
   if (!r.fuente) err(`${r.id}: ruta sin fuente.`);
-  if (!/\d{4}/.test(String(r.anos))) err(`${r.id}: «anos» sin un año de cuatro cifras; la travesía no puede ordenarla.`);
+  if (!r.fecha_pendiente && !/\d{4}/.test(String(r.anos))) err(`${r.id}: «anos» sin un año de cuatro cifras; la travesía no puede ordenarla.`);
   for (const k of ['titulo', 'anos', 'desc', 'claves']) if (!r[k + '_en']) err(`${r.id}: falta ${k}_en.`);
   if (titulos.has(r.titulo)) err(`${r.id}: título repetido; el enlace #ruta= dejaría de ser único.`);
   titulos.add(r.titulo);

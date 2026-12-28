@@ -93,3 +93,11 @@
 @media (prefers-reduced-motion: reduce) {
   .caribe-leaflet-map path.vaiven-giro { animation: none; }
 }
+
+/* Certeza documental */
+.vaiven-certeza { margin: 12px 0 0; padding: 9px 12px; border-left: 2px solid #C9A24D; background: rgba(201,162,77,.09); font-size: .84rem; line-height: 1.5; }
+.vaiven-certeza b { display: block; color: #C9A24D; font-weight: 600; }
+.vaiven-certeza--parcial, .vaiven-certeza--una { margin-top: 8px; border-left-color: #58A9B4; background: rgba(88,169,180,.08); }
+.vaiven-certeza--parcial b, .vaiven-certeza--una b { color: #7CC3CC; }
+.vaiven-certeza--una { border-left-style: dashed; background: none; }
+.vaiven-certeza--sin { border-left-style: dotted; background: none; opacity: .75; }

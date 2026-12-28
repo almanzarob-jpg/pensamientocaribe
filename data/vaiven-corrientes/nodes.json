@@ -364,14 +364,14 @@
     "lat": 48.8566,
     "lng": 2.3522,
     "categoria": "Diáspora del Norte",
-    "desc": "Encrucijada de la négritude y de Présence Africaine (1947). En los años 80 sus estudios grabaron el soukous y el zouk que circularon por África y el Caribe.",
+    "desc": "Encrucijada de la négritude, desde los años treinta, y de Présence Africaine, fundada en 1947. En los años 80 sus estudios grabaron el soukous y el zouk que circularon por África y el Caribe.",
     "claves": [
       "Présence Africaine",
       "Négritude",
       "Estudios del soukous"
     ],
     "cultura": "Négritude · Soukous parisino · Zouk",
-    "desc_en": "Crossroads of négritude and of Présence Africaine (1947). In the 1980s its studios recorded the soukous and zouk that circulated through Africa and the Caribbean.",
+    "desc_en": "Crossroads of négritude, from the 1930s, and of Présence Africaine, founded in 1947. In the 1980s its studios recorded the soukous and zouk that circulated through Africa and the Caribbean.",
     "claves_en": [
       "Présence Africaine",
       "Négritude",
@@ -889,5 +889,29 @@
     "zoteroKeys": [
       "MontesPizarro2018"
     ]
+  },
+  {
+    "id": "dominica",
+    "nombre": "Dominica",
+    "pais": "Antillas Menores",
+    "pais_en": "Lesser Antilles",
+    "lat": 15.43,
+    "lng": -61.38,
+    "categoria": "Gran Caribe",
+    "desc": "En Dominica, la kadans de Haití y el calipso de Trinidad se convirtieron en cadence-lypso. Bell's Combo, de Dominica, asistió a la primera versión del festival de música del Caribe de Cartagena. Las fuentes nombran la isla y no un puerto: el punto está puesto en su centro.",
+    "claves": [
+      "Cadence-lypso",
+      "Bell's Combo"
+    ],
+    "cultura": "Cadence-lypso",
+    "desc_en": "In Dominica, Haitian kadans and Trinidadian calypso became cadence-lypso. Bell's Combo, from Dominica, attended the first edition of Cartagena's Caribbean music festival. The sources name the island, not a port: the point sits at its center.",
+    "claves_en": [
+      "Cadence-lypso",
+      "Bell's Combo"
+    ],
+    "cultura_en": "Cadence-lypso",
+    "fuente": "Daniel 2011, pp. 17, 93 · Chica Geliz 2013, p. 32",
+    "zoteroKeys": [],
+    "novedad": true
   }
 ]
