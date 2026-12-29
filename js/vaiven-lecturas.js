@@ -44,7 +44,7 @@
     M.arcos.forEach(function (a) { if (a.rutaData && a.rutaData.id) arcoDe[a.rutaData.id] = a; });
     D.corrientes.forEach(function (c) { corr[c.id] = c; rutasDe[c.id] = []; });
     M.arcos.forEach(function (a) { var k = a.rutaData.corriente; if (rutasDe[k]) rutasDe[k].push(a.rutaData.id); });
-    function anoDe(id) { var m = String(arcoDe[id].rutaData.anos).match(/\d{4}/); return m ? +m[0] : 0; }
+    function anoDe(id) { var m = String(arcoDe[id].rutaData.anos).match(/\d{4}/); return m ? +m[0] : 9999; }   // sin fecha: al final de la lista
     Object.keys(rutasDe).forEach(function (k) { rutasDe[k].sort(function (a, b) { return anoDe(a) - anoDe(b); }); });
     var nodoDe = {}; M.nodos.forEach(function (n) { nodoDe[n.nombre] = n; });
 
