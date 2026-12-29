@@ -99,16 +99,62 @@
         a.setStyle({ color: colorArco(a), opacity: v ? 0.95 : b ? 0.6 : (hay ? 0.07 : 0.65), weight: v ? 3.5 : b ? 2.2 : (hay ? 1.2 : 2) });
         if (v || b) { ver[a.rutaData.de] = 1; ver[a.rutaData.a] = 1; if (a.bringToFront && v) a.bringToFront(); }
       });
-      rotulos.clearLayers();
-      Object.keys(ver).forEach(function (nombre) {
-        var n = nodoDe[nombre]; if (!n) return;
-        var izq = n.lng < -58 && n.lng > -95;
-        L.tooltip({ permanent: true, interactive: false, direction: izq ? 'left' : 'right', offset: [izq ? -9 : 9, 0], className: 'vaiven-rotulo' })
-          .setLatLng([n.lat, n.lng]).setContent(esc(M.nombreDisp(n.nombre))).addTo(rotulos);
+      nombrar(Object.keys(ver).filter(function (k) { return nodoDe[k]; }));
+    }
+    /* Rótulos sin choques: cada nombre busca el hueco libre más cercano a su puerto y,
+       si queda apartado, una línea fina lo une a él. Se recalcula al mover o acercar. */
+    var nombrados = [];
+    function nombrar(lista) { nombrados = lista; colocar(); }
+    function colocar() {
+      rotulos.clearLayers(); if (!nombrados.length) return;
+      var tam = map.getSize(), caja = map.getContainer(), ref = caja.getBoundingClientRect(), H = 17, fijos = [];
+      var regla = document.createElement('span'); regla.className = 'vaiven-rotulo-puerto'; regla.style.visibility = 'hidden'; caja.appendChild(regla);
+      var bot = caja.parentNode.querySelector('.zc'), rb = bot && bot.getBoundingClientRect();
+      if (rb && rb.width) fijos.push([rb.left - ref.left - 4, rb.top - ref.top - 4, rb.right - ref.left + 4, rb.bottom - ref.top + 4]);
+      var puntos = M.nodos.map(function (n) { return map.latLngToContainerPoint([n.lat, n.lng]); });
+      var xs = nombrados.map(function (k) {
+        var n = nodoDe[k], p = map.latLngToContainerPoint([n.lat, n.lng]); regla.textContent = M.nombreDisp(k);
+        return { n: n, p: p, w: Math.ceil(regla.getBoundingClientRect().width) + 4, izq: n.lng < -58 && n.lng > -95 };
+      }).filter(function (x) { return x.p.x > 0 && x.p.y > 0 && x.p.x < tam.x && x.p.y < tam.y; });
+      caja.removeChild(regla);
+      function pisa(a, b) { return Math.max(0, Math.min(a[2], b[2]) - Math.max(a[0], b[0])) * Math.max(0, Math.min(a[3], b[3]) - Math.max(a[1], b[1])); }
+      xs.forEach(function (x) {
+        x.vecinos = xs.filter(function (y) { return Math.abs(x.p.x - y.p.x) < 90 && Math.abs(x.p.y - y.p.y) < 40; }).length;
+        x.op = [];
+        [11, 22, 36, 52, 70, 90].forEach(function (d) {
+          for (var i = 0; i < 16; i++) {
+            var g = i * Math.PI / 8, ux = Math.cos(g), uy = Math.sin(g), cx = x.p.x + ux * (d + Math.abs(ux) * x.w / 2), cy = x.p.y + uy * (d + Math.abs(uy) * H / 2);
+            var r = [cx - x.w / 2, cy - H / 2, cx + x.w / 2, cy + H / 2];
+            if (r[0] < 3 || r[1] < 3 || r[2] > tam.x - 3 || r[3] > tam.y - 20) continue;
+            var coste = d - 11 + (1 - (x.izq ? -ux : ux)) * 7 + Math.abs(uy) * 3;
+            fijos.forEach(function (f) { coste += pisa(r, f) * 5; });
+            puntos.forEach(function (q) { coste += pisa(r, [q.x - 7, q.y - 7, q.x + 7, q.y + 7]) * 0.6; });
+            x.op.push({ r: r, c: coste, d: d, x: ux, y: uy });
+          }
+        });
+      });
+      xs = xs.filter(function (x) { return x.op.length; }).sort(function (a, b) { return b.vecinos - a.vecinos; });
+      function choque(x, r) { return xs.reduce(function (s, y) { return y === x || !y.v ? s : s + pisa(r, y.v.r); }, 0); }
+      for (var vuelta = 0; vuelta < 4; vuelta++) xs.forEach(function (x) {
+        var mejor = Infinity, v = null;
+        x.op.forEach(function (o) { if (o.c >= mejor) return; var c = o.c + choque(x, o.r) * 5; if (c < mejor) { mejor = c; v = o; } });
+        x.v = v;
+      });
+      xs.forEach(function (x) { if (choque(x, x.v.r) > 12) x.v = null; });   /* sin hueco: aparece al acercarse */
+      xs.forEach(function (x) {
+        if (!x.v) return;
+        var o = x.v, linea = '';
+        if (o.d > 22) {
+          var fx = Math.max(o.r[0], Math.min(x.p.x, o.r[2])) - x.p.x, fy = Math.max(o.r[1] + 3, Math.min(x.p.y, o.r[3] - 3)) - x.p.y;
+          linea = '<i style="width:' + Math.max(0, Math.sqrt(fx * fx + fy * fy) - 1).toFixed(1) + 'px;transform:rotate(' + Math.atan2(fy, fx).toFixed(3) + 'rad)"></i>';
+        }
+        L.marker([x.n.lat, x.n.lng], { interactive: false, keyboard: false, pane: 'tooltipPane', icon: L.divIcon({ className: 'vaiven-rotulo-ancla', iconSize: [0, 0], iconAnchor: [0, 0],
+          html: linea + '<span class="vaiven-rotulo-puerto" style="left:' + (o.r[0] + 2 - x.p.x).toFixed(1) + 'px;top:' + (o.r[1] - x.p.y).toFixed(1) + 'px">' + esc(M.nombreDisp(x.n.nombre)) + '</span>' }) }).addTo(rotulos);
       });
     }
+    map.on('moveend zoomend resize', colocar);
     function soltar() {   /* vuelve al mapa en reposo, con los colores de época */
-      modo = null; selCorr = null; rotulos.clearLayers(); pasaje(false); M.detenerNavio();
+      modo = null; selCorr = null; nombrar([]); pasaje(false); M.detenerNavio();
       M.arcos.forEach(function (a) { a.setStyle({ color: M.epocas[a.rutaData.epoca].color }); });
       marcarBarra();
     }
@@ -132,7 +178,6 @@
       '<button type="button" class="filter-btn filter-btn--lectura" data-vv="ramajes" aria-pressed="false">&#10547; ' + t('Ramajes', 'Branchings') + '</button>' +
       '<button type="button" class="filter-btn filter-btn--lectura" data-vv="travesias" aria-pressed="false">&#9998; ' + t('Travesías de escucha', 'Listening journeys') + '</button>' +
       '<button type="button" class="filter-btn" data-vv="mar" aria-pressed="true">&#8776; ' + t('Mar de fondo', 'The sea beneath') + '</button>';
-    h += '<button type="button" class="filter-btn filter-btn--lectura" data-vv="novedades" aria-pressed="false">&#10022; ' + t('Novedades', 'What is new') + '</button>';
     barra.innerHTML = h;
     if (filtros && filtros.parentNode) filtros.parentNode.insertBefore(barra, filtros.nextSibling);
     var btnMar = barra.querySelector('[data-vv="mar"]');
@@ -141,8 +186,6 @@
       barra.querySelector('[data-vv="ramajes"]').setAttribute('aria-pressed', modo === 'ramaje' ? 'true' : 'false');
       barra.querySelector('[data-vv="travesias"]').setAttribute('aria-pressed', modo === 'travesia' ? 'true' : 'false');
     }
-    var marcarBase = marcarBarra;
-    marcarBarra = function () { marcarBase(); barra.querySelector('[data-vv="novedades"]').setAttribute('aria-pressed', modo === 'novedades' ? 'true' : 'false'); };
     barra.addEventListener('click', function (ev) {
       var b = ev.target.closest('button'); if (!b) return;
       var c = b.getAttribute('data-corr'), v = b.getAttribute('data-vv');
@@ -150,7 +193,6 @@
       else if (v === 'ramajes') verRamajes();
       else if (v === 'travesias') verTravesias();
       else if (v === 'mar') ponerMar(!marOn);
-      else if (v === 'novedades') verNovedades();
     });
 
     /* ── Piezas de panel ── */
@@ -173,21 +215,6 @@
       return '<p class="vaiven-certeza"><b>' + (r.trazo === 'intermedio' ? t('Nivel A · la línea muestra más de lo que consta', 'Level A · the line shows more than is documented') : r.certeza === 'A' ? t('Nivel A · conexión explícitamente documentada', 'Level A · explicitly documented connection') : t('Nivel B · conexión reconstruida', 'Level B · reconstructed connection')) + '</b> ' +
         (r.limite ? t('Límite: ', 'Limit: ') + esc(tx(r, 'limite')) : '') + '</p>' +
         (r.contraste ? '<p class="vaiven-certeza vaiven-certeza--' + r.respaldo + '"><b>' + (r.respaldo === 'parcial' ? t('Contraste · respaldo parcial de otra fuente', 'Cross-check · partial support from another source') : t('Contraste · sin segunda fuente', 'Cross-check · no second source')) + '</b> ' + esc(tx(r, 'contraste')) + '</p>' : '');
-    }
-    /* ── Novedades ── */
-    function verNovedades() {
-      entrar('novedades');
-      var ids = M.arcos.filter(function (a) { return a.rutaData.novedad; }).map(function (a) { return a.rutaData.id; });
-      pintar([], ids); vistaAtlantico();
-      M.mostrarPanel(cab('#C9A24D', t('Esta versión · ', 'This version · ') + (ids.length + 1) + ' ' + t('cambios', 'changes')) +
-        '<h3 class="atlantico-panel-title">' + t('Novedades', 'What is new') + '</h3>' +
-        '<p class="atlantico-panel-desc">' + t('Trece rutas nuevas, un puerto nuevo (Dominica), dos correcciones, una ampliación, tres precisiones y ocho rutas ya publicadas que se cotejaron con su fuente. Otras cuatro fichas dejan de hablar de raíces y nietos. El trazo continuo indica una conexión explícitamente documentada; el de raya y punto, una conexión documentada que no coincide del todo con la línea; el punteado, una ruta ya publicada que falta cotejar.', 'Thirteen new routes, one new port (Dominica), two corrections, one addition, three clarifications, and eight published routes checked against their source. Four other cards no longer speak of roots and grandchildren. A solid line marks an explicitly documented connection; a dash-dot line, a documented connection that does not fully match the line; a dotted one, a published route still to be checked.') + '</p>' + lista(ids, false));
-      alTodos('[data-ruta]', function (b) {
-        var rid = b.getAttribute('data-ruta'), a = arcoDe[rid];
-        pintar([rid], ids); M.volarAArco(a); M.navegarArco(a);
-        M.mostrarPanel(cab('#C9A24D', t('Novedades', 'What is new')) + volver(t('Novedades', 'What is new')) + ficha(a.rutaData));
-        var v = al('[data-vv="volver"]', verNovedades); if (v) v.focus({ preventScroll: true });
-      });
     }
     function lista(ids, conCancion) {
       return '<ul class="vaiven-lista">' + ids.map(function (id, i) {

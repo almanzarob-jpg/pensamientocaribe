@@ -94,6 +94,10 @@
   .caribe-leaflet-map path.vaiven-giro { animation: none; }
 }
 
+/* Nombres de puerto sin choques */
+.vaiven-rotulo-ancla { pointer-events: none; }
+.vaiven-rotulo-puerto { position: absolute; white-space: nowrap; font: 500 12px/17px var(--ff-body, sans-serif); color: #F5EDDD; text-shadow: 0 0 3px #000, 0 0 3px #000, 0 1px 4px #000; pointer-events: none; }
+.vaiven-rotulo-ancla i { position: absolute; left: 0; top: 0; height: 1px; background: rgba(245,237,221,.55); transform-origin: 0 50%; }
 /* Certeza documental */
 .vaiven-certeza { margin: 12px 0 0; padding: 9px 12px; border-left: 2px solid #C9A24D; background: rgba(201,162,77,.09); font-size: .84rem; line-height: 1.5; }
 .vaiven-certeza b { display: block; color: #C9A24D; font-weight: 600; }
