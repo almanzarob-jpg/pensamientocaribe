@@ -106,7 +106,7 @@
       "fenomenos_asignados": ["filosofia_afrocaribena", "teoria_de_la_creolizacion"],
       "fundamento": "Funda el campo como campo y distingue sus corrientes historicista y poeticista: interviene en la delimitación, no solo se inscribe.", "estado": "propuesto" },
 
-    { "id": "curiel", "f_heredado": ["cuerpo_erotica", "colonialidad"],
+    { "id": "curiel", "f_heredado": ["cuerpo_erotica", "colonialidad", "soberanias"],
       "fenomenos_asignados": ["nacion_heterosexual", "critica_del_saber_colonial"],
       "fundamento": "La nación fundada como heterosexual y blanca, con género, raza y colonialidad como un mismo dispositivo.", "estado": "propuesto" },
 
