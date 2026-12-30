@@ -44,7 +44,7 @@
     M.arcos.forEach(function (a) { if (a.rutaData && a.rutaData.id) arcoDe[a.rutaData.id] = a; });
     D.corrientes.forEach(function (c) { corr[c.id] = c; rutasDe[c.id] = []; });
     M.arcos.forEach(function (a) { var k = a.rutaData.corriente; if (rutasDe[k]) rutasDe[k].push(a.rutaData.id); });
-    function anoDe(id) { var m = String(arcoDe[id].rutaData.anos).match(/\d{4}/); return m ? +m[0] : 0; }
+    function anoDe(id) { var m = String(arcoDe[id].rutaData.anos).match(/\d{4}/); return m ? +m[0] : 9999; }   // sin fecha: al final de la lista
     Object.keys(rutasDe).forEach(function (k) { rutasDe[k].sort(function (a, b) { return anoDe(a) - anoDe(b); }); });
     var nodoDe = {}; M.nodos.forEach(function (n) { nodoDe[n.nombre] = n; });
 
@@ -99,16 +99,62 @@
         a.setStyle({ color: colorArco(a), opacity: v ? 0.95 : b ? 0.6 : (hay ? 0.07 : 0.65), weight: v ? 3.5 : b ? 2.2 : (hay ? 1.2 : 2) });
         if (v || b) { ver[a.rutaData.de] = 1; ver[a.rutaData.a] = 1; if (a.bringToFront && v) a.bringToFront(); }
       });
-      rotulos.clearLayers();
-      Object.keys(ver).forEach(function (nombre) {
-        var n = nodoDe[nombre]; if (!n) return;
-        var izq = n.lng < -58 && n.lng > -95;
-        L.tooltip({ permanent: true, interactive: false, direction: izq ? 'left' : 'right', offset: [izq ? -9 : 9, 0], className: 'vaiven-rotulo' })
-          .setLatLng([n.lat, n.lng]).setContent(esc(M.nombreDisp(n.nombre))).addTo(rotulos);
+      nombrar(Object.keys(ver).filter(function (k) { return nodoDe[k]; }));
+    }
+    /* Rótulos sin choques: cada nombre busca el hueco libre más cercano a su puerto y,
+       si queda apartado, una línea fina lo une a él. Se recalcula al mover o acercar. */
+    var nombrados = [];
+    function nombrar(lista) { nombrados = lista; colocar(); }
+    function colocar() {
+      rotulos.clearLayers(); if (!nombrados.length) return;
+      var tam = map.getSize(), caja = map.getContainer(), ref = caja.getBoundingClientRect(), H = 17, fijos = [];
+      var regla = document.createElement('span'); regla.className = 'vaiven-rotulo-puerto'; regla.style.visibility = 'hidden'; caja.appendChild(regla);
+      var bot = caja.parentNode.querySelector('.zc'), rb = bot && bot.getBoundingClientRect();
+      if (rb && rb.width) fijos.push([rb.left - ref.left - 4, rb.top - ref.top - 4, rb.right - ref.left + 4, rb.bottom - ref.top + 4]);
+      var puntos = M.nodos.map(function (n) { return map.latLngToContainerPoint([n.lat, n.lng]); });
+      var xs = nombrados.map(function (k) {
+        var n = nodoDe[k], p = map.latLngToContainerPoint([n.lat, n.lng]); regla.textContent = M.nombreDisp(k);
+        return { n: n, p: p, w: Math.ceil(regla.getBoundingClientRect().width) + 4, izq: n.lng < -58 && n.lng > -95 };
+      }).filter(function (x) { return x.p.x > 0 && x.p.y > 0 && x.p.x < tam.x && x.p.y < tam.y; });
+      caja.removeChild(regla);
+      function pisa(a, b) { return Math.max(0, Math.min(a[2], b[2]) - Math.max(a[0], b[0])) * Math.max(0, Math.min(a[3], b[3]) - Math.max(a[1], b[1])); }
+      xs.forEach(function (x) {
+        x.vecinos = xs.filter(function (y) { return Math.abs(x.p.x - y.p.x) < 90 && Math.abs(x.p.y - y.p.y) < 40; }).length;
+        x.op = [];
+        [11, 22, 36, 52, 70, 90].forEach(function (d) {
+          for (var i = 0; i < 16; i++) {
+            var g = i * Math.PI / 8, ux = Math.cos(g), uy = Math.sin(g), cx = x.p.x + ux * (d + Math.abs(ux) * x.w / 2), cy = x.p.y + uy * (d + Math.abs(uy) * H / 2);
+            var r = [cx - x.w / 2, cy - H / 2, cx + x.w / 2, cy + H / 2];
+            if (r[0] < 3 || r[1] < 3 || r[2] > tam.x - 3 || r[3] > tam.y - 20) continue;
+            var coste = d - 11 + (1 - (x.izq ? -ux : ux)) * 7 + Math.abs(uy) * 3;
+            fijos.forEach(function (f) { coste += pisa(r, f) * 5; });
+            puntos.forEach(function (q) { coste += pisa(r, [q.x - 7, q.y - 7, q.x + 7, q.y + 7]) * 0.6; });
+            x.op.push({ r: r, c: coste, d: d, x: ux, y: uy });
+          }
+        });
+      });
+      xs = xs.filter(function (x) { return x.op.length; }).sort(function (a, b) { return b.vecinos - a.vecinos; });
+      function choque(x, r) { return xs.reduce(function (s, y) { return y === x || !y.v ? s : s + pisa(r, y.v.r); }, 0); }
+      for (var vuelta = 0; vuelta < 4; vuelta++) xs.forEach(function (x) {
+        var mejor = Infinity, v = null;
+        x.op.forEach(function (o) { if (o.c >= mejor) return; var c = o.c + choque(x, o.r) * 5; if (c < mejor) { mejor = c; v = o; } });
+        x.v = v;
+      });
+      xs.forEach(function (x) { if (choque(x, x.v.r) > 12) x.v = null; });   /* sin hueco: aparece al acercarse */
+      xs.forEach(function (x) {
+        if (!x.v) return;
+        var o = x.v, linea = '';
+        if (o.d > 22) {
+          var fx = Math.max(o.r[0], Math.min(x.p.x, o.r[2])) - x.p.x, fy = Math.max(o.r[1] + 3, Math.min(x.p.y, o.r[3] - 3)) - x.p.y;
+          linea = '<i style="width:' + Math.max(0, Math.sqrt(fx * fx + fy * fy) - 1).toFixed(1) + 'px;transform:rotate(' + Math.atan2(fy, fx).toFixed(3) + 'rad)"></i>';
+        }
+        L.marker([x.n.lat, x.n.lng], { interactive: false, keyboard: false, pane: 'tooltipPane', icon: L.divIcon({ className: 'vaiven-rotulo-ancla', iconSize: [0, 0], iconAnchor: [0, 0],
+          html: linea + '<span class="vaiven-rotulo-puerto" style="left:' + (o.r[0] + 2 - x.p.x).toFixed(1) + 'px;top:' + (o.r[1] - x.p.y).toFixed(1) + 'px">' + esc(M.nombreDisp(x.n.nombre)) + '</span>' }) }).addTo(rotulos);
       });
     }
+    map.on('moveend zoomend resize', colocar);
     function soltar() {   /* vuelve al mapa en reposo, con los colores de época */
-      modo = null; selCorr = null; rotulos.clearLayers(); pasaje(false); M.detenerNavio();
+      modo = null; selCorr = null; nombrar([]); pasaje(false); M.detenerNavio();
       M.arcos.forEach(function (a) { a.setStyle({ color: M.epocas[a.rutaData.epoca].color }); });
       marcarBarra();
     }
@@ -155,11 +201,20 @@
     function ficha(r) {
       var c = corr[r.corriente], color = M.epocas[r.epoca].color;
       return '<h3 class="atlantico-panel-title">' + tx(r, 'titulo') + '</h3>' +
-        '<p class="atlantico-panel-sub">' + esc(M.nombreDisp(r.de)) + ' &harr; ' + esc(M.nombreDisp(r.a)) + ' &nbsp;·&nbsp; ' + tx(r, 'anos') + '</p>' +
+        '<p class="atlantico-panel-sub">' + esc(r.de_rotulo ? tx(r, 'de_rotulo') : M.nombreDisp(r.de)) + ' &harr; ' + esc(r.a_rotulo ? tx(r, 'a_rotulo') : M.nombreDisp(r.a)) + ' &nbsp;·&nbsp; ' + tx(r, 'anos') + '</p>' +
         '<p class="atlantico-panel-desc">' + tx(r, 'desc') + '</p>' +
         M.panelCancion(r.cancion) + M.panelTags(tx(r, 'claves'), color) +
         (c ? publico.lineaCorriente(r) : '') +
         (r.fuente ? '<p class="atlantico-panel-fuente">' + t('Fuente:', 'Source:') + ' ' + r.fuente + '</p>' : '');
+    }
+    function certeza(r) {
+      if (r.correccion) return '<p class="vaiven-certeza"><b>' + t('Corrección', 'Correction') + '</b> ' + esc(tx(r, 'correccion')) + '</p>';
+      if (r.ampliacion) return '<p class="vaiven-certeza"><b>' + t('Ampliación', 'Addition') + '</b> ' + esc(tx(r, 'ampliacion')) + '</p>';
+      if (r.precision) return '<p class="vaiven-certeza"><b>' + t('Precisión · nivel ', 'Clarification · level ') + r.precision_nivel + '</b> ' + esc(tx(r, 'precision')) + ' <b>' + t('Límite:', 'Limit:') + '</b> ' + esc(tx(r, 'limite')) + ' ' + t('El resto de la ficha sigue por cotejar.', 'The rest of the card is still to be checked.') + '</p>';
+      if (!r.certeza) return '<p class="vaiven-certeza vaiven-certeza--sin">' + t('Certeza documental: por cotejar', 'Documentary certainty: to be checked') + '</p>';
+      return '<p class="vaiven-certeza"><b>' + (r.trazo === 'intermedio' ? t('Nivel A · la línea muestra más de lo que consta', 'Level A · the line shows more than is documented') : r.certeza === 'A' ? t('Nivel A · conexión explícitamente documentada', 'Level A · explicitly documented connection') : t('Nivel B · conexión reconstruida', 'Level B · reconstructed connection')) + '</b> ' +
+        (r.limite ? t('Límite: ', 'Limit: ') + esc(tx(r, 'limite')) : '') + '</p>' +
+        (r.contraste ? '<p class="vaiven-certeza vaiven-certeza--' + r.respaldo + '"><b>' + (r.respaldo === 'parcial' ? t('Contraste · respaldo parcial de otra fuente', 'Cross-check · partial support from another source') : t('Contraste · sin segunda fuente', 'Cross-check · no second source')) + '</b> ' + esc(tx(r, 'contraste')) + '</p>' : '');
     }
     function lista(ids, conCancion) {
       return '<ul class="vaiven-lista">' + ids.map(function (id, i) {
@@ -229,7 +284,7 @@
       entrar('ramaje'); pintar([], []); vistaAtlantico();
       M.mostrarPanel(cab('#E8935A', t('Ramajes', 'Branchings')) +
         '<h3 class="atlantico-panel-title">' + t('Más ramas que raíces, puesto en movimiento', 'More branches than roots, set in motion') + '</h3>' +
-        '<p class="atlantico-panel-desc">' + t('Un puerto que recibe una música después la emite convertida en otra. Los ramajes siguen esa cadena con rutas que ya están en el mapa: cada eslabón tiene su fuente, y leerlos juntos es la tesis de Montes Pizarro hecha recorrido.', 'A port that receives a music later sends it out transformed into another. The branchings follow that chain through routes already on the map: each link has its source, and reading them together is Montes Pizarro\'s thesis turned into a journey.') + '</p>' +
+        '<p class="atlantico-panel-desc">' + t('Un puerto que recibe una música después la emite convertida en otra. Los ramajes siguen esa cadena con rutas que ya están en el mapa: cada eslabón remite a su ficha, y leerlos juntos es la tesis de Montes Pizarro hecha recorrido.', 'A port that receives a music later sends it out transformed into another. The branchings follow that chain through routes already on the map: each link leads to its card, and reading them together is Montes Pizarro\'s thesis turned into a journey.') + '</p>' +
         '<div class="vaiven-menu">' + D.ramajes.map(function (x) {
           return '<button type="button" data-id="' + x.id + '"><b>' + esc(tx(x, 'nombre')) + '</b><span>' + esc(cadena(x)) + '</span><small>' + esc(tx(x, 'anos')) + '</small></button>';
         }).join('') + '</div>');
@@ -307,7 +362,7 @@
     /* ── Lo que el mapa principal le pide al módulo ── */
     publico.lineaCorriente = function (r) {
       var c = corr[r.corriente]; if (!c) return '';
-      return '<p class="vaiven-corriente"><span style="background:' + c.color + '"></span>' + t('Corriente', 'Current') + ' · ' + esc(tx(c, 'nombre')) + ' <em>' + esc(tx(c, 'desc')) + '</em></p>';
+      return '<p class="vaiven-corriente"><span style="background:' + c.color + '"></span>' + t('Corriente', 'Current') + ' · ' + esc(tx(c, 'nombre')) + ' <em>' + esc(tx(c, 'desc')) + '</em></p>' + certeza(r);
     };
     publico.notaUmbral = function () {
       return '<p class="vaiven-nota">' + t('En el mapa quedan encendidas la corriente de Canarias y la Norecuatorial, que corren de la costa africana hacia las Antillas. Vientos y corrientes marcaron el rumbo de la trata (Eltis y Richardson 2010).', 'On the map the Canary Current and the North Equatorial Current stay lit; they run from the African coast toward the Antilles. Winds and currents set the course of the trade (Eltis & Richardson 2010).') + '</p>';
