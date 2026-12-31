@@ -1,0 +1,867 @@
+{
+ "curso": {
+  "nombre": "Construcción de Identidad Regional",
+  "programa": "Programa de Antropología, Universidad del Magdalena",
+  "docente": "Roberto Almanza Hernández",
+  "creditos": 5,
+  "semanas": 17,
+  "presencial": 4,
+  "independiente": 8,
+  "pregunta": "¿Qué vidas quedan fuera cuando nombramos al Magdalena como una región bananera?",
+  "inicial": "Dibuja el Caribe que reconoces como propio. Puede ser un mapa, una casa, un río o una mesa. Lo único obligatorio es que tenga un borde.",
+  "final": "Vuelve a tu dibujo de la primera semana. Defiéndelo, modifícalo o cuestiona sus fronteras con las fuentes que estudiaste."
+ },
+ "unidades": [
+  {
+   "n": "I",
+   "t": "Nación, otredad y racialización",
+   "p": "Quién mira, quién ordena y quién escribe el pie de foto."
+  },
+  {
+   "n": "II",
+   "t": "Regiones, territorios y nación",
+   "p": "Cómo se dibuja una costa y quiénes la cruzan."
+  },
+  {
+   "n": "III",
+   "t": "Saberes y prácticas populares",
+   "p": "Casa, comida, fiesta y palabra como modos de hacer región."
+  },
+  {
+   "n": "IV",
+   "t": "Políticas de identidad, despojo y memoria",
+   "p": "Plazas, consejos y preguntas que hay que devolver."
+  }
+ ],
+ "semanas": [
+  {
+   "n": 1,
+   "u": 0,
+   "t": "El Caribe que dibujamos",
+   "q": "¿Dónde empieza y dónde termina el Caribe que reconoces como tuyo?",
+   "c": "Imaginación geográfica",
+   "ct": "Un mapa es una decisión sobre quién queda dentro. El primer dibujo no se califica: se guarda para discutir con él en la semana 17.",
+   "lec": {
+    "f": "F69",
+    "t": "Ensayo completo"
+   },
+   "comp": [
+    "F88",
+    "F89"
+   ],
+   "prep": "Leer a Hall (5 h). Preguntar a dos personas de la casa qué lugares ponen en su Caribe (2 h). Traer una lista de diez nombres de lugar (1 h).",
+   "h": [
+    "Dibujo individual, sin mapas a la vista y sin teléfono.",
+    "Exposición en la pared. Cada quien explica un borde, no el dibujo entero.",
+    "Lectura de Hall a partir de una frase escogida por cada mesa.",
+    "Comparación con el mapa de vapores de 1924. ¿Qué lugares comparten la compañía y ustedes?"
+   ],
+   "ej": "Superponer dos dibujos de compañeros y describir solo lo que coincide.",
+   "reg": "El dibujo, su fecha y una frase que explique el borde más difícil de decidir.",
+   "atl": "atlas-tren-caribe",
+   "bib": "tema=región y nación",
+   "herr": "dibujo",
+   "prod": "Dibujo inicial guardado en la libreta",
+   "acc": "El docente entrega copia de lectura de Hall. Los mapas son de dominio público.",
+   "rec": "tierra",
+   "x": [
+    "X10"
+   ],
+   "ev": ""
+  },
+  {
+   "n": 2,
+   "u": 0,
+   "t": "Cinco hombres ante la cámara",
+   "q": "¿Qué puede probar un retrato y qué le pedimos que pruebe?",
+   "c": "Archivo y régimen visual",
+   "ct": "Cinco dirigentes posaron con traje para una foto. La empresa la guardó, la numeró y escribió encima. Leer la imagen exige separar tres momentos: la pose, la marca y la circulación.",
+   "lec": {
+    "f": "F53",
+    "t": "pp. 149-174"
+   },
+   "comp": [
+    "F87",
+    "F43",
+    "F74"
+   ],
+   "prep": "Leer a Coleman (5 h). Ver Foto robada en RTVCPlay (1 h). Escribir media página sobre lo que la foto no muestra (2 h).",
+   "h": [
+    "Mirada en silencio al retrato y descripción sin adjetivos.",
+    "Lectura de Coleman: qué sabe por la foto y qué sabe por otros papeles.",
+    "Trabajo en parejas sobre los números y la palabra out.",
+    "Plenaria: por qué no inferimos identidad racial, origen ni destino por el aspecto."
+   ],
+   "ej": "Describir la foto en tres capas: lo que está, lo que alguien añadió y lo que nosotros suponemos.",
+   "reg": "Una observación, una interpretación y una objeción, separadas.",
+   "atl": "atlas-violencia-zona",
+   "bib": "tema=fotografía",
+   "herr": "imagen",
+   "prod": "Ficha de lectura visual",
+   "acc": "Coleman se lee gratis en Issuu. La foto es de dominio público según Wikimedia Commons.",
+   "rec": "plaza",
+   "x": [
+    "X09"
+   ],
+   "ev": ""
+  },
+  {
+   "n": 3,
+   "u": 0,
+   "t": "La voz de la orden",
+   "q": "¿Cómo convierte un decreto a un huelguista en malhechor?",
+   "c": "Otrerización",
+   "ct": "Restrepo distingue la diferencia de la fabricación de un otro. El decreto del 6 de diciembre permite probar la distinción con una sola palabra.",
+   "lec": {
+    "f": "F51",
+    "t": "pp. 271-288, con atención a la p. 277"
+   },
+   "comp": [
+    "F83",
+    "F09",
+    "F38"
+   ],
+   "prep": "Leer a Restrepo (5 h). Escuchar la adaptación radiofónica de La casa grande (1 h). Leer el primer diálogo de la novela (2 h).",
+   "h": [
+    "Audición de los primeros minutos del radioteatro, sin explicación previa.",
+    "Lectura de Restrepo con dos columnas: diferencia y otrerización.",
+    "Análisis de los verbos de un despacho o un decreto.",
+    "Lectura en voz alta de una orden, cambiando quién la dice."
+   ],
+   "ej": "Reescribir una frase del decreto para que el sujeto sea quien dispara.",
+   "reg": "Una frase del poder y lo que tuvo que callar para ser dicha.",
+   "atl": "atlas-violencia-zona",
+   "bib": "tema=ejército",
+   "herr": "documento",
+   "prod": "Análisis de una página",
+   "acc": "Tabula Rasa es de acceso gratuito. El radioteatro se oye en Señal Memoria.",
+   "rec": "casa",
+   "x": [
+    "X03",
+    "X08"
+   ],
+   "ev": ""
+  },
+  {
+   "n": 4,
+   "u": 0,
+   "t": "El derecho a poner el pie de foto",
+   "q": "¿Quién nombra a quien aparece en una imagen?",
+   "c": "Silencio en la producción de la historia",
+   "ct": "Trouillot sitúa los silencios en cuatro momentos: al crear la fuente, al reunir el archivo, al recuperar el relato y al darle importancia. Un pie de foto puede callar en los cuatro.",
+   "lec": {
+    "f": "F65",
+    "t": "Capítulo 1, con atención a la p. 23"
+   },
+   "comp": [
+    "F91",
+    "F87",
+    "F54"
+   ],
+   "prep": "Leer a Trouillot (5 h). Escoger una foto familiar que se pueda compartir y escribirle dos pies distintos (3 h).",
+   "h": [
+    "Discusión del pie racista de una imagen de 1913, sin proyectarla al comienzo.",
+    "Los cuatro momentos aplicados a un caso escogido por cada grupo.",
+    "Redacción de pies de foto alternativos con sus fuentes.",
+    "Taller 1: entrega, lectura cruzada y respuesta a una objeción."
+   ],
+   "ej": "Clasificar un silencio en uno de los cuatro momentos y defender por qué no en otro.",
+   "reg": "El pie que habrías escrito y la pregunta que no pudiste responder.",
+   "atl": "atlas-antillas-caribe",
+   "bib": "tema=archivo y poder",
+   "herr": "silencios",
+   "prod": "Taller 1. Fotografía, archivo y racialización",
+   "acc": "El docente entrega el capítulo. Las imágenes son de dominio público.",
+   "rec": "plaza",
+   "x": [
+    "X09"
+   ],
+   "ev": "Taller 1, 50 puntos"
+  },
+  {
+   "n": 5,
+   "u": 1,
+   "t": "Dos maneras de dibujar una costa",
+   "q": "¿Quién inventó la costa como región?",
+   "c": "Regionalización de la diferencia",
+   "ct": "Abello Vives y Bassi dibujan la costa desde la economía colonial. Arias la encuentra en las palabras con que los letrados clasificaron el país. Los dos dibujos no coinciden y ahí empieza la clase.",
+   "lec": {
+    "f": "F52",
+    "t": "pp. 13-40, con atención a las pp. 33-40"
+   },
+   "comp": [
+    "F50",
+    "F49"
+   ],
+   "prep": "Leer a Arias (4 h) y el capítulo 3 de La isla encallada (4 h).",
+   "h": [
+    "Dos mesas, un texto cada una, y un croquis de la costa según su autor.",
+    "Cruce de mesas: cada una defiende el dibujo de la otra.",
+    "Lista de adjetivos sobre la gente costeña en el siglo XIX y hoy.",
+    "Vuelta al dibujo de la semana 1: ¿a cuál de los dos autores se parece?"
+   ],
+   "ej": "Encontrar una frase donde los dos textos hablen del mismo lugar y no digan lo mismo.",
+   "reg": "Un adjetivo heredado y su posible origen.",
+   "atl": "atlas-tierra-costa",
+   "bib": "tema=región y nación",
+   "herr": "comparar",
+   "prod": "Cuadro de comparación razonado",
+   "acc": "Arias está en PDF gratuito. Del libro de Abello Vives hay ejemplares en bibliotecas y el docente facilita el capítulo.",
+   "rec": "tierra",
+   "x": [
+    "X10"
+   ],
+   "ev": ""
+  },
+  {
+   "n": 6,
+   "u": 1,
+   "t": "Lo que queda del banano",
+   "q": "¿Qué región queda cuando se va la compañía?",
+   "c": "Enclave y plantación",
+   "ct": "LeGrand encontró a la misma persona sembrando su lote y cobrando jornal. La palabra enclave deja fuera a esa persona y a quienes ocuparon tierra después de 1930.",
+   "lec": {
+    "f": "F15",
+    "t": "pp. 235-250"
+   },
+   "comp": [
+    "F61",
+    "F96",
+    "F92",
+    "F97"
+   ],
+   "prep": "Leer a LeGrand (4 h) y el resumen y las conclusiones de Meisel (2 h). Preguntar en casa qué quedó del banano (2 h).",
+   "h": [
+    "Reconstrucción del territorio de la compañía con las cifras de LeGrand.",
+    "La cadena de un racimo: un oficio por cada tramo, pagado o no.",
+    "Discusión sobre la calceta: ¿oficio, memoria o proyecto?",
+    "Primer borrador de respuesta a la pregunta del parcial."
+   ],
+   "ej": "Buscar en LeGrand un hecho que no quepa en la palabra enclave.",
+   "reg": "Un rastro del banano en la vida de tu familia o de tu barrio, si lo hay.",
+   "atl": "atlas-tierra-zona",
+   "bib": "lugar=L12",
+   "herr": "documento",
+   "prod": "Cadena del racimo con oficios y ausencias",
+   "acc": "Todos los textos son gratuitos en repositorios.",
+   "rec": "tierra",
+   "x": [
+    "X10",
+    "X11"
+   ],
+   "ev": ""
+  },
+  {
+   "n": 7,
+   "u": 1,
+   "t": "¿A quién llaman yumeca?",
+   "q": "¿Qué nombra una palabra que usan otros?",
+   "c": "Racialización del trabajo migrante",
+   "ct": "Yumeca fue un nombre dado a trabajadores antillanos. Seguir la palabra permite ver quién clasifica. No permite saber cómo se nombraba la persona clasificada.",
+   "lec": {
+    "f": "F16",
+    "t": "pp. 105-138, según el registro del archivo"
+   },
+   "comp": [
+    "F55",
+    "F30",
+    "F56",
+    "F57"
+   ],
+   "prep": "Leer a Elías Caro (5 h) y la introducción de muestra del libro (1 h). Hacer un glosario de nombres (2 h).",
+   "h": [
+    "El glosario: quién usa cada palabra, para quién y en qué país.",
+    "LeGrand frente a la cifra de 7.500: dos afirmaciones que no caben juntas.",
+    "Lectura de Senior Angulo: qué se puede saber con un censo de Limón.",
+    "Regla ética: ni el apellido ni la nacionalidad prueban una identidad racial."
+   ],
+   "ej": "Escribir la historia de la palabra en cinco líneas, sin inventar un personaje.",
+   "reg": "Una palabra que se usa en tu entorno para nombrar a otros y quién la dice.",
+   "atl": "atlas-antillas-caribe",
+   "bib": "tema=antillas",
+   "herr": "contradiccion",
+   "prod": "Glosario crítico",
+   "acc": "La introducción se lee gratis. El libro está en la editorial de la Universidad.",
+   "rec": "tierra",
+   "x": [
+    "X06"
+   ],
+   "ev": ""
+  },
+  {
+   "n": 8,
+   "u": 1,
+   "t": "Tucurinca y Kingston",
+   "q": "¿Qué hace falta para unir dos puntos de un mapa?",
+   "c": "Movilidad, evidencia e hipótesis",
+   "ct": "En 1924 un vapor podía llevar a alguien de Kingston a Cristóbal y otro, de Cristóbal a Santa Marta. Del puerto salía un tren hacia Tucurinca. La ruta existía. Quién la recorrió es otra pregunta.",
+   "lec": {
+    "f": "F34",
+    "t": "Selección sobre rutas y fronteras"
+   },
+   "comp": [
+    "F89",
+    "F42",
+    "F63"
+   ],
+   "prep": "Leer la selección de Putnam (5 h). Reconstruir la ruta en el atlas (1 h). Escribir una hipótesis y lo que la refutaría (2 h).",
+   "h": [
+    "Recorrido por la ruta con el mapa de 1924 y el atlas.",
+    "Inventario de documentos que dejan rastro: listas, bautizos, cartas, nóminas, tumbas.",
+    "Tribunal de hipótesis: una mesa afirma, otra pide pruebas.",
+    "Taller 2: entrega del mapa con sus grados de evidencia."
+   ],
+   "ej": "Marcar cada tramo como documentado, aproximado o hipotético. Una línea sin marca no se acepta.",
+   "reg": "Tu hipótesis y el documento que la haría caer.",
+   "atl": "atlas-antillas-caribe",
+   "bib": "lugar=K01",
+   "herr": "hipotesis",
+   "prod": "Taller 2. Cartografías y movilidad antillana",
+   "acc": "El mapa es de dominio público. El docente traduce o resume la selección de Putnam.",
+   "rec": "tierra",
+   "x": [
+    "X06"
+   ],
+   "ev": "Taller 2, 50 puntos"
+  },
+  {
+   "n": 9,
+   "u": 2,
+   "t": "La casa, la calle y el pueblo",
+   "q": "¿Quién sostiene la vida mientras otros hacen historia?",
+   "c": "Casa, calle y cuidados",
+   "ct": "DaMatta piensa la casa y la calle como dos modos de estar en el mundo. Jaladora del mar muestra a una mujer que trabaja en los dos y no cabe del todo en ninguno.",
+   "lec": {
+    "f": "F70",
+    "t": "pp. 1-20"
+   },
+   "comp": [
+    "F71",
+    "F59",
+    "F33"
+   ],
+   "prep": "Leer a DaMatta (4 h). Ver Jaladora del mar (1 h). Observar una puerta veinte minutos y escribir lo que pasa (3 h).",
+   "h": [
+    "Puesta en común de la observación de la puerta.",
+    "Proyección o revisión de Jaladora del mar con una tabla de tareas.",
+    "Discusión: qué trabajos se pagan, cuáles se agradecen y cuáles ni se ven.",
+    "Corrección del esquema de DaMatta con un patio, una esquina y una orilla."
+   ],
+   "ej": "Tomar una comida y anotar todos los trabajos que la hicieron posible.",
+   "reg": "Un cuidado que recibiste esta semana y quién lo hizo, sin nombres propios.",
+   "atl": "atlas-oficios-cienaga",
+   "bib": "tema=mujeres y familias",
+   "herr": "testimonio",
+   "prod": "Mapa de una casa como lugar de trabajo",
+   "acc": "DaMatta tiene licencia abierta. El corto se consulta en Cinecorto.",
+   "rec": "agua",
+   "x": [],
+   "ev": ""
+  },
+  {
+   "n": 10,
+   "u": 2,
+   "t": "Fernanda cierra la puerta",
+   "q": "¿Qué clase social se defiende cuando se cierra una casa?",
+   "c": "Ficción, adaptación y memoria",
+   "ct": "En el episodio 6 de la serie, Fernanda del Carpio le prohíbe la entrada a José Arcadio Segundo. Una puerta separa a la familia de la huelga. La novela y la pantalla construyen esa puerta con medios distintos.",
+   "lec": {
+    "f": "F17",
+    "t": "Los capítulos de la huelga y la lluvia"
+   },
+   "comp": [
+    "F75",
+    "F14",
+    "F38"
+   ],
+   "prep": "Leer los capítulos (4 h). Leer las guías de los episodios 6 y 7 del Centro Gabo y ver los episodios si se tiene acceso (2 h). Leer a Posada Carbó (2 h).",
+   "h": [
+    "Lectura en voz alta de la escena de la casa.",
+    "Comparación con la guía del episodio: qué se añade, qué se quita y qué cambia de lugar.",
+    "Los tres mil: de cifra literaria a dato repetido.",
+    "Debate: ¿le debe algo la ficción a los muertos?"
+   ],
+   "ej": "Escribir la escena desde la cocina, señalando que es una invención.",
+   "reg": "Una frase de la novela que alguien podría usar como dato, y por qué no lo es.",
+   "atl": "atlas-memoria-zona",
+   "bib": "tema=literatura",
+   "herr": "adaptacion",
+   "prod": "Comparación de una escena",
+   "acc": "No hace falta suscripción: la clase trabaja con la novela y con las guías gratuitas. No se proyectan copias sin permiso.",
+   "rec": "casa",
+   "x": [
+    "X01"
+   ],
+   "ev": ""
+  },
+  {
+   "n": 11,
+   "u": 2,
+   "t": "Una fiesta también dibuja región",
+   "q": "¿Qué territorio aparece cuando suena una canción de diciembre?",
+   "c": "Música, raza y región",
+   "ct": "Una canción de Tobías Enrique Pumarejo, cantada por un cienaguero y grabada en Cartagena se volvió diciembre para medio país. Wade ayuda a oír qué perdió y qué ganó en el camino.",
+   "lec": {
+    "f": "F66",
+    "t": "Páginas sobre Buitrago y la música costeña de los años cuarenta"
+   },
+   "comp": [
+    "F80",
+    "F67",
+    "F98"
+   ],
+   "prep": "Leer la selección de Wade (4 h). Oír dos versiones de «La víspera de Año Nuevo» (1 h). Preguntar en casa quién la escribió (1 h). Leer a Figueroa, pp. 108-111 (2 h).",
+   "h": [
+    "Audición sin datos y luego con autor, intérprete y estudio.",
+    "El mapa de la canción: finca, pueblo, ciudad, disquera, radio.",
+    "Figueroa como fiscal de la fiesta y Cantillo como testigo.",
+    "Quién cocina, quién sirve y quién baila."
+   ],
+   "ej": "Escribir la lista de trabajos que necesita una parranda.",
+   "reg": "Una canción que en tu casa significa estar juntos y qué fecha la llama.",
+   "atl": "atlas-musica-costa",
+   "bib": "formato=Sonido",
+   "herr": "cancion",
+   "prod": "Mapa de una canción",
+   "acc": "Wade y Figueroa tienen PDF gratuito. Las canciones se oyen en plataformas o en la radio pública.",
+   "rec": "casa",
+   "x": [
+    "X14"
+   ],
+   "ev": ""
+  },
+  {
+   "n": 12,
+   "u": 2,
+   "t": "La voz que dice nosotros",
+   "q": "¿Quién cabe en el nosotros de una canción o de una décima?",
+   "c": "Memoria sonora",
+   "ct": "Un compositor que no nació en Ciénaga y un pescador que sí contaron la misma matanza. Uno llegó a los discos. El otro, a las cantinas y a una cinta de archivo.",
+   "lec": {
+    "f": "F36",
+    "t": "pp. 30-54"
+   },
+   "comp": [
+    "F78",
+    "F79",
+    "F81",
+    "F82",
+    "F86"
+   ],
+   "prep": "Leer a Díaz Jaramillo (4 h). Oír «Las bananeras» dos veces (1 h). Leer la crónica sobre Cantillo (1 h). Preparar el taller (2 h).",
+   "h": [
+    "Primera audición: sonidos. Segunda: quién habla y a quién.",
+    "La décima como archivo: qué ayuda a recordar la rima.",
+    "Aniversarios de 1929, 1978 y 2008: a quién sirvió cada uno.",
+    "Taller 3: análisis de una pieza sonora y respuesta a una objeción."
+   ],
+   "ej": "Contar cuántas veces aparece nosotros, ellos y yo. Decir qué cambia si se intercambian.",
+   "reg": "Una voz que no escuchaste en ninguna de las piezas.",
+   "atl": "atlas-musica-cienaga",
+   "bib": "tema=música",
+   "herr": "cancion",
+   "prod": "Taller 3. Memoria sonora y representación",
+   "acc": "El artículo y los registros de Señal Memoria son gratuitos. No se copian letras completas.",
+   "rec": "casa",
+   "x": [
+    "X08",
+    "X14"
+   ],
+   "ev": "Taller 3, 50 puntos. Se entrega la pregunta del parcial."
+  },
+  {
+   "n": 13,
+   "u": 3,
+   "t": "La plaza y el encuadre",
+   "q": "¿Qué deja fuera un monumento?",
+   "c": "Monumento y encuadre",
+   "ct": "El Prometeo muestra un cuerpo negro en el centro de la plaza. Un discurso posterior negó que en la zona hubiera gente negra. Una cámara escoge un ángulo, y una ciudad también.",
+   "lec": {
+    "f": "F11",
+    "t": "Artículo completo"
+   },
+   "comp": [
+    "F94",
+    "F73",
+    "F13"
+   ],
+   "prep": "Leer a Villamizar Niño (3 h). Ver La langosta azul (1 h). Terminar el parcial escrito (4 h).",
+   "h": [
+    "Entrega del parcial individual.",
+    "Un plano de La langosta azul: dónde está la cámara y quién ocupa el centro.",
+    "El Prometeo desde cuatro ángulos, con fotos o en visita.",
+    "Quién decide el lugar, la altura y la placa."
+   ],
+   "ej": "Hacer un encuadre con las manos y describir lo que queda fuera.",
+   "reg": "Lo que hay detrás de quien mira el monumento.",
+   "atl": "atlas-memoria-cienaga",
+   "bib": "tema=monumento",
+   "herr": "imagen",
+   "prod": "Análisis de un encuadre. Parcial individual",
+   "acc": "El artículo es de acceso gratuito. La visita puede hacerse con fotografías libres.",
+   "rec": "plaza",
+   "x": [
+    "X15",
+    "X13"
+   ],
+   "ev": "Parcial individual, 100 puntos"
+  },
+  {
+   "n": 14,
+   "u": 3,
+   "t": "La palabra de los consejos",
+   "q": "¿Quién habla por una comunidad y quién le pide cuentas?",
+   "c": "Organización étnico-territorial",
+   "ct": "Mejía Rodríguez cuenta cómo se aprende una identidad en talleres y reuniones. La sentencia T-499 muestra a cuatro consejos de la Zona Bananera ante un municipio que cambió la clasificación de su suelo.",
+   "lec": {
+    "f": "F58",
+    "t": "pp. 131-153"
+   },
+   "comp": [
+    "F63",
+    "F64",
+    "F85",
+    "F99"
+   ],
+   "prep": "Leer a Mejía Rodríguez (4 h). Leer los hechos de la sentencia (2 h). Oír el episodio de Oraloteca al Aire sobre la Ley 70 (1 h). Preparar una pregunta (1 h).",
+   "h": [
+    "Mapa de actores de la sentencia.",
+    "Lectura de un artículo de la Ley 70 y de lo que no describe.",
+    "Asamblea simulada con desacuerdos: líderes, bases y vecinos.",
+    "Conversación con un consejo si acepta la invitación. Si no, trabajo con el pódcast."
+   ],
+   "ej": "Escribir la misma demanda en la voz de la alcaldía y en la de un consejo.",
+   "reg": "Una comunidad a la que perteneces y algo en lo que no se pone de acuerdo.",
+   "atl": "atlas-negras-zona",
+   "bib": "tema=organización negra",
+   "herr": "contradiccion",
+   "prod": "Mapa de actores",
+   "acc": "El artículo, la ley y la sentencia son gratuitos.",
+   "rec": "plaza",
+   "x": [
+    "X12",
+    "X05"
+   ],
+   "ev": ""
+  },
+  {
+   "n": 15,
+   "u": 3,
+   "t": "Una cartela para la plaza",
+   "q": "¿Qué se puede decir en ochenta palabras sin mentir?",
+   "c": "Memoria pública",
+   "ct": "La cartela obliga a escoger. Debe caber en la pared, sostenerse en fuentes y dejar ver lo que no se sabe.",
+   "lec": {
+    "f": "F60",
+    "t": "Capítulo completo, desde la p. 209"
+   },
+   "comp": [
+    "F11",
+    "F36",
+    "F94"
+   ],
+   "prep": "Leer a Olivero Pavajeau (4 h). Escribir tres versiones de la cartela (3 h). Probar una con alguien que no estudia (1 h).",
+   "h": [
+    "Lectura cruzada de las cartelas sin saber de quién son.",
+    "Objeciones: qué fuente la sostiene, a quién deja fuera, a quién podría herir.",
+    "Reescritura.",
+    "Taller 4: exposición en la pared y votación razonada."
+   ],
+   "ej": "Quitar un adjetivo y añadir una fuente. Repetir tres veces.",
+   "reg": "La frase que más costó borrar.",
+   "atl": "atlas-memoria-cienaga",
+   "bib": "lugar=L01",
+   "herr": "ficha",
+   "prod": "Taller 4. Monumento, identidad y memoria pública",
+   "acc": "El capítulo está en un PDF gratuito.",
+   "rec": "plaza",
+   "x": [
+    "X15",
+    "X05"
+   ],
+   "ev": "Taller 4, 50 puntos"
+  },
+  {
+   "n": 16,
+   "u": 3,
+   "t": "Volver al mapa",
+   "q": "¿Qué región dibujan ahora tus fuentes?",
+   "c": "Contracartografía",
+   "ct": "Los grupos presentan su investigación sobre un lugar, un oficio, una canción o un silencio. Cada exposición añade un punto al mapa y explica por qué lo dibuja así.",
+   "lec": {
+    "f": "F49",
+    "t": "Capítulo 6, «El Caribe bananero de García Márquez»"
+   },
+   "comp": [
+    "F15",
+    "F63",
+    "F71"
+   ],
+   "prep": "Leer el capítulo (3 h). Ensayar la exposición (3 h). Preparar la ficha documental del punto propuesto (2 h).",
+   "h": [
+    "Primera ronda de exposiciones.",
+    "Segunda ronda de exposiciones.",
+    "Objeciones por escrito y respuesta oral.",
+    "Armado del mapa común con sus grados de evidencia."
+   ],
+   "ej": "Defender un punto hipotético sin convertirlo en hecho.",
+   "reg": "Una objeción que te hizo cambiar algo.",
+   "atl": "atlas",
+   "bib": "",
+   "herr": "proponer",
+   "prod": "Exposición y ficha para el atlas",
+   "acc": "El trabajo se hace con las fuentes gratuitas del archivo.",
+   "rec": "agua",
+   "x": [
+    "X10",
+    "X11"
+   ],
+   "ev": "Exposición, 100 puntos"
+  },
+  {
+   "n": 17,
+   "u": 3,
+   "t": "Devolver una pregunta",
+   "q": "¿A quién le debemos una respuesta?",
+   "c": "Restitución y consentimiento",
+   "ct": "Investigar deja deudas. La última clase devuelve algo: una pregunta bien hecha, una ficha corregida, una copia entregada a quien habló.",
+   "lec": {
+    "f": "F65",
+    "t": "Relectura de la p. 23 con la libreta en la mano"
+   },
+   "comp": [
+    "F99",
+    "F76"
+   ],
+   "prep": "Volver al dibujo inicial y hacer el final (3 h). Cerrar la libreta (4 h). Escoger la pregunta que se devuelve (1 h).",
+   "h": [
+    "Los dos dibujos, uno sobre otro.",
+    "Ronda de defensa, cambio o duda, con una fuente por persona.",
+    "Escritura de la pregunta y decisión sobre a quién se entrega y cómo.",
+    "Cierre: qué hipótesis del curso salió peor parada."
+   ],
+   "ej": "Comparar los dos dibujos y explicar un solo cambio.",
+   "reg": "La pregunta que devuelves.",
+   "atl": "atlas",
+   "bib": "",
+   "herr": "dibujo",
+   "prod": "Dibujo final y libreta de investigación",
+   "acc": "No requiere materiales de pago.",
+   "rec": "agua",
+   "x": [],
+   "ev": "Libreta, 50 puntos. Participación, 50 puntos."
+  }
+ ],
+ "evaluacion": {
+  "total": 500,
+  "partes": [
+   [
+    "Taller 1",
+    "Fotografía, archivo y racialización",
+    50,
+    "semana-4"
+   ],
+   [
+    "Taller 2",
+    "Cartografías y movilidad antillana",
+    50,
+    "semana-8"
+   ],
+   [
+    "Taller 3",
+    "Memoria sonora y representación",
+    50,
+    "semana-12"
+   ],
+   [
+    "Taller 4",
+    "Monumento, identidad y memoria pública",
+    50,
+    "semana-15"
+   ],
+   [
+    "Exposición",
+    "Un lugar, un oficio, una canción o un silencio",
+    100,
+    "semana-16"
+   ],
+   [
+    "Libreta de investigación",
+    "Las diecisiete semanas",
+    50,
+    "semana-17"
+   ],
+   [
+    "Participación",
+    "Preparar, escuchar, objetar",
+    50,
+    "aula"
+   ],
+   [
+    "Parcial individual",
+    "¿Qué explica y qué deja fuera llamar región obrera a la Zona Bananera del Magdalena?",
+    100,
+    "semana-13"
+   ]
+  ],
+  "parcial": {
+   "pregunta": "¿Qué explica y qué deja fuera llamar región obrera a la Zona Bananera del Magdalena?",
+   "texto": "La pregunta se entrega en la semana 12 y se responde por escrito al comenzar la 13. El fechado es una propuesta: permite llegar al parcial con las tres primeras unidades leídas y no ocupa horas de clase.",
+   "pide": [
+    "Una posición propia dicha en el primer párrafo.",
+    "Lo que la expresión región obrera explica bien, con dos fuentes.",
+    "Lo que deja fuera, con dos fuentes y un silencio identificado.",
+    "La mejor objeción contra tu respuesta y qué le contestas.",
+    "Una frase que diga qué no puedes afirmar todavía."
+   ]
+  },
+  "rubrica": [
+   [
+    "Interpretación",
+    20
+   ],
+   [
+    "Rigor documental",
+    15
+   ],
+   [
+    "Discusión y respuesta a objeciones",
+    10
+   ],
+   [
+    "Responsabilidad ética",
+    5
+   ]
+  ],
+  "talleres": [
+   [
+    "Taller 1",
+    "Fotografía, archivo y racialización",
+    "Escoger una imagen de la biblioteca, separar descripción, marca y suposición, y escribir un pie de foto que se sostenga.",
+    [
+     [
+      "Explica quién mira, quién marca y quién nombra, y muestra cómo eso cambia lo que vemos.",
+      "Interpreta la imagen y deja sin explicar el papel del archivo.",
+      "Describe la imagen sin interpretarla."
+     ],
+     [
+      "Autoría, fecha, repositorio y derechos comprobados. Cada afirmación lleva fuente.",
+      "Faltan uno o dos datos o una fuente.",
+      "La procedencia de la imagen no se conoce."
+     ],
+     [
+      "Recoge una objeción fuerte y corrige el pie por ella.",
+      "Responde sin cambiar nada y explica por qué.",
+      "No responde."
+     ],
+     [
+      "No infiere identidad por aspecto y cuida a la persona retratada.",
+      "Lo cumple con un descuido que corrige.",
+      "Atribuye identidades sin fuente."
+     ]
+    ]
+   ],
+   [
+    "Taller 2",
+    "Cartografías y movilidad antillana",
+    "Dibujar una ruta posible entre dos lugares y marcar en cada tramo qué está documentado, qué es aproximado y qué es hipótesis.",
+    [
+     [
+      "La ruta plantea un problema y dice qué cambia si es cierta.",
+      "La ruta se entiende y su importancia queda implícita.",
+      "Une puntos sin preguntar por ellos."
+     ],
+     [
+      "Cada tramo lleva su grado de evidencia y su fuente.",
+      "Uno o dos tramos sin marcar.",
+      "Presenta hipótesis como hechos."
+     ],
+     [
+      "Dice qué documento la refutaría y defiende la búsqueda.",
+      "Admite dudas generales.",
+      "No admite dudas."
+     ],
+     [
+      "No convierte una nacionalidad en identidad racial ni un nombre en biografía.",
+      "Lo cumple con un descuido que corrige.",
+      "Inventa trayectorias."
+     ]
+    ]
+   ],
+   [
+    "Taller 3",
+    "Memoria sonora y representación",
+    "Analizar una canción, una décima, un radioteatro o un pódcast: quién habla, a quién, qué se oye y qué falta.",
+    [
+     [
+      "Une sonido, palabra y circulación en un argumento.",
+      "Analiza la letra y olvida el sonido.",
+      "Resume el tema."
+     ],
+     [
+      "Autoría, intérprete, grabación y fecha separados y comprobados.",
+      "Confunde uno de los datos.",
+      "No distingue autor de intérprete."
+     ],
+     [
+      "Toma en serio a quien defiende la fiesta y a quien la critica.",
+      "Responde a una sola de las dos posiciones.",
+      "Celebra o condena sin argumentar."
+     ],
+     [
+      "Respeta derechos de autor y cuida la voz ajena.",
+      "Lo cumple con un descuido que corrige.",
+      "Copia letras o voces sin permiso."
+     ]
+    ]
+   ],
+   [
+    "Taller 4",
+    "Monumento, identidad y memoria pública",
+    "Escribir una cartela de ochenta palabras para la plaza de Ciénaga y defenderla ante la clase.",
+    [
+     [
+      "La cartela sostiene una lectura y deja ver lo que no se sabe.",
+      "Informa con claridad sin tomar posición.",
+      "Repite la placa oficial."
+     ],
+     [
+      "Cada dato remite a una fuente con página.",
+      "Falta una referencia.",
+      "Incluye datos sin respaldo."
+     ],
+     [
+      "Reescribe a partir de una objeción concreta.",
+      "Acepta cambios de forma.",
+      "No cambia nada ni lo explica."
+     ],
+     [
+      "Nadie es presentado como víctima, negro o antillano sin documento. Considera a quién puede herir.",
+      "Lo cumple con un descuido que corrige.",
+      "Atribuye identidades o usa el dolor como adorno."
+     ]
+    ]
+   ]
+  ],
+  "otras": [
+   [
+    "Exposición, 100",
+    "Pregunta y argumento 40. Uso de fuentes 30. Respuesta a objeciones 20. Cuidado de las personas y del tiempo 10."
+   ],
+   [
+    "Parcial, 100",
+    "Posición y argumento 40. Rigor documental 30. Objeción y respuesta 20. Límites y ética 10."
+   ],
+   [
+    "Libreta, 50",
+    "Continuidad 15. Separación entre observar e interpretar 15. Objeciones y cambios de idea 15. Pregunta final 5."
+   ],
+   [
+    "Participación, 50",
+    "Preparación 20. Escucha y objeción 20. Cuidado del grupo 10."
+   ]
+  ],
+  "notaotras": "Las rúbricas de los cuatro talleres siguen los puntajes fijados por el docente. Las de exposición, parcial, libreta y participación son una propuesta para ajustar."
+ },
+ "libreta": "Una entrada por semana basta. Observar es escribir lo que está en la fuente. Interpretar es decir lo que tú sostienes. Una objeción es algo que podría tumbar tu idea. Una pregunta pendiente se deja abierta a propósito."
+}

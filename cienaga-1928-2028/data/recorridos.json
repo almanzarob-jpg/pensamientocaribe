@@ -1,0 +1,365 @@
+[
+ {
+  "id": "agua",
+  "t": "Agua, cocina y cuidados",
+  "q": "¿Cómo se sostiene la vida entre la pesca, la alimentación, el trabajo y las relaciones familiares?",
+  "intro": "El relato del banano empieza por la tierra. Este recorrido empieza por el agua, porque por ahí llegaban el pescado, el riego, la inundación y una parte de la comida. También por ahí pasa el trabajo de mujeres que las fuentes de la huelga casi no nombran.",
+  "img": "07-casa",
+  "est": [
+   {
+    "t": "La red",
+    "p": "En Tasajera, entre el mar y la Ciénaga Grande, Enoy Ortiz Ayala jala el chinchorro y sostiene una casa. Jaladora del mar la filmó en 2022. Es presente, y sirve para hacerle al pasado una pregunta que sus documentos no se hicieron: quién trabajaba cuando nadie anotaba jornales.",
+    "f": [
+     "F71"
+    ],
+    "l": [
+     "L14",
+     "L15"
+    ],
+    "o": "Mira primero las manos. Después pregunta por el dinero."
+   },
+   {
+    "t": "El río desviado",
+    "p": "LeGrand cuenta que los canales de la compañía cambiaron el curso de las aguas, aislaron poblados y trajeron inundaciones y sequías. Algunos caseríos desaparecieron. Los campesinos creían que a veces la compañía inundaba a propósito. Que lo creyeran es un dato, aunque la intención no esté probada.",
+    "f": [
+     "F15",
+     "F93"
+    ],
+    "l": [
+     "L11",
+     "L12"
+    ],
+    "o": "Distingue el hecho, el daño y la sospecha."
+   },
+   {
+    "t": "La comida",
+    "p": "La compañía pagaba una parte del salario con bonos que solo servían en sus almacenes, llenos de productos importados. Quien sembraba yuca o plátano perdía clientes. Cada olla de la zona tenía detrás una decisión sobre dónde comprar.",
+    "f": [
+     "F15",
+     "F49"
+    ],
+    "l": [
+     "L01"
+    ],
+    "o": "Escoge un plato de tu casa y sigue sus ingredientes hasta donde puedas."
+   },
+   {
+    "t": "La cocina sin archivo",
+    "p": "En el artículo de 1983 las mujeres no aparecen. En Costa Rica, Diana Senior Angulo pudo estudiar con censos los oficios de las mujeres afrocaribeñas de Limón. Falta saber si Ciénaga guarda un censo que permita hacer lo mismo.",
+    "f": [
+     "F15",
+     "F56",
+     "F33"
+    ],
+    "l": [
+     "K07",
+     "L01"
+    ],
+    "o": "Un vacío bien descrito ya es un hallazgo."
+   },
+   {
+    "t": "El tallo que sobra",
+    "p": "En la vereda Los Cocos, en Sevilla, un taller enseñó a tejer la calceta del banano a veinticinco familias. La plantación desecha el tallo. Alguien hace con él un bolso y un ingreso.",
+    "f": [
+     "F92"
+    ],
+    "l": [
+     "L04",
+     "L16"
+    ],
+    "o": "La fuente es de quien financió. Busca la voz que falta."
+   }
+  ],
+  "contra": [
+   "X11"
+  ],
+  "acts": [
+   "Dibujen un día completo de trabajo en una casa. Usen un color para lo que se paga y otro para lo que no.",
+   "Escriban una guía de cinco preguntas para una pescadora o una artesana. La primera no puede ser sobre la pobreza.",
+   "Comparen la descripción del agua en F15 y en F97 y digan qué cambió entre los dos momentos."
+  ],
+  "pend": "¿Quién cocinó para los huelguistas durante las semanas de noviembre de 1928?",
+  "sem": [
+   "semana-9",
+   "semana-6",
+   "semana-16"
+  ]
+ },
+ {
+  "id": "tierra",
+  "t": "Tierra, tren y migraciones",
+  "q": "¿Cómo se transforma la geografía del Caribe cuando seguimos a las personas que trabajan, viajan y se establecen en el territorio?",
+  "intro": "Una compañía dibujó este territorio con rieles y vapores. La gente lo dibujó de otra manera, subiendo a esos mismos trenes por razones propias. Aquí se siguen los dos dibujos sin confundirlos.",
+  "img": "04-ferrocarril",
+  "est": [
+   {
+    "t": "Antes de la compañía",
+    "p": "La tierra al sur de Ciénaga tuvo pueblos chimilas, colonos, haciendas y proyectos fallidos de inmigración antes de tener banano. Llamarla vacía fue una manera de tomarla.",
+    "f": [
+     "F62",
+     "F50"
+    ],
+    "l": [
+     "L01",
+     "L12"
+    ],
+    "o": "Haz una lista de quiénes estaban ahí en 1880."
+   },
+   {
+    "t": "El tren",
+    "p": "La vía llegó a Ciénaga en 1887, a Riofrío en 1892, a Sevilla en 1894 y a Fundación en 1906. En 1925 se contaron 622.339 pasajeros. Son viajes y no personas, pero bastan para saber que el tren también era de la gente.",
+    "f": [
+     "F96",
+     "F68"
+    ],
+    "l": [
+     "L01",
+     "L12",
+     "L04",
+     "L06"
+    ],
+    "o": "Mira la línea en el atlas. El trazado es el actual y por eso aparece como aproximado."
+   },
+   {
+    "t": "Sembrar y cobrar",
+    "p": "El mismo hombre podía cultivar un lote y trabajar por jornal. Gregorio Garzón, cultivador de Ciénaga, defendió a los colonos y fue arrestado en 1919. La palabra obrero le queda corta.",
+    "f": [
+     "F15",
+     "F24"
+    ],
+    "l": [
+     "L01"
+    ],
+    "o": "Busca a Garzón en Personas."
+   },
+   {
+    "t": "El vapor",
+    "p": "En 1924 la United Fruit anunciaba barcos de Santa Marta a Cartagena y Cristóbal, y de Cristóbal a Kingston. En su mapa no hay una línea directa entre Santa Marta y Kingston. Quien hiciera ese viaje tuvo que cambiar de barco y quizá dejó un papel en cada puerto.",
+    "f": [
+     "F89",
+     "F34",
+     "F90"
+    ],
+    "l": [
+     "L02",
+     "K06",
+     "K01"
+    ],
+    "o": "Sigue la ruta tramo por tramo."
+   },
+   {
+    "t": "Tucurinca y Kingston",
+    "p": "LeGrand sostiene que no hubo una llegada masiva de trabajadores de las islas y que hacia 1908 la Asamblea del Magdalena frenó la contratación de jamaiquinos. Aun así hubo antillanos en la zona: Christian Vengal dirigió un sindicato. Entre el no y la leyenda queda un espacio para investigar.",
+    "f": [
+     "F15",
+     "F16",
+     "F01",
+     "F42"
+    ],
+    "l": [
+     "L11",
+     "K01",
+     "K02"
+    ],
+    "o": "Formula la hipótesis de modo que un documento pueda tumbarla."
+   }
+  ],
+  "contra": [
+   "X06",
+   "X10"
+  ],
+  "acts": [
+   "Reconstruyan un viaje de Kingston a Tucurinca en 1924 y marquen cada tramo como documentado, aproximado o hipotético.",
+   "Escriban la lista de papeles que un viajero habría dejado: contrato, pasaje, multa, bautizo, lápida.",
+   "Discutan qué cambia en la palabra Caribe si se la dibuja con las líneas de una empresa."
+  ],
+  "pend": "¿Cómo se llamaba la primera persona que bajó de un vapor antillano y se quedó en Tucurinca, si es que alguien lo hizo?",
+  "sem": [
+   "semana-6",
+   "semana-7",
+   "semana-8"
+  ]
+ },
+ {
+  "id": "casa",
+  "t": "Casa, fiesta y palabra",
+  "q": "¿Cómo producen pertenencia regional las relaciones familiares, la música, la literatura y los afectos?",
+  "intro": "Se es de un lugar por lo que se come en diciembre, por quién puede entrar a una casa y por las historias que se cuentan bajito. Este recorrido oye esas formas de pertenencia y les pregunta qué callan.",
+  "img": "a-libro",
+  "est": [
+   {
+    "t": "La casa dividida",
+    "p": "En la novela de Cepeda Samudio una familia se parte por la huelga. En la de García Márquez, y en la serie que la adapta, Fernanda del Carpio le cierra la puerta a José Arcadio Segundo. La casa protege y también escoge.",
+    "f": [
+     "F38",
+     "F17",
+     "F75"
+    ],
+    "l": [
+     "L01",
+     "L05"
+    ],
+    "o": "Lee las dos escenas desde quien está afuera."
+   },
+   {
+    "t": "La fiesta de diciembre",
+    "p": "«La víspera de Año Nuevo» la escribió Tobías Enrique Pumarejo y la hizo famosa Guillermo Buitrago, cienaguero. Se grabó en Cartagena para Discos Fuentes. Mucha gente cree que es de Buitrago, y ese error cuenta algo sobre la voz y la propiedad.",
+    "f": [
+     "F80",
+     "F66"
+    ],
+    "l": [
+     "L01",
+     "L03",
+     "C01"
+    ],
+    "o": "Oye la canción pensando en quién cocina."
+   },
+   {
+    "t": "El Caimán",
+    "p": "Endaldo Cantillo bailó la danza del Caimán desde los años cuarenta. Fue pescador, árbitro y vendedor. Convirtió la matanza en décimas con lo que otros le contaron. En una sola vida se juntaron el oficio, la fiesta y el duelo.",
+    "f": [
+     "F98",
+     "F81",
+     "F82"
+    ],
+    "l": [
+     "L01"
+    ],
+    "o": "Busca en la crónica cada oficio del poeta."
+   },
+   {
+    "t": "La canción que acusa",
+    "p": "Santander Durán Escalona escribió «Las bananeras» siendo estudiante. Los Hermanos López y Jorge Oñate la grabaron en 1974. Un vallenato puede cantar a los muertos que el discurso oficial dejó sin nombre.",
+    "f": [
+     "F78",
+     "F79"
+    ],
+    "l": [
+     "L23",
+     "L01"
+    ],
+    "o": "Anota quién dice nosotros."
+   },
+   {
+    "t": "La sospecha",
+    "p": "José Antonio Figueroa sostiene que la imagen de una costa mágica y parrandera ayudó a tapar la violencia política. Conviene tomarlo en serio antes de celebrar y también antes de darle toda la razón.",
+    "f": [
+     "F67"
+    ],
+    "l": [
+     "L05"
+    ],
+    "o": "Prepara una objeción desde una fiesta que conozcas."
+   }
+  ],
+  "contra": [
+   "X14",
+   "X08"
+  ],
+  "acts": [
+   "Hagan el inventario de trabajos de una parranda y pongan un nombre de oficio a cada uno.",
+   "Comparen un minuto del radioteatro de La casa grande con el diálogo de la novela.",
+   "Escriban una décima sobre una puerta cerrada."
+  ],
+  "pend": "¿Qué se cantó en Ciénaga en diciembre de 1928?",
+  "sem": [
+   "semana-9",
+   "semana-10",
+   "semana-11",
+   "semana-12"
+  ]
+ },
+ {
+  "id": "plaza",
+  "t": "Plaza y organización negra",
+  "q": "¿Quién tiene autoridad para representar el pasado y reclamar el reconocimiento colectivo?",
+  "intro": "En la plaza de Ciénaga hay un hombre negro de pie. En los corregimientos del sur hay consejos comunitarios que piden ser consultados. Entre la estatua y la asamblea cabe casi todo el problema de este archivo.",
+  "img": "08-monumento",
+  "est": [
+   {
+    "t": "El monumento",
+    "p": "El Prometeo de la Libertad se levantó en 1978. Hernán Pérez Zapata, uno de sus promotores, explicó la figura como símbolo de la raza más oprimida. El símbolo es general. Las personas quedaron sin nombre.",
+    "f": [
+     "F11",
+     "F13",
+     "F94"
+    ],
+    "l": [
+     "L01"
+    ],
+    "o": "Mira el monumento y escribe a quién crees que representa. Vuelve a esa frase al final."
+   },
+   {
+    "t": "La negación",
+    "p": "En 2005 alguien afirmó en Ciénaga que en la zona nunca hubo negros. La frase llega por una cadena de citas y todavía no se ha visto su original. Conviene estudiarla con el mismo cuidado que se le exige a los demás documentos.",
+    "f": [
+     "F11",
+     "F12"
+    ],
+    "l": [
+     "L01"
+    ],
+    "o": "Sigue la cadena de citas hasta donde se corta."
+   },
+   {
+    "t": "Los consejos",
+    "p": "En la sentencia T-499 de 2018 los consejos comunitarios de Suto Gende, Guacamayal, Sevilla y Tucurinca reclaman que el municipio cambió la clasificación de su territorio sin consultarlos. La Corte entendió que ese cambio los afectaba directamente.",
+    "f": [
+     "F63",
+     "F64"
+    ],
+    "l": [
+     "L13",
+     "L10",
+     "L04",
+     "L11"
+    ],
+    "o": "Lee los hechos antes que las conclusiones."
+   },
+   {
+    "t": "Aprender a decirse",
+    "p": "En Luruaco, Sibelys Mejía Rodríguez estudió cómo los talleres y los proyectos enseñan a reconocerse como negros o afro. Encontró líderes convencidos, bases con dudas y mucho trabajo. Una identidad que se construye no es por eso una mentira.",
+    "f": [
+     "F58",
+     "F51"
+    ],
+    "l": [
+     "L18"
+    ],
+    "o": "Evita leer Luruaco como si fuera Tucurinca."
+   },
+   {
+    "t": "El dato que nadie cita",
+    "p": "Un estudio de Cinep recoge que una cuarta parte de los habitantes del municipio de Zona Bananera se reconoce afrodescendiente y advierte que casi nadie menciona el dato.",
+    "f": [
+     "F97",
+     "F60",
+     "F99"
+    ],
+    "l": [
+     "L04",
+     "L10",
+     "L11"
+    ],
+    "o": "Un porcentaje de hoy no prueba nada de 1928. Sí hace más difícil la frase «nunca hubo»."
+   }
+  ],
+  "contra": [
+   "X05",
+   "X12",
+   "X15"
+  ],
+  "acts": [
+   "Escriban una cartela de ochenta palabras para la plaza y léanla ante alguien que no pertenezca al curso.",
+   "Representen la reunión que no ocurrió entre la alcaldía y los consejos. Un grupo observa y anota quién interrumpe.",
+   "Hagan dos listas: lo que la sentencia prueba y lo que solo permite preguntar."
+  ],
+  "pend": "¿Quién debería firmar la cartela?",
+  "sem": [
+   "semana-13",
+   "semana-14",
+   "semana-15"
+  ]
+ }
+]

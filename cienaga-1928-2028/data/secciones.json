@@ -1,0 +1,277 @@
+{
+ "geografias": {
+  "t": "Geografías negras y movilidades antillanas",
+  "i": "¿Qué vidas quedan fuera cuando nombramos al Magdalena como una región bananera?",
+  "intro": [
+   "La expresión región bananera describe una mercancía. También decide qué se ve: fincas, trenes, empresa, huelga. La gente negra de esos mismos lugares aparece, si aparece, como mano de obra. Casi nada se cuenta de sus casas, sus cultos o sus discusiones.",
+   "Hablar de geografías negras es preguntar por los espacios que esa gente produjo y por la manera como los nombra. La categoría viene de Katherine McKittrick y orienta el proyecto de investigación del docente. Se usa aquí para buscar. No demuestra nada por sí sola."
+  ],
+  "b": [
+   {
+    "t": "Lo que hay antes del banano",
+    "p": "La zona al sur de Ciénaga tenía historia cuando llegó el tren. Viloria sigue allí a colonos, misioneros y al pueblo chimila entre los siglos XVII y XIX. Abello Vives y Bassi añaden que el Caribe colombiano no conoció la plantación azucarera de las islas. Hubo esclavización y hubo también gente negra libre en haciendas, puertos y rochelas. Empezar por 1899 borra ese tiempo.",
+    "f": [
+     "F62",
+     "F50"
+    ],
+    "l": [
+     "L01",
+     "L12"
+    ],
+    "x": ""
+   },
+   {
+    "t": "Quienes sembraban y también cobraban",
+    "p": "LeGrand encontró a campesinos que eran a la vez cultivadores y asalariados. La compañía reunió unas 60.000 hectáreas y desalojó colonos. Después de 1930, personas sin empleo ocuparon parte de esas tierras. El archivo de baldíos puede decir quiénes eran.",
+    "f": [
+     "F15",
+     "F24",
+     "F93"
+    ],
+    "l": [
+     "L04",
+     "L11"
+    ],
+    "x": ""
+   },
+   {
+    "t": "Los que llegaron por mar",
+    "p": "Christian Vengal nació en Curazao y presidía el sindicato ferroviario. Jorge Enrique Elías Caro estudia a trabajadores de Jamaica, Trinidad y Tobago, Barbados, Santa Lucía y Granada. LeGrand advierte que su número fue menor que en Centroamérica y que la Asamblea del Magdalena frenó una contratación hacia 1908. Las dos cosas pueden ser ciertas.",
+    "f": [
+     "F01",
+     "F16",
+     "F15"
+    ],
+    "l": [
+     "K01",
+     "K02",
+     "L02"
+    ],
+    "x": ""
+   },
+   {
+    "t": "Mujeres que el archivo cuenta de lado",
+    "p": "Para Costa Rica hay investigaciones sobre el trabajo de las mujeres antillanas. Para el Magdalena no se ha reunido ninguna en este archivo. No se rellenará ese hueco con el caso costarricense: sirve de método, y ahí termina su autoridad.",
+    "f": [
+     "F56",
+     "F33"
+    ],
+    "l": [
+     "K07"
+    ],
+    "x": ""
+   },
+   {
+    "t": "Consejos comunitarios",
+    "p": "Los consejos de Suto Gende, Guacamayal, Sevilla y Tucurinca llegaron en 2018 a la Corte Constitucional para defender la consulta sobre su territorio. En Luruaco, Mejía Rodríguez muestra que dentro de un consejo hay desacuerdos, cansancio y entusiasmo. Ninguna comunidad habla con una sola voz.",
+    "f": [
+     "F63",
+     "F58",
+     "F64"
+    ],
+    "l": [
+     "L10",
+     "L04",
+     "L11",
+     "L13",
+     "L18"
+    ],
+    "x": ""
+   },
+   {
+    "t": "Lo que se guarda",
+    "p": "Este archivo no publica entrevistas privadas, ubicaciones sensibles ni documentos internos de investigación. La decisión sobre qué contar, y cómo, corresponde primero a quien lo vivió.",
+    "f": [
+     "F76",
+     "F99"
+    ],
+    "l": [],
+    "x": ""
+   }
+  ],
+  "tabla": {
+   "t": "Categorías del curso y conclusiones de las fuentes",
+   "p": "La columna izquierda es del docente y se puede discutir. La derecha depende de documentos.",
+   "f": [
+    [
+     "Capitalismo racial",
+     "Una economía que organiza el trabajo y la ganancia clasificando a la gente por raza.",
+     "LeGrand sugiere un motivo racista en el veto de 1908 a los jamaiquinos. Falta ver el acta de la Asamblea."
+    ],
+    [
+     "Vidas negras",
+     "Nombrar a la gente por lo que hizo y quiso, además de lo que sufrió.",
+     "Hay pocas personas nombradas. El curso intenta que haya más."
+    ],
+    [
+     "Blanquitud monumental",
+     "Un modo de recordar que vuelve alegoría a personas con nombre.",
+     "El Prometeo muestra a un hombre negro y la negación de 2005 llega por citas."
+    ],
+    [
+     "Unidad submarina",
+     "El Caribe se comunica por debajo de sus fronteras, en la imagen de Kamau Brathwaite.",
+     "El mapa de 1924 prueba una red de barcos. No prueba una comunidad."
+    ]
+   ]
+  }
+ },
+ "cotidiana": {
+  "t": "Vida cotidiana y mundos populares",
+  "i": "¿Quién sostuvo la vida mientras se cargaban los racimos?",
+  "intro": [
+   "Los libros sobre la huelga saben mucho de jornales y poco de cocinas. Esta sección reúne lo que hay sobre comida, agua, oficio, fiesta y cuidado, y deja a la vista lo que falta.",
+   "El amor, la risa y la parranda también son historia. No se ponen aquí para aliviar el relato de la matanza. Están porque sin ellos no se entiende qué se perdió."
+  ],
+  "b": [
+   {
+    "t": "La orilla",
+    "p": "La pesca antecede al banano y lo sobrevive. En Tasajera el trabajo de jalar la red, limpiar, vender y cocinar se reparte entre parientes y vecinos. Una parte se cobra y otra no.",
+    "f": [
+     "F71",
+     "F85"
+    ],
+    "l": [
+     "L14",
+     "L15",
+     "L20"
+    ],
+    "x": ""
+   },
+   {
+    "t": "El almacén",
+    "p": "La compañía pagaba con bonos canjeables en sus propias tiendas. Vendía barato lo importado y dejaba a los campesinos sin compradores. La mesa de un trabajador era también un asunto de poder.",
+    "f": [
+     "F15",
+     "F49"
+    ],
+    "l": [
+     "L04"
+    ],
+    "x": ""
+   },
+   {
+    "t": "Los oficios",
+    "p": "Contratista, corvero, ferroviario, puyero son palabras del trabajo del banano que hay que documentar una por una. ¿Quién vendía comida, lavaba la ropa, atendía los partos o cosía? Para la zona no se ha reunido todavía ninguna fuente que lo diga.",
+    "f": [
+     "F18",
+     "F15"
+    ],
+    "l": [
+     "L22"
+    ],
+    "x": ""
+   },
+   {
+    "t": "El tallo tejido",
+    "p": "La calceta de banano salió de los desechos de la plantación. Veinticinco familias pasaron por el taller de Los Cocos. La nota institucional habla de emprendimiento. Falta saber cómo lo cuentan ellas.",
+    "f": [
+     "F92"
+    ],
+    "l": [
+     "L16",
+     "L04"
+    ],
+    "x": ""
+   },
+   {
+    "t": "La fiesta",
+    "p": "La danza del Caimán y las parrandas de diciembre enseñan a pertenecer. También reparten tareas. Alguien baila porque alguien cocina.",
+    "f": [
+     "F98",
+     "F80",
+     "F70"
+    ],
+    "l": [
+     "L01"
+    ],
+    "x": ""
+   },
+   {
+    "t": "El cuidado",
+    "p": "Quién veló a los heridos, quién buscó a los presos y quién crió a los hijos de los muertos son preguntas sin fuente en este archivo. La misión 07 y el laboratorio las recogen.",
+    "f": [
+     "F22",
+     "F21"
+    ],
+    "l": [
+     "L01"
+    ],
+    "x": ""
+   }
+  ],
+  "tabla": {
+   "t": "Un día, contado por sus trabajos",
+   "p": "Lo que cada fuente permite decir y lo que no.",
+   "f": [
+    [
+     "Pescar y vender",
+     "Documentado para el presente en F71 y para la vida de Cantillo en F98.",
+     "No hay datos de quién vendía pescado en los campamentos."
+    ],
+    [
+     "Cocinar",
+     "Sin fuente reunida.",
+     "Buscar en contratos de contratistas y en testimonios de F21 y F22."
+    ],
+    [
+     "Comprar",
+     "Bonos y almacenes, en F15.",
+     "Falta la voz de los tenderos de Ciénaga."
+    ],
+    [
+     "Tejer",
+     "Taller de calceta, en F92.",
+     "Falta la voz de las artesanas."
+    ],
+    [
+     "Festejar",
+     "Caimán y música de diciembre, en F98 y F80.",
+     "No hay fuente sobre las fiestas de los campamentos."
+    ]
+   ]
+  }
+ },
+ "sonoro": {
+  "t": "Archivo sonoro",
+  "i": "¿Qué guarda una voz que un expediente no guarda?",
+  "intro": [
+   "Este archivo no aloja canciones ni transcribe letras. Dice qué existe, quién lo hizo, dónde se oye y qué conviene escuchar. Los enlaces llevan a los sitios de quienes tienen los derechos.",
+   "Oír también es un método. La primera vez se anotan sonidos. La segunda, quién habla y a quién. La tercera se pregunta qué falta."
+  ],
+  "b": [],
+  "piezas": [
+   "F78",
+   "F79",
+   "F80",
+   "F81",
+   "F82",
+   "F83",
+   "F85",
+   "F84",
+   "F86"
+  ],
+  "guia": [
+   [
+    "Voz",
+    "¿Quién habla, desde dónde y con qué acento? ¿Dice yo, nosotros o ellos?"
+   ],
+   [
+    "Sonido",
+    "¿Qué instrumentos, ruidos o silencios hay? ¿Qué hacen con las palabras?"
+   ],
+   [
+    "Autoría",
+    "Separa a quien compuso, a quien interpreta, a quien grabó y a quien vende."
+   ],
+   [
+    "Circulación",
+    "¿Dónde se oía? ¿En cantina, en radio, en disco, en acto oficial?"
+   ],
+   [
+    "Ausencia",
+    "¿Quién no canta, no habla o solo aparece nombrado?"
+   ]
+  ]
+ }
+}

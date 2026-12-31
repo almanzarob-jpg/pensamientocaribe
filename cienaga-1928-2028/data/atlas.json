@@ -1,0 +1,1502 @@
+{
+ "estados": {
+  "doc": {
+   "n": "Comprobado en documento",
+   "d": "Una fuente identificada en la biblioteca sostiene la presencia de este tema en este lugar."
+  },
+  "aprox": {
+   "n": "Localización aproximada",
+   "d": "El lugar existe en las fuentes, pero su punto exacto o su trazado de época no están fijados."
+  },
+  "hip": {
+   "n": "Relación hipotética",
+   "d": "Pregunta de trabajo. Ninguna fuente reunida la prueba."
+  },
+  "sin": {
+   "n": "Mencionado, sin coordenada verificada",
+   "d": "El nombre aparece en una fuente. No se dibuja hasta tener un punto comprobable."
+  },
+  "pend": {
+   "n": "Fuente pendiente de consulta",
+   "d": "Hay una referencia concreta que todavía no se ha leído."
+  }
+ },
+ "capas": [
+  {
+   "k": "tierra",
+   "n": "Plantaciones y propiedad",
+   "q": "¿Quién tuvo título y quién tuvo cultivo?",
+   "t": "LeGrand calcula que la compañía reunió unas 60.000 hectáreas, a menudo con linderos vagos, y cuenta más de treinta y cinco desalojos de colonos entre 1920 y 1929. Entre 1930 y 1935 gente desempleada ocupó cerca de 9.500 hectáreas.",
+   "f": [
+    "F15",
+    "F24",
+    "F93"
+   ]
+  },
+  {
+   "k": "tren",
+   "n": "Ferrocarril, puerto y mercancías",
+   "q": "¿Qué transportaba el tren cuando no llevaba banano?",
+   "t": "La línea avanzó de Santa Marta a Ciénaga en 1887, a Riofrío en 1892, a Sevilla en 1894 y a Fundación en 1906. En 1925 movió 622.339 pasajeros.",
+   "f": [
+    "F96",
+    "F68",
+    "F89"
+   ]
+  },
+  {
+   "k": "agua",
+   "n": "Ríos, ciénagas y disputas por el agua",
+   "q": "¿Quién podía abrir una compuerta?",
+   "t": "Los canales de la compañía alteraron ríos, aislaron poblados campesinos y provocaron inundaciones y sequías. El problema llega al presente con otros dueños.",
+   "f": [
+    "F15",
+    "F97",
+    "F93",
+    "F77"
+   ]
+  },
+  {
+   "k": "antillas",
+   "n": "Migraciones antillanas",
+   "q": "¿Qué documento convierte una procedencia en una historia?",
+   "t": "Hay procedencias citadas, un dirigente nacido en Curazao y una red de vapores. Faltan las personas entre un puerto y otro.",
+   "f": [
+    "F16",
+    "F15",
+    "F89",
+    "F42"
+   ]
+  },
+  {
+   "k": "negras",
+   "n": "Poblaciones negras y consejos comunitarios",
+   "q": "¿Quién ha dicho que aquí no hubo negros y qué contesta el territorio?",
+   "t": "En 2018 la Corte Constitucional estudió la demanda de cuatro consejos comunitarios de la zona. La historia de sus familias está por escribirse con ellas.",
+   "f": [
+    "F63",
+    "F60",
+    "F97",
+    "F12"
+   ]
+  },
+  {
+   "k": "huelga",
+   "n": "Huelgas y organización obrera",
+   "q": "¿Quiénes caben en la palabra trabajadores?",
+   "t": "El comité se instaló en la sede del sindicato ferroviario. La huelga reunió a asalariados, colonos y comerciantes con intereses distintos.",
+   "f": [
+    "F01",
+    "F15",
+    "F49"
+   ]
+  },
+  {
+   "k": "violencia",
+   "n": "Violencia y represión",
+   "q": "¿Dónde ocurrió y quién lo dice?",
+   "t": "La plaza de la estación y los campamentos son dos versiones del lugar de las muertes. No se dibujan fosas ni posiciones de tropa, porque ninguna fuente las prueba.",
+   "f": [
+    "F01",
+    "F04",
+    "F09"
+   ]
+  },
+  {
+   "k": "oficios",
+   "n": "Oficios y economías cotidianas",
+   "q": "¿Quién cocinó, pescó, vendió y cuidó?",
+   "t": "Es la capa con más vacíos. Las fuentes sobre el banano hablan de jornales y casi nunca de quien sostenía la casa.",
+   "f": [
+    "F71",
+    "F92",
+    "F98",
+    "F15"
+   ]
+  },
+  {
+   "k": "memoria",
+   "n": "Lugares de memoria",
+   "q": "¿Quién escoge el sitio donde se recuerda?",
+   "t": "Una plaza con monumento, una novela con pueblo propio y muchos lugares sin placa.",
+   "f": [
+    "F11",
+    "F36",
+    "F17"
+   ]
+  },
+  {
+   "k": "musica",
+   "n": "Circuitos musicales y culturales",
+   "q": "¿Por dónde viaja una canción?",
+   "t": "De Ciénaga a Barranquilla y de allí a los estudios de Cartagena, la música hizo su propio mapa.",
+   "f": [
+    "F80",
+    "F81",
+    "F66"
+   ]
+  }
+ ],
+ "escalas": [
+  {
+   "k": "cienaga",
+   "n": "Ciénaga",
+   "b": [
+    -74.44,
+    -74.06,
+    10.86,
+    11.12
+   ],
+   "base": "zona"
+  },
+  {
+   "k": "zona",
+   "n": "Zona Bananera del Magdalena",
+   "b": [
+    -74.86,
+    -73.86,
+    10.42,
+    11.34
+   ],
+   "base": "zona"
+  },
+  {
+   "k": "costa",
+   "n": "Caribe colombiano",
+   "b": [
+    -77.2,
+    -71.2,
+    8.7,
+    12.6
+   ],
+   "base": "costa"
+  },
+  {
+   "k": "caribe",
+   "n": "Gran Caribe",
+   "b": [
+    -86,
+    -60,
+    7,
+    24.5
+   ],
+   "base": "carib"
+  }
+ ],
+ "lugares": [
+  {
+   "id": "L01",
+   "n": "Ciénaga",
+   "lat": 11.00703,
+   "lon": -74.24765,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Ciudad de la plaza de la estación, del comité de huelga y del monumento. También ciudad de pescadores, músicos y decimeros.",
+   "pres": [
+    {
+     "c": "tren",
+     "e": "doc",
+     "t": "El ferrocarril llegó en 1887, con 35 kilómetros de vía.",
+     "f": [
+      "F96"
+     ]
+    },
+    {
+     "c": "huelga",
+     "e": "doc",
+     "t": "Sede del comité de huelga en 1928, en el local del sindicato ferroviario.",
+     "f": [
+      "F01"
+     ]
+    },
+    {
+     "c": "violencia",
+     "e": "doc",
+     "t": "Los viajeros que llegaron a Barranquilla situaron las muertes en la estación. El punto señala la ciudad, no la plaza.",
+     "f": [
+      "F01",
+      "F04"
+     ]
+    },
+    {
+     "c": "antillas",
+     "e": "doc",
+     "t": "Christian Vengal, migrante de Curazao, presidía el sindicato ferroviario.",
+     "f": [
+      "F01"
+     ]
+    },
+    {
+     "c": "negras",
+     "e": "pend",
+     "t": "Payares registra la llegada de personas negras de otras provincias y de las islas. Falta leer el libro.",
+     "f": [
+      "F12",
+      "F11"
+     ]
+    },
+    {
+     "c": "oficios",
+     "e": "doc",
+     "t": "Endaldo Cantillo fue pescador unos treinta años y vendió en el mercado.",
+     "f": [
+      "F98"
+     ]
+    },
+    {
+     "c": "memoria",
+     "e": "doc",
+     "t": "Prometeo de la Libertad, de 1978.",
+     "f": [
+      "F11",
+      "F94"
+     ]
+    },
+    {
+     "c": "musica",
+     "e": "doc",
+     "t": "Pueblo de Guillermo Buitrago y de Endaldo Cantillo. La danza del Caimán une oficio, fiesta y tragedia.",
+     "f": [
+      "F80",
+      "F98"
+     ]
+    }
+   ],
+   "capas": [
+    "tren",
+    "huelga",
+    "violencia",
+    "antillas",
+    "negras",
+    "oficios",
+    "memoria",
+    "musica"
+   ],
+   "f": [
+    "F96",
+    "F01",
+    "F04",
+    "F12",
+    "F11",
+    "F98",
+    "F94",
+    "F80"
+   ]
+  },
+  {
+   "id": "L02",
+   "n": "Santa Marta",
+   "lat": 11.23855,
+   "lon": -74.19427,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Puerto de embarque, cabeza del ferrocarril y sede del consulado de Estados Unidos.",
+   "pres": [
+    {
+     "c": "tren",
+     "e": "doc",
+     "t": "Puerto de la línea de vapores de la United Fruit en 1924.",
+     "f": [
+      "F89",
+      "F96"
+     ]
+    },
+    {
+     "c": "violencia",
+     "e": "doc",
+     "t": "El consulado y la empresa enviaron desde aquí noticias de la huelga.",
+     "f": [
+      "F06"
+     ]
+    },
+    {
+     "c": "antillas",
+     "e": "aprox",
+     "t": "Lugar de entrada posible. El mapa de 1924 lo conecta con Cristóbal y, desde allí, con Kingston.",
+     "f": [
+      "F89",
+      "F34"
+     ]
+    }
+   ],
+   "capas": [
+    "tren",
+    "violencia",
+    "antillas"
+   ],
+   "f": [
+    "F89",
+    "F96",
+    "F06",
+    "F34"
+   ]
+  },
+  {
+   "id": "L03",
+   "n": "Barranquilla",
+   "lat": 10.96854,
+   "lon": -74.78132,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Aquí se imprimía La Prensa y llegaron los primeros viajeros con noticias.",
+   "pres": [
+    {
+     "c": "violencia",
+     "e": "doc",
+     "t": "La Prensa publicó las primeras cifras el 7 de diciembre de 1928.",
+     "f": [
+      "F01",
+      "F03",
+      "F04",
+      "F05"
+     ]
+    },
+    {
+     "c": "musica",
+     "e": "doc",
+     "t": "Ciudad donde trabajó Buitrago. En La Playa, a su lado, se rodó La langosta azul.",
+     "f": [
+      "F80",
+      "F73"
+     ]
+    }
+   ],
+   "capas": [
+    "violencia",
+    "musica"
+   ],
+   "f": [
+    "F01",
+    "F03",
+    "F04",
+    "F05",
+    "F80",
+    "F73"
+   ]
+  },
+  {
+   "id": "L04",
+   "n": "Prado-Sevilla",
+   "lat": 10.76343,
+   "lon": -74.13916,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Población de la línea donde la compañía tuvo edificios.",
+   "pres": [
+    {
+     "c": "tierra",
+     "e": "doc",
+     "t": "Edificios de la empresa, destruidos después de la masacre.",
+     "f": [
+      "F01"
+     ]
+    },
+    {
+     "c": "tren",
+     "e": "doc",
+     "t": "La vía llegó en 1894.",
+     "f": [
+      "F96"
+     ]
+    },
+    {
+     "c": "violencia",
+     "e": "doc",
+     "t": "Según un documento de la empresa, allí murió Erasmo Coronel.",
+     "f": [
+      "F43"
+     ]
+    },
+    {
+     "c": "negras",
+     "e": "doc",
+     "t": "Consejo comunitario de Sevilla, demandante en la sentencia T-499 de 2018.",
+     "f": [
+      "F63"
+     ]
+    },
+    {
+     "c": "oficios",
+     "e": "doc",
+     "t": "En la vereda Los Cocos un taller enseñó a tejer calceta de banano a veinticinco familias.",
+     "f": [
+      "F92"
+     ]
+    }
+   ],
+   "capas": [
+    "tierra",
+    "tren",
+    "violencia",
+    "negras",
+    "oficios"
+   ],
+   "f": [
+    "F01",
+    "F96",
+    "F43",
+    "F63",
+    "F92"
+   ]
+  },
+  {
+   "id": "L05",
+   "n": "Aracataca",
+   "lat": 10.59181,
+   "lon": -74.18983,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Municipio de la zona y lugar de nacimiento de García Márquez.",
+   "pres": [
+    {
+     "c": "tierra",
+     "e": "doc",
+     "t": "Uno de los municipios del cultivo.",
+     "f": [
+      "F49"
+     ]
+    },
+    {
+     "c": "violencia",
+     "e": "pend",
+     "t": "Nombrado con frecuencia en el libro de Cortés Vargas, que falta leer.",
+     "f": [
+      "F09"
+     ]
+    },
+    {
+     "c": "memoria",
+     "e": "hip",
+     "t": "La relación entre Aracataca y Macondo es de lectura. No conviene buscar en una los hechos de la otra.",
+     "f": [
+      "F17",
+      "F14"
+     ]
+    }
+   ],
+   "capas": [
+    "tierra",
+    "violencia",
+    "memoria"
+   ],
+   "f": [
+    "F49",
+    "F09",
+    "F17",
+    "F14"
+   ]
+  },
+  {
+   "id": "L06",
+   "n": "Fundación",
+   "lat": 10.52066,
+   "lon": -74.18504,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Final de la línea del ferrocarril durante la época del banano.",
+   "pres": [
+    {
+     "c": "tren",
+     "e": "doc",
+     "t": "La vía llegó en 1906. El contrato exigía seguir hasta el río Magdalena y no se cumplió.",
+     "f": [
+      "F96"
+     ]
+    }
+   ],
+   "capas": [
+    "tren"
+   ],
+   "f": [
+    "F96"
+   ]
+  },
+  {
+   "id": "L07",
+   "n": "El Retén",
+   "lat": 10.61135,
+   "lon": -74.26824,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Municipio actual.",
+   "pres": [
+    {
+     "c": "tierra",
+     "e": "pend",
+     "t": "Sin documento asociado todavía. Buscar en los expedientes de baldíos.",
+     "f": [
+      "F93"
+     ]
+    }
+   ],
+   "capas": [
+    "tierra"
+   ],
+   "f": [
+    "F93"
+   ]
+  },
+  {
+   "id": "L08",
+   "n": "Bogotá",
+   "lat": 4.598,
+   "lon": -74.085,
+   "ex": "actual",
+   "base": "Natural Earth",
+   "txt": "Desde aquí la diplomacia transmitió las cifras de la empresa.",
+   "pres": [
+    {
+     "c": "violencia",
+     "e": "doc",
+     "t": "Despachos de diciembre de 1928 y enero de 1929.",
+     "f": [
+      "F07",
+      "F08"
+     ]
+    }
+   ],
+   "capas": [
+    "violencia"
+   ],
+   "f": [
+    "F07",
+    "F08"
+   ]
+  },
+  {
+   "id": "L09",
+   "n": "Orihueca",
+   "lat": 10.83899,
+   "lon": -74.16766,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Pueblo de la línea, en el actual municipio de Zona Bananera.",
+   "pres": [
+    {
+     "c": "tierra",
+     "e": "doc",
+     "t": "Nombrado entre los pueblos del banano por las fuentes que cita Abello Vives.",
+     "f": [
+      "F49"
+     ]
+    },
+    {
+     "c": "tren",
+     "e": "pend",
+     "t": "Falta un horario o un plano que confirme la estación y su fecha.",
+     "f": [
+      "F96"
+     ]
+    }
+   ],
+   "capas": [
+    "tierra",
+    "tren"
+   ],
+   "f": [
+    "F49",
+    "F96"
+   ]
+  },
+  {
+   "id": "L10",
+   "n": "Guacamayal",
+   "lat": 10.75172,
+   "lon": -74.15979,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Corregimiento con consejo comunitario.",
+   "pres": [
+    {
+     "c": "negras",
+     "e": "doc",
+     "t": "Consejo comunitario de Guacamayal, demandante en la sentencia T-499 de 2018.",
+     "f": [
+      "F63"
+     ]
+    },
+    {
+     "c": "tierra",
+     "e": "pend",
+     "t": "Falta documento de época.",
+     "f": [
+      "F93"
+     ]
+    }
+   ],
+   "capas": [
+    "negras",
+    "tierra"
+   ],
+   "f": [
+    "F63",
+    "F93"
+   ]
+  },
+  {
+   "id": "L11",
+   "n": "Tucurinca",
+   "lat": 10.65098,
+   "lon": -74.16621,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Corregimiento con consejo comunitario, a orillas del río del mismo nombre.",
+   "pres": [
+    {
+     "c": "negras",
+     "e": "doc",
+     "t": "Consejo comunitario de Tucurinca, demandante en la sentencia T-499 de 2018.",
+     "f": [
+      "F63"
+     ]
+    },
+    {
+     "c": "tierra",
+     "e": "doc",
+     "t": "Nombrado entre los pueblos del banano por las fuentes que cita Abello Vives.",
+     "f": [
+      "F49"
+     ]
+    },
+    {
+     "c": "agua",
+     "e": "doc",
+     "t": "El río Tucurinca alimenta uno de los distritos de riego.",
+     "f": [
+      "F97"
+     ]
+    },
+    {
+     "c": "antillas",
+     "e": "hip",
+     "t": "¿Vivieron aquí familias de Jamaica o de otras islas? Es la pregunta de la semana 8. Ninguna fuente reunida lo prueba.",
+     "f": []
+    }
+   ],
+   "capas": [
+    "negras",
+    "tierra",
+    "agua",
+    "antillas"
+   ],
+   "f": [
+    "F63",
+    "F49",
+    "F97"
+   ]
+  },
+  {
+   "id": "L12",
+   "n": "Riofrío",
+   "lat": 10.90522,
+   "lon": -74.17193,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Primer lugar del cultivo comercial.",
+   "pres": [
+    {
+     "c": "tierra",
+     "e": "doc",
+     "t": "El cultivo comercial empezó en 1887.",
+     "f": [
+      "F96"
+     ]
+    },
+    {
+     "c": "tren",
+     "e": "doc",
+     "t": "La vía llegó en 1892.",
+     "f": [
+      "F96"
+     ]
+    },
+    {
+     "c": "agua",
+     "e": "pend",
+     "t": "Acuatenientes sitúa en Río Frío una disputa reciente por el agua. Falta ver la película.",
+     "f": [
+      "F77"
+     ]
+    }
+   ],
+   "capas": [
+    "tierra",
+    "tren",
+    "agua"
+   ],
+   "f": [
+    "F96",
+    "F77"
+   ]
+  },
+  {
+   "id": "L13",
+   "n": "Suto Gende",
+   "lat": null,
+   "lon": null,
+   "ex": "sin",
+   "base": "",
+   "txt": "Consejo comunitario demandante en la sentencia T-499. Falta un punto comprobable.",
+   "pres": [
+    {
+     "c": "negras",
+     "e": "sin",
+     "t": "Nombrado en la sentencia junto con Guacamayal, Sevilla y Tucurinca.",
+     "f": [
+      "F63"
+     ]
+    }
+   ],
+   "capas": [
+    "negras"
+   ],
+   "f": [
+    "F63"
+   ]
+  },
+  {
+   "id": "L14",
+   "n": "Tasajera",
+   "lat": 10.97913,
+   "lon": -74.32512,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Corregimiento de pescadores en el municipio de Puebloviejo, entre el mar y la Ciénaga Grande.",
+   "pres": [
+    {
+     "c": "oficios",
+     "e": "doc",
+     "t": "Lugar de trabajo de Enoy Ortiz Ayala, protagonista de Jaladora del mar.",
+     "f": [
+      "F71"
+     ]
+    },
+    {
+     "c": "agua",
+     "e": "doc",
+     "t": "La pesca depende del paso del agua entre el mar y la ciénaga.",
+     "f": [
+      "F71"
+     ]
+    }
+   ],
+   "capas": [
+    "oficios",
+    "agua"
+   ],
+   "f": [
+    "F71"
+   ]
+  },
+  {
+   "id": "L15",
+   "n": "Puebloviejo",
+   "lat": 10.99376,
+   "lon": -74.28439,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Cabecera del municipio al que pertenece Tasajera.",
+   "pres": [
+    {
+     "c": "oficios",
+     "e": "doc",
+     "t": "Municipio pesquero donde se rodó Jaladora del mar.",
+     "f": [
+      "F71"
+     ]
+    }
+   ],
+   "capas": [
+    "oficios"
+   ],
+   "f": [
+    "F71"
+   ]
+  },
+  {
+   "id": "L16",
+   "n": "Los Cocos, Sevilla",
+   "lat": null,
+   "lon": null,
+   "ex": "sin",
+   "base": "",
+   "txt": "Vereda del taller de calceta de banano. Falta un punto comprobable.",
+   "pres": [
+    {
+     "c": "oficios",
+     "e": "sin",
+     "t": "Taller artesanal de 2019.",
+     "f": [
+      "F92"
+     ]
+    }
+   ],
+   "capas": [
+    "oficios"
+   ],
+   "f": [
+    "F92"
+   ]
+  },
+  {
+   "id": "L17",
+   "n": "Guamachito",
+   "lat": 10.69415,
+   "lon": -74.15429,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Corregimiento entre Sevilla y Tucurinca.",
+   "pres": [
+    {
+     "c": "negras",
+     "e": "pend",
+     "t": "Señalado por el docente como lugar de atención. Falta una fuente pública que lo trate.",
+     "f": []
+    },
+    {
+     "c": "tierra",
+     "e": "pend",
+     "t": "Buscar en los expedientes de baldíos.",
+     "f": [
+      "F93"
+     ]
+    }
+   ],
+   "capas": [
+    "negras",
+    "tierra"
+   ],
+   "f": [
+    "F93"
+   ]
+  },
+  {
+   "id": "L18",
+   "n": "Luruaco",
+   "lat": 10.61712,
+   "lon": -75.15146,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Municipio del Atlántico con dos consejos comunitarios.",
+   "pres": [
+    {
+     "c": "negras",
+     "e": "doc",
+     "t": "Kusuto Magende se constituyó en 2004 y Matamba en 2012.",
+     "f": [
+      "F58"
+     ]
+    }
+   ],
+   "capas": [
+    "negras"
+   ],
+   "f": [
+    "F58"
+   ]
+  },
+  {
+   "id": "L19",
+   "n": "Estación de Ciénaga",
+   "lat": null,
+   "lon": null,
+   "ex": "sin",
+   "base": "",
+   "txt": "La plaza de la estación. Falta un plano de la época que permita dibujarla.",
+   "pres": [
+    {
+     "c": "violencia",
+     "e": "sin",
+     "t": "Lugar de la concentración según los viajeros.",
+     "f": [
+      "F01",
+      "F04"
+     ]
+    },
+    {
+     "c": "huelga",
+     "e": "sin",
+     "t": "Punto de reunión de los huelguistas.",
+     "f": [
+      "F01"
+     ]
+    }
+   ],
+   "capas": [
+    "violencia",
+    "huelga"
+   ],
+   "f": [
+    "F01",
+    "F04"
+   ]
+  },
+  {
+   "id": "L20",
+   "n": "Ciénaga Grande de Santa Marta",
+   "lat": 10.86,
+   "lon": -74.45,
+   "ex": "actual",
+   "base": "Centro aproximado, leído sobre la base de Natural Earth",
+   "txt": "Laguna de agua salobre separada del mar por una barra de arena.",
+   "pres": [
+    {
+     "c": "agua",
+     "e": "aprox",
+     "t": "El punto marca el cuerpo de agua, no una localidad.",
+     "f": [
+      "F85"
+     ]
+    },
+    {
+     "c": "oficios",
+     "e": "aprox",
+     "t": "Territorio de pesca de los pueblos palafitos.",
+     "f": [
+      "F85"
+     ]
+    }
+   ],
+   "capas": [
+    "agua",
+    "oficios"
+   ],
+   "f": [
+    "F85"
+   ]
+  },
+  {
+   "id": "L21",
+   "n": "Sincerín",
+   "lat": null,
+   "lon": null,
+   "ex": "sin",
+   "base": "",
+   "txt": "Ingenio azucarero de Bolívar que cerró en 1914, según LeGrand.",
+   "pres": [
+    {
+     "c": "oficios",
+     "e": "sin",
+     "t": "Parte de sus trabajadores pasó a la zona bananera.",
+     "f": [
+      "F15"
+     ]
+    }
+   ],
+   "capas": [
+    "oficios"
+   ],
+   "f": [
+    "F15"
+   ]
+  },
+  {
+   "id": "L22",
+   "n": "Campamentos de la compañía",
+   "lat": null,
+   "lon": null,
+   "ex": "sin",
+   "base": "",
+   "txt": "Barracas de trabajadores repartidas por las fincas.",
+   "pres": [
+    {
+     "c": "violencia",
+     "e": "sin",
+     "t": "Lugar de las muertes según las versiones oficiales.",
+     "f": [
+      "F01"
+     ]
+    },
+    {
+     "c": "oficios",
+     "e": "sin",
+     "t": "Vivienda, cocina y cuidado de los trabajadores. Falta un plano.",
+     "f": [
+      "F40"
+     ]
+    }
+   ],
+   "capas": [
+    "violencia",
+    "oficios"
+   ],
+   "f": [
+    "F01",
+    "F40"
+   ]
+  },
+  {
+   "id": "L23",
+   "n": "Valledupar",
+   "lat": 10.46538,
+   "lon": -73.2531,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Ciudad del Cesar, centro del relato oficial del vallenato.",
+   "pres": [
+    {
+     "c": "musica",
+     "e": "aprox",
+     "t": "El vallenato que cantó la masacre circuló desde el Valle de Upar. El punto señala una ciudad y no el sitio de composición.",
+     "f": [
+      "F78",
+      "F67"
+     ]
+    }
+   ],
+   "capas": [
+    "musica"
+   ],
+   "f": [
+    "F78",
+    "F67"
+   ]
+  },
+  {
+   "id": "C01",
+   "n": "Cartagena",
+   "lat": 10.39817,
+   "lon": -75.49328,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Puerto y ciudad de Discos Fuentes.",
+   "pres": [
+    {
+     "c": "musica",
+     "e": "doc",
+     "t": "Buitrago grabó aquí para Discos Fuentes.",
+     "f": [
+      "F80"
+     ]
+    },
+    {
+     "c": "tren",
+     "e": "doc",
+     "t": "Escala de los vapores de la United Fruit en 1924.",
+     "f": [
+      "F89"
+     ]
+    }
+   ],
+   "capas": [
+    "musica",
+    "tren"
+   ],
+   "f": [
+    "F80",
+    "F89"
+   ]
+  },
+  {
+   "id": "K01",
+   "n": "Kingston, Jamaica",
+   "lat": 17.977,
+   "lon": -76.767,
+   "ex": "actual",
+   "base": "Natural Earth",
+   "txt": "Puerto de las líneas de la United Fruit. Un punto en el mapa no es el viaje de nadie.",
+   "pres": [
+    {
+     "c": "tren",
+     "e": "doc",
+     "t": "Escala de la línea de vapores en 1924.",
+     "f": [
+      "F89"
+     ]
+    },
+    {
+     "c": "antillas",
+     "e": "pend",
+     "t": "Procedencia nombrada por Payares. Carta de 1910 atribuida al cónsul López Pomareda.",
+     "f": [
+      "F12",
+      "F42"
+     ]
+    }
+   ],
+   "capas": [
+    "tren",
+    "antillas"
+   ],
+   "f": [
+    "F89",
+    "F12",
+    "F42"
+   ]
+  },
+  {
+   "id": "K02",
+   "n": "Willemstad, Curazao",
+   "lat": 12.112,
+   "lon": -68.872,
+   "ex": "actual",
+   "base": "Natural Earth",
+   "txt": "Curazao es la procedencia de Christian Vengal.",
+   "pres": [
+    {
+     "c": "antillas",
+     "e": "doc",
+     "t": "Procedencia de Vengal, según F01. La isla se representa con su capital.",
+     "f": [
+      "F01"
+     ]
+    }
+   ],
+   "capas": [
+    "antillas"
+   ],
+   "f": [
+    "F01"
+   ]
+  },
+  {
+   "id": "K03",
+   "n": "Oranjestad, Aruba",
+   "lat": 12.522,
+   "lon": -70.026,
+   "ex": "actual",
+   "base": "Natural Earth",
+   "txt": "Procedencia nombrada por Payares.",
+   "pres": [
+    {
+     "c": "antillas",
+     "e": "pend",
+     "t": "Falta leer la página de Payares.",
+     "f": [
+      "F12"
+     ]
+    }
+   ],
+   "capas": [
+    "antillas"
+   ],
+   "f": [
+    "F12"
+   ]
+  },
+  {
+   "id": "K04",
+   "n": "La Habana, Cuba",
+   "lat": 23.134,
+   "lon": -82.366,
+   "ex": "actual",
+   "base": "Natural Earth",
+   "txt": "El punto señala la capital, no un puerto de salida.",
+   "pres": [
+    {
+     "c": "antillas",
+     "e": "pend",
+     "t": "Cuba, procedencia nombrada por Payares.",
+     "f": [
+      "F12"
+     ]
+    }
+   ],
+   "capas": [
+    "antillas"
+   ],
+   "f": [
+    "F12"
+   ]
+  },
+  {
+   "id": "K05",
+   "n": "Puerto Príncipe, Haití",
+   "lat": 18.543,
+   "lon": -72.338,
+   "ex": "actual",
+   "base": "Natural Earth",
+   "txt": "El punto señala la capital, no un puerto de salida.",
+   "pres": [
+    {
+     "c": "antillas",
+     "e": "pend",
+     "t": "Haití, procedencia nombrada por Payares.",
+     "f": [
+      "F12"
+     ]
+    }
+   ],
+   "capas": [
+    "antillas"
+   ],
+   "f": [
+    "F12"
+   ]
+  },
+  {
+   "id": "K06",
+   "n": "Colón y Cristóbal, Panamá",
+   "lat": 9.365,
+   "lon": -79.875,
+   "ex": "actual",
+   "base": "Natural Earth",
+   "txt": "Nudo de las líneas de vapores en el extremo caribeño del canal.",
+   "pres": [
+    {
+     "c": "tren",
+     "e": "doc",
+     "t": "Trasbordo entre la línea de la costa colombiana y la de Jamaica en 1924.",
+     "f": [
+      "F89"
+     ]
+    },
+    {
+     "c": "antillas",
+     "e": "hip",
+     "t": "Paso posible de trabajadores antillanos hacia el Magdalena. Falta una lista de pasajeros.",
+     "f": []
+    }
+   ],
+   "capas": [
+    "tren",
+    "antillas"
+   ],
+   "f": [
+    "F89"
+   ]
+  },
+  {
+   "id": "K07",
+   "n": "Limón, Costa Rica",
+   "lat": 10,
+   "lon": -83.033,
+   "ex": "actual",
+   "base": "Natural Earth",
+   "txt": "Otro enclave de la United Fruit con trabajadores antillanos.",
+   "pres": [
+    {
+     "c": "antillas",
+     "e": "doc",
+     "t": "Historia bien documentada de una población antillana. Sirve para comparar y no prueba nada sobre el Magdalena.",
+     "f": [
+      "F31",
+      "F33",
+      "F56",
+      "F57"
+     ]
+    },
+    {
+     "c": "tren",
+     "e": "doc",
+     "t": "Puerto de la línea de vapores en 1924.",
+     "f": [
+      "F89"
+     ]
+    }
+   ],
+   "capas": [
+    "antillas",
+    "tren"
+   ],
+   "f": [
+    "F31",
+    "F33",
+    "F56",
+    "F57",
+    "F89"
+   ]
+  },
+  {
+   "id": "K09",
+   "n": "Port Antonio, Jamaica",
+   "lat": 18.17889,
+   "lon": -76.45215,
+   "ex": "actual",
+   "base": "GeoNames",
+   "txt": "Puerto bananero de Jamaica.",
+   "pres": [
+    {
+     "c": "tren",
+     "e": "doc",
+     "t": "Figura entre los puertos de la empresa en el mapa de 1924.",
+     "f": [
+      "F89",
+      "F34"
+     ]
+    }
+   ],
+   "capas": [
+    "tren"
+   ],
+   "f": [
+    "F89",
+    "F34"
+   ]
+  },
+  {
+   "id": "K08",
+   "n": "Nueva York",
+   "lat": 40.71,
+   "lon": -74,
+   "ex": "actual",
+   "base": "Natural Earth",
+   "txt": "Destino de los barcos. Queda fuera del encuadre del mapa.",
+   "pres": [
+    {
+     "c": "tren",
+     "e": "doc",
+     "t": "El vapor Santa Marta en un muelle del East River, entre 1910 y 1915.",
+     "f": [
+      "F90"
+     ]
+    }
+   ],
+   "capas": [
+    "tren"
+   ],
+   "f": [
+    "F90"
+   ]
+  }
+ ],
+ "relaciones": [
+  {
+   "id": "R01",
+   "c": "tren",
+   "e": "aprox",
+   "de": "L02",
+   "a": "L06",
+   "via": 1,
+   "t": "Ferrocarril de Santa Marta a Fundación. Las fechas están documentadas. El trazado es el de la vía férrea actual en Natural Earth y puede diferir del de 1906.",
+   "f": [
+    "F96"
+   ]
+  },
+  {
+   "id": "R02",
+   "c": "tren",
+   "e": "doc",
+   "de": "L02",
+   "a": "C01",
+   "t": "Línea de la United Fruit entre Santa Marta, Puerto Colombia y Cartagena, en el mapa de 1924.",
+   "f": [
+    "F89"
+   ]
+  },
+  {
+   "id": "R03",
+   "c": "tren",
+   "e": "doc",
+   "de": "C01",
+   "a": "K06",
+   "t": "Línea de la United Fruit entre Cartagena y Cristóbal, en el mapa de 1924.",
+   "f": [
+    "F89"
+   ]
+  },
+  {
+   "id": "R04",
+   "c": "tren",
+   "e": "doc",
+   "de": "K06",
+   "a": "K01",
+   "t": "Línea de la United Fruit entre Cristóbal y Kingston, en el mapa de 1924.",
+   "f": [
+    "F89"
+   ]
+  },
+  {
+   "id": "R05",
+   "c": "tren",
+   "e": "doc",
+   "de": "K06",
+   "a": "K07",
+   "t": "Línea de la United Fruit entre Cristóbal y Limón, en el mapa de 1924.",
+   "f": [
+    "F89"
+   ]
+  },
+  {
+   "id": "R06",
+   "c": "tren",
+   "e": "pend",
+   "de": "K01",
+   "a": "K09",
+   "t": "Escala en Port Antonio de la ruta Santa Marta, Colón, Kingston, Nueva York, según Putnam. Se conoce por una cita y falta la página.",
+   "f": [
+    "F34"
+   ]
+  },
+  {
+   "id": "R07",
+   "c": "antillas",
+   "e": "hip",
+   "de": "K02",
+   "a": "L01",
+   "t": "Christian Vengal nació en Curazao y dirigió un sindicato en Ciénaga. La procedencia tiene fuente. El trayecto, la fecha y las escalas se desconocen.",
+   "f": [
+    "F01"
+   ]
+  },
+  {
+   "id": "R08",
+   "c": "antillas",
+   "e": "hip",
+   "de": "K01",
+   "a": "L11",
+   "t": "Kingston y Tucurinca. Es una pregunta del curso. La red de vapores muestra que el viaje era posible con trasbordo en Cristóbal. Nadie ha probado que alguien lo hiciera.",
+   "f": [
+    "F89"
+   ]
+  },
+  {
+   "id": "R09",
+   "c": "antillas",
+   "e": "pend",
+   "de": "K01",
+   "a": "L02",
+   "t": "Carta de 1910 entre el consulado en Kingston y el resguardo de Santa Marta. Se conoce por una cita.",
+   "f": [
+    "F42",
+    "F12"
+   ]
+  },
+  {
+   "id": "R10",
+   "c": "violencia",
+   "e": "doc",
+   "de": "L01",
+   "a": "L03",
+   "t": "Viajeros y telegramas llevaron a Barranquilla las primeras versiones de la matanza.",
+   "f": [
+    "F01",
+    "F04"
+   ]
+  },
+  {
+   "id": "R11",
+   "c": "musica",
+   "e": "doc",
+   "de": "L01",
+   "a": "L03",
+   "t": "Guillermo Buitrago empezó en Ciénaga y trabajó en Barranquilla.",
+   "f": [
+    "F80"
+   ]
+  },
+  {
+   "id": "R12",
+   "c": "musica",
+   "e": "doc",
+   "de": "L03",
+   "a": "C01",
+   "t": "Las grabaciones de Buitrago para Discos Fuentes se hicieron en Cartagena.",
+   "f": [
+    "F80"
+   ]
+  },
+  {
+   "id": "R13",
+   "c": "musica",
+   "e": "hip",
+   "de": "L23",
+   "a": "L01",
+   "t": "Una canción escrita lejos de Ciénaga le dio a la masacre una versión que muchos cantan. Falta documentar su circulación en la ciudad.",
+   "f": [
+    "F78",
+    "F79"
+   ]
+  }
+ ]
+}

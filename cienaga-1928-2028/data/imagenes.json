@@ -1,0 +1,29 @@
+{
+ "h-cinco": {
+  "w": 650,
+  "h": 430,
+  "t": "Retrato de cinco dirigentes de la huelga, 1928",
+  "alt": "Fotografía en sepia de cinco hombres con traje y corbata, tres sentados y dos de pie. Sobre las chaquetas hay números escritos a mano y, en dos casos, la palabra out.",
+  "pie": "Fotografía histórica, 1928. Autoría desconocida. El pie que circula nombra, de izquierda a derecha, a Pedro M. del Río, Bernardino Guerrero, Raúl Eduardo Mahecha, Nicanor Serrano y Erasmo Coronel. Los números y la palabra out se escribieron después, en el archivo de la empresa.",
+  "der": "Dominio público, según Wikimedia Commons",
+  "f": "F87"
+ },
+ "h-mapa": {
+  "w": 960,
+  "h": 840,
+  "t": "Líneas de vapores de la United Fruit, 1924. Detalle del Caribe",
+  "alt": "Detalle de un mapa impreso con líneas rojas entre puertos del Caribe. Se leen Santa Marta, Puerto Colombia, Cartagena, Cristóbal, Port Limón, Kingston, Port Antonio y Havana.",
+  "pie": "Mapa histórico, 1924. United Fruit Company. Detalle. Las líneas rojas son rutas anunciadas por la empresa, no viajes de personas.",
+  "der": "Dominio público. Smithsonian Libraries, por Wikimedia Commons",
+  "f": "F89"
+ },
+ "h-vapor": {
+  "w": 1024,
+  "h": 751,
+  "t": "El vapor Santa Marta en Nueva York, entre 1910 y 1915",
+  "alt": "Fotografía en blanco y negro de un barco blanco amarrado en un muelle con nieve. En la proa se lee Santa Marta.",
+  "pie": "Fotografía histórica, c. 1910-1915. Bain News Service. Biblioteca del Congreso, ggbain.11235.",
+  "der": "Sin restricciones conocidas",
+  "f": "F90"
+ }
+}
