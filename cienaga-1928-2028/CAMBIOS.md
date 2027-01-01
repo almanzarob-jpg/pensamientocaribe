@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 4.1.0, 1 de enero de 2027
+
+- Los mapas tienen relieve. Se ven la Sierra Nevada, la Ciénaga Grande, los ríos de la zona y el fondo del mar. El cambio está en la travesía, el atlas, la red de relaciones y la portada.
+- La travesía suma nombres de ríos, mar y montaña, y una escala en kilómetros.
+- Los trazos de Curazao y de Santa Marta a Cartagena van por el mar. Siguen siendo dibujos nuestros.
+- El mapa avisa que la costa, los ríos y las ciénagas son los de hoy.
+
 ## 4.0.0, 1 de enero de 2027
 
 **Nuevo**

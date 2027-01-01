@@ -1,6 +1,6 @@
 /* Carga bajo demanda. Cada módulo trae su código, sus datos y su biblioteca solo cuando alguien lo abre. */
 'use strict';
-const VS='?v=5';
+const VS='?v=6';
 const Datos={_:{},de(n){return this._[n]??=fetch(`data/${n}.json${VS}`).then(r=>{if(!r.ok)throw Error(n+' '+r.status);return r.json()}).catch(e=>{delete this._[n];throw e})}};
 const Guion={_:{},de(u){return this._[u]??=new Promise((si,no)=>{const s=document.createElement('script');s.src=u+VS;s.onload=si;s.onerror=()=>{delete this._[u];s.remove();no(Error(u))};document.head.append(s)})},
  css(u){if(!$(`link[data-m="${u}"]`)){const l=document.createElement('link');l.rel='stylesheet';l.href=u+VS;l.dataset.m=u;$('link[href*="estilo.css"]').before(l)}}};
