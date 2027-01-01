@@ -1,5 +1,7 @@
 # Arquitectura del sitio
 
+Versión 4.0.0 en desarrollo. Las secciones y los datos de la 3.1 siguen igual. Lo nuevo se suma en módulos que se pueden apagar.
+
 ## Secciones
 
 | Letra | Sección | Direcciones |
@@ -50,7 +52,43 @@ Un lugar no tiene un solo grado de certeza. Cada presencia en una capa lleva el 
 | `libreta.js` | Once herramientas, libreta y dibujo |
 | `laboratorio.js`, `almacen.js` | Misiones en equipo, sin cambios de fondo |
 
-## Decisiones
+## Módulos de la versión 4
+
+Cada uno tiene su archivo, sus datos y su dirección. Se descarga al abrirlo. `modulos.js` lleva la lista y el interruptor `APAGADOS`.
+
+| Dirección | Archivo | Datos | Biblioteca |
+|---|---|---|---|
+| `#evidencia` | `evidencia-vista.js` | `evidencias`, `procedencias` | |
+| `#mirada` | `mirada.js` | `talleres` | OpenSeadragon, Annotorious |
+| `#relaciones` | `relaciones.js` | `red`, `tiempos` | Cytoscape |
+| `#tiempos` | `tiempos.js` | `tiempos` | |
+| `#escucha` | `escucha.js` | `talleres` | wavesurfer |
+| `#versiones` | `versiones.js` | `versiones` | |
+| `#propuesta` | `propuesta.js`, `valida-propuesta.js` | | Ajv, ya compilado |
+| `#buscar` | `buscar.js` | `vocabulario` | MiniSearch |
+| `#etica` | `evidencia.js` | | |
+
+La consulta queda en la dirección: `#relaciones?vista=lista&est=hipotetica` o `#tiempos?marca=E07` se pueden enviar a otra persona.
+
+Los esquemas de `esquemas/` describen cada archivo de datos. `npm run comprobar` valida, cruza referencias, regenera la documentación derivada y busca material privado. `npm run pruebas` abre el sitio en dos tamaños.
+
+## Decisiones de la versión 4
+
+**Separar las preguntas.** Una coordenada exacta puede acompañar una hipótesis y un original puede mentir. Con una sola etiqueta eso no se podía decir.
+
+**La red tiene menos líneas de las que podría.** Dos personas citadas en el mismo libro no quedan unidas. Solo hay relación si un pasaje la afirma. No hay medidas de centralidad ni grupos calculados, porque medirían qué se ha leído en esta biblioteca y parecerían medir la historia.
+
+**El horizonte antillano va aparte.** Aparece con línea de hipótesis y con la lista de documentos que harían falta. Una ruta de la compañía no prueba que alguien viajó.
+
+**El mapa de 1924 muestra su error.** La cifra está junto al control de transparencia. Ocultarla haría pasar un folleto comercial por una medición.
+
+**Mirar no clasifica.** La anotación de imágenes no reconoce rostros ni sugiere identidades. Las seis casillas separan lo visto de lo supuesto.
+
+**Faltar aquí no es faltar en la historia.** El buscador y el registro de silencios lo dicen cuando no hay resultados. Afirmar que algo fue destruido exige una prueba.
+
+**No hay usuarios.** Un sitio estático no puede guardar secretos ni comprobar quién aprueba. Las propuestas viajan en un archivo y la página lo explica.
+
+## Decisiones de la versión 3
 
 La travesía cuenta el territorio con el desplazamiento. En la noche del 5 al 6 de diciembre el mapa se apaga: falta un plano de la plaza y dibujar algo sería inventarlo. El trazado del tren es el actual y la escena lo dice.
 

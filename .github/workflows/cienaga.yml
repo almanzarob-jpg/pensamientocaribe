@@ -1,0 +1,54 @@
+# Comprueba el aula-atlas Ciénaga 1928-2028. No publica nada y no toca otros proyectos.
+name: Ciénaga 1928-2028
+on:
+  push:
+    paths: ['cienaga-1928-2028/**', '.github/workflows/cienaga.yml']
+  pull_request:
+    paths: ['cienaga-1928-2028/**', '.github/workflows/cienaga.yml']
+permissions:
+  contents: read
+concurrency:
+  group: cienaga-${{ github.ref }}
+  cancel-in-progress: true
+defaults:
+  run:
+    working-directory: cienaga-1928-2028
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts
+      - run: npm run comprobar
+      - name: Historial sin archivos privados
+        run: node herramientas/privados.mjs --historial
+  navegador:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        proyecto: [portatil, telefono]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - run: npm run pruebas -- --project=${{ matrix.proyecto }}
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: fallas-${{ matrix.proyecto }}
+          path: cienaga-1928-2028/test-results/
+          retention-days: 7
