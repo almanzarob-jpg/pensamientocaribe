@@ -1,0 +1,62 @@
+/* Con el vaivén de las corrientes · el trazo (js/vaiven-trazo.js).
+   Hereda botones, panel y tipografía del mapa. */
+.en-trazo path.ruta-maritima { animation: none; transition: stroke-opacity .9s ease, stroke-width .9s ease; }
+.en-trazo path.caribe-marker { transition: fill-opacity .6s ease, stroke-opacity .6s ease; }
+.en-trazo .caribe-sea-label { opacity: .35; }
+.en-trazo .vaiven-giro-rotulo { opacity: .55; }
+
+.trazo-rotulo {
+  position: absolute; left: 24px; bottom: 30px; z-index: 640; max-width: min(21rem, 46%); pointer-events: none;
+  text-shadow: 0 0 4px #050604, 0 0 10px #050604, 0 2px 18px #050604;
+}
+.trazo-rotulo[hidden], .trazo-barra[hidden] { display: none; }
+.trazo-rotulo b {
+  display: block; font-family: var(--ff-display); font-weight: 600; font-size: clamp(2.9rem, 6.4vw, 5rem); line-height: .95;
+  font-variant-numeric: lining-nums tabular-nums; color: var(--tono);
+}
+.trazo-rotulo strong, .trazo-cifra { font-variant-numeric: lining-nums; }
+.trazo-rotulo b.sin { font-size: clamp(2rem, 4.4vw, 3.3rem); font-style: italic; }
+.trazo-rotulo strong { display: block; margin-top: 8px; font-family: var(--ff-display); font-weight: 600; font-size: 1.35rem; line-height: 1.15; color: var(--c-cream); }
+.trazo-rotulo span { display: block; margin-top: 5px; font-family: var(--ff-body); font-size: .8rem; line-height: 1.4; color: var(--c-gray); }
+
+.trazo-barra { display: flex; align-items: center; gap: 14px; margin-top: 12px; }
+.trazo-btn {
+  font-family: var(--ff-body); font-size: .84rem; font-weight: 500; white-space: nowrap; cursor: pointer; min-height: 40px; padding: 8px 16px;
+  color: var(--c-cream); background: none; border: 1px solid rgba(245,237,221,.22); border-radius: 999px; transition: border-color .2s, color .2s;
+}
+.trazo-btn:hover:not([disabled]) { border-color: var(--c-orange); color: var(--c-orange); }
+.trazo-btn[disabled] { opacity: .4; cursor: default; }
+.trazo-btn--ir { min-width: 7.6rem; border-color: var(--c-border-orange); }
+.trazo-btn--salir { border-color: transparent; color: var(--c-gray); }
+.trazo-btn:focus-visible, .trazo-riel:focus-visible { outline: 2px solid var(--c-cream); outline-offset: 3px; }
+.trazo-riel { flex: 1 1 auto; min-width: 0; height: 28px; margin: 0; padding: 0; background: none; -webkit-appearance: none; appearance: none; cursor: pointer; }
+.trazo-riel::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--c-orange) var(--van, 0%), rgba(245,237,221,.28) var(--van, 0%)); }
+.trazo-riel::-moz-range-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--c-orange) var(--van, 0%), rgba(245,237,221,.28) var(--van, 0%)); }
+.trazo-riel::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; margin-top: -6px; width: 18px; height: 18px; border: 0; border-radius: 50%; background: var(--c-orange); }
+.trazo-riel::-moz-range-thumb { width: 18px; height: 18px; border: 0; border-radius: 50%; background: var(--c-orange); }
+.trazo-cuenta { font-family: var(--ff-body); font-size: .84rem; font-variant-numeric: tabular-nums; color: var(--c-gray); min-width: 3.6rem; text-align: right; }
+
+.trazo-epocas { list-style: none; margin: 4px 0 14px; padding: 0; }
+.trazo-epocas li { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; padding: 7px 0; font-family: var(--ff-body); font-size: .84rem; line-height: 1.3; color: var(--c-cream); }
+.trazo-epocas small { font-size: .8rem; font-variant-numeric: tabular-nums; color: var(--c-gray); }
+.trazo-epocas u { grid-column: 1 / -1; height: 3px; border-radius: 2px; background: rgba(245,237,221,.1); overflow: hidden; }
+.trazo-epocas i { display: block; height: 100%; background: var(--tono); transform: scaleX(0); transform-origin: 0 50%; transition: transform .9s cubic-bezier(.22,.7,.2,1); }
+
+#atlantico-tiempo-svg .att-g { transition: opacity .6s ease; }
+#atlantico-tiempo-svg .att-g.trazo-espera { opacity: .14; }
+
+@media (max-width: 700px) {
+  .en-trazo .vaiven-giro-rotulo { display: none; }
+  .trazo-rotulo { left: 14px; bottom: 30px; max-width: calc(100% - 76px); }
+  .trazo-rotulo b { font-size: 2.7rem; }
+  .trazo-rotulo strong { font-size: 1.12rem; margin-top: 4px; }
+  .trazo-rotulo span { font-size: .76rem; }
+  .trazo-barra { flex-wrap: wrap; gap: 8px 10px; }
+  .trazo-riel { order: -2; flex: 1 1 60%; }
+  .trazo-cuenta { order: -1; }
+  .trazo-btn { min-height: 44px; padding: 8px 13px; }
+  .trazo-btn--salir { margin-left: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .en-trazo path.ruta-maritima, .en-trazo path.caribe-marker, .trazo-epocas i, #atlantico-tiempo-svg .att-g { transition: none; }
+}
