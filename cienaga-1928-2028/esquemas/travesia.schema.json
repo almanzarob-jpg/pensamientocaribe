@@ -46,11 +46,15 @@
     "type": "string"
    },
    "r": {
+    "description": "Trazos: lugar, lugar, estado y, si hace falta, curvatura del dibujo",
     "type": "array",
     "items": {
      "type": "array",
      "items": {
-      "type": "string"
+      "type": [
+       "string",
+       "number"
+      ]
      }
     }
    },

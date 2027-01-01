@@ -16,6 +16,19 @@ Ajv, esbuild, Playwright y axe-core trabajan en el computador de quien desarroll
 
 Ninguna se descarga en la portada.
 
+## Imágenes de relieve
+
+Cuatro imágenes propias en `img/m-*.webp`, con una versión menor para el teléfono. El navegador pide solo las que caben en la vista. Se componen con `herramientas/datos-relieve.py` y `herramientas/relieve.py`, a partir de datos abiertos consultados el 1 de enero de 2027.
+
+| Dato | Uso | Licencia |
+|---|---|---|
+| Copernicus DEM GLO-30 y su máscara de agua | Relieve, costa y ciénagas de la zona | Libre con atribución |
+| Terrain Tiles, en AWS | Relieve lejano y fondo del mar | Abierta, con atribución a USGS, NASA y NOAA |
+| OpenStreetMap, por Overture Maps | Ríos | ODbL |
+| Natural Earth | Costas del Gran Caribe | Dominio público |
+
+Todo describe el territorio actual. Los canales, los ríos y las ciénagas de 1928 necesitan planos de la época.
+
 ## Consideradas y descartadas
 
 | Biblioteca | Por qué no |

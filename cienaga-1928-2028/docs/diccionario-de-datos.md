@@ -693,7 +693,7 @@ Escenas de la travesía.
 | `[].cam` | lista | sí |  |
 | `[].p` | lista | sí | Personas o párrafos, según el archivo |
 | `[].n` | texto | sí | Nombre visible |
-| `[].r` | lista | sí |  |
+| `[].r` | lista | sí | Trazos: lugar, lugar, estado y, si hace falta, curvatura del dibujo |
 | `[].l` | lista | sí | Lugares |
 | `[].f` | lista | sí | Fuentes que lo sostienen, por identificador |
 | `[].ir` | lista | sí |  |
