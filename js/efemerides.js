@@ -2,6 +2,8 @@
    Sin JavaScript la página sigue mostrando todas las tarjetas,
    y cada una enlaza a la imagen de su pieza. */
 (function () {
+  var M = window.EfMov;  // movimiento: opcional, ver efemerides-movimiento.js
+  var cifra = function (el, n) { if (M) M.cifra(el, n); else el.textContent = n; };
   var $ = function (id) { return document.getElementById(id); };
   var fichas = [].slice.call(document.querySelectorAll('.ef')).map(function (li) {
     var a = li.querySelector('a'), r = li.querySelector('.ef-resena');
@@ -22,7 +24,7 @@
     var f = fichas.find(function (x) { return x.mes > m || (x.mes === m && x.dia >= d); }) || fichas[0];
     var hoy = f.mes === m && f.dia === d, b = $('hoy-abrir'), o = $('hoy-otras');
     $('hoy-img').src = f.a.querySelector('img').getAttribute('src');
-    $('hoy-dia').textContent = f.dia; $('hoy-mes').textContent = f.mesTxt;
+    if (M) M.hoja($('hoy-dia'), f.dia, new Date(2024, f.mes - 1, 0).getDate()); else $('hoy-dia').textContent = f.dia; $('hoy-mes').textContent = f.mesTxt;
     $('hoy-que').textContent = (hoy ? 'Hoy. ' : 'La próxima fecha. ') + f.que;
     $('hoy-nombre').textContent = f.nombre; $('hoy-resena').textContent = f.resena;
     b.href = '#' + f.slug; b.onclick = function (e) { e.preventDefault(); e.stopPropagation(); abrir(f, b); };
@@ -41,7 +43,9 @@
   var vistas = [].slice.call(document.querySelectorAll('.efs-vista button')), vista = 'muro';
   $('efs-filtros').hidden = $('efs-ir').hidden = false;
   $('efs-ir').addEventListener('click', function () { $('efs-filtros').scrollIntoView({ block: 'center' }); buscar.focus({ preventScroll: true }); });
+  var lis = fichas.map(function (f) { return f.li; });
   function filtrar() {
+    var previas = M && vista === 'muro' && M.antes(lis);
     var q = llano(buscar.value.trim()).split(/\s+/).filter(Boolean);
     var t = tipos.filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; }).map(function (b) { return b.dataset.t; });
     var n = {}, porTipo = {};
@@ -53,12 +57,13 @@
       f.li.hidden = !si; if (si) n[f.mes] = (n[f.mes] || 0) + 1; return si;
     });
     meses.forEach(function (s) { var k = n[s.dataset.mes] || 0; s.hidden = !k; s.querySelector('.mes-rotulo p').textContent = k + (k === 1 ? ' pieza' : ' piezas'); });
-    enlaces.forEach(function (a, i) { var k = n[i + 1] || 0; a.querySelector('small').textContent = k; if (k) { a.removeAttribute('aria-disabled'); a.removeAttribute('tabindex'); } else { a.setAttribute('aria-disabled', 'true'); a.tabIndex = -1; } });
-    tipos.forEach(function (b) { b.querySelector('small').textContent = porTipo[b.dataset.t] || 0; });
+    enlaces.forEach(function (a, i) { var k = n[i + 1] || 0; cifra(a.querySelector('small'), k); if (k) { a.removeAttribute('aria-disabled'); a.removeAttribute('tabindex'); } else { a.setAttribute('aria-disabled', 'true'); a.tabIndex = -1; } });
+    tipos.forEach(function (b) { cifra(b.querySelector('small'), porTipo[b.dataset.t] || 0); });
     if (vista === 'anio') dibujarAnio();
     var filtra = q.length || t.length || region.value || campo.value;
     $('efs-cuenta').textContent = filtra && visibles.length ? visibles.length + (visibles.length === 1 ? ' pieza encontrada' : ' piezas encontradas') : '';
     $('efs-nada').hidden = !!visibles.length;
+    if (previas) M.despues(previas, lis);
   }
   buscar.addEventListener('input', filtrar); region.addEventListener('change', filtrar); campo.addEventListener('change', filtrar);
   $('efs-filtros').addEventListener('submit', function (e) { e.preventDefault(); buscar.blur(); });
@@ -107,7 +112,7 @@
   addEventListener('scroll', function () { asomo.hidden = true; }, { passive: true });
   function ver(n) {
     vista = n; vistas.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.v === n); });
-    $('efemerides').hidden = n === 'anio'; $('anio').hidden = n !== 'anio'; if (n === 'anio') dibujarAnio(); marcar();
+    $('efemerides').hidden = n === 'anio'; $('anio').hidden = n !== 'anio'; if (n === 'anio') { dibujarAnio(); if (M) M.anio($('anio')); } marcar();
   }
   vistas.forEach(function (b) { b.addEventListener('click', function () { ver(b.dataset.v); }); });
 
@@ -148,7 +153,9 @@
   }
   function mostrar(f) {
     actual = f;
-    var img = $('visor-img'); img.removeAttribute('src'); img.width = f.w; img.height = f.h; img.alt = f.alt; img.src = f.a.href;
+    var img = $('visor-img'); img.removeAttribute('src'); img.width = f.w; img.height = f.h; img.alt = f.alt;
+    // El retrato de la tarjeta ocupa el sitio mientras llega la pieza
+    img.style.background = 'url("' + f.a.querySelector('img').src + '") 50% 18%/cover'; img.onload = function () { img.style.background = img.style.width = img.style.height = ''; }; img.src = f.a.href;
     $('visor-pieza').href = f.a.href;
     $('visor-fecha').className = 'visor-fecha ' + f.tipo; $('visor-fecha').textContent = f.fecha + '. ' + f.que;
     $('visor-nombre').textContent = f.nombre;
@@ -178,19 +185,20 @@
     });
   }
   function historia(modo, f) { try { history[modo]({ ef: 1 }, '', '#' + f.slug); } catch (e) {} }
-  function abrir(f, desde) { origen = desde || f.a; historia('pushState', f); mostrar(f); if (!v.open) { v.showModal(); document.documentElement.style.overflow = 'hidden'; } }
+  function abrir(f, desde) { origen = desde || f.a; historia('pushState', f); mostrar(f); if (!v.open) { v.showModal(); document.documentElement.style.overflow = 'hidden'; if (M) M.abrir(v, origen); } }
+  function cerrarYa() { if (!v.open) return; if (M) M.cerrar(v, origen, function () { v.close(); }); else v.close(); }
   function paso(n) {
     var l = visibles.indexOf(actual) > -1 ? visibles : fichas, f = l[(l.indexOf(actual) + n + l.length) % l.length];
-    try { history.replaceState(history.state, '', '#' + f.slug); } catch (e) {} mostrar(f); if (origen && origen.closest('.ef')) origen = f.a;
+    try { history.replaceState(history.state, '', '#' + f.slug); } catch (e) {} mostrar(f); if (origen && origen.closest('.ef')) origen = f.a; if (M) M.paso(v, n);
   }
   function cerrar() {
     if (history.state && history.state.ef) history.back();
-    else { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} v.close(); }
+    else { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} cerrarYa(); }
   }
   function porHash() { var s = decodeURIComponent(location.hash.slice(1)); return fichas.find(function (f) { return f.slug === s; }); }
   addEventListener('popstate', function () {
     var f = porHash();
-    if (f) { mostrar(f); if (!v.open) { origen = f.a; v.showModal(); document.documentElement.style.overflow = 'hidden'; } } else if (v.open) v.close();
+    if (f) { mostrar(f); if (!v.open) { origen = f.a; v.showModal(); document.documentElement.style.overflow = 'hidden'; } } else cerrarYa();
   });
   v.addEventListener('close', function () { document.documentElement.style.overflow = ''; if (origen) origen.focus(); });
   v.addEventListener('cancel', function (e) { e.preventDefault(); cerrar(); });

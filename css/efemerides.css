@@ -172,3 +172,10 @@
 #congreso-de-escritores-negros-en-montreal-11-octubre img{object-position:50% 100%}
 
 .efemerides-creditos h3{font:600 1.3rem/1.2 var(--ff-display);color:var(--c-cream);margin:1.4rem 0 .6rem}
+
+/* ── Movimiento (efemerides-movimiento.js) ── */
+.efs number-flow{--number-flow-char-height:1.05em;--number-flow-mask-height:.16em;font-variant-numeric:tabular-nums;line-height:1}
+.portada-fecha number-flow{--number-flow-char-height:.74em;--number-flow-mask-height:.1em;--number-flow-mask-width:.02em;font-variant-numeric:lining-nums tabular-nums}
+.cifra-leer{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.visor[data-vuela][open]{animation:none}
+.visor[data-vuela] .visor-pieza{position:relative;z-index:1}
