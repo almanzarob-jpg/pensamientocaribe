@@ -1,0 +1,159 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://pensamientocaribe.org/cienaga-1928-2028/esquemas/talleres.schema.json",
+ "title": "Preguntas de los talleres de imagen y de escucha",
+ "type": "object",
+ "required": [
+  "version",
+  "fecha",
+  "mirada",
+  "escucha"
+ ],
+ "properties": {
+  "version": {
+   "description": "Versión del conjunto de datos",
+   "type": "string",
+   "pattern": "^\\d+\\.\\d+\\.\\d+"
+  },
+  "fecha": {
+   "description": "Fecha, en formato AAAA-MM-DD cuando es completa",
+   "type": "string"
+  },
+  "mirada": {
+   "type": "object",
+   "required": [
+    "preguntas",
+    "ejes",
+    "regla",
+    "imagenes"
+   ],
+   "properties": {
+    "preguntas": {
+     "description": "Preguntas abiertas",
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "k",
+       "n",
+       "a"
+      ],
+      "properties": {
+       "k": {
+        "description": "Clave corta",
+        "type": "string"
+       },
+       "n": {
+        "description": "Nombre visible",
+        "type": "string"
+       },
+       "a": {
+        "description": "Extremo final",
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     }
+    },
+    "ejes": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "n",
+       "q"
+      ],
+      "properties": {
+       "n": {
+        "description": "Nombre visible",
+        "type": "string"
+       },
+       "q": {
+        "description": "Pregunta",
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     }
+    },
+    "regla": {
+     "type": "string"
+    },
+    "imagenes": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "id",
+       "tipo"
+      ],
+      "properties": {
+       "id": {
+        "description": "Identificador permanente. No se reutiliza.",
+        "type": "string"
+       },
+       "tipo": {
+        "description": "Tipo, según el vocabulario del archivo",
+        "type": "string"
+       },
+       "t": {
+        "description": "Título o texto visible",
+        "type": "string"
+       },
+       "de": {
+        "description": "Extremo inicial",
+        "type": "string"
+       },
+       "pie": {
+        "description": "Pie de la imagen",
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     }
+    }
+   },
+   "additionalProperties": false
+  },
+  "escucha": {
+   "type": "object",
+   "required": [
+    "ejercicios",
+    "piezas"
+   ],
+   "properties": {
+    "ejercicios": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "n",
+       "q"
+      ],
+      "properties": {
+       "n": {
+        "description": "Nombre visible",
+        "type": "string"
+       },
+       "q": {
+        "description": "Pregunta",
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     }
+    },
+    "piezas": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+     },
+     "uniqueItems": true
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "additionalProperties": false
+}

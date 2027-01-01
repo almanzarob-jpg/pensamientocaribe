@@ -1,0 +1,167 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://pensamientocaribe.org/cienaga-1928-2028/esquemas/procedencias.schema.json",
+ "title": "Procedencia y circulación de cada fuente",
+ "type": "object",
+ "required": [
+  "version",
+  "fecha",
+  "procedencias"
+ ],
+ "properties": {
+  "version": {
+   "description": "Versión del conjunto de datos",
+   "type": "string",
+   "pattern": "^\\d+\\.\\d+\\.\\d+"
+  },
+  "fecha": {
+   "description": "Fecha, en formato AAAA-MM-DD cuando es completa",
+   "type": "string"
+  },
+  "procedencias": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "fuente",
+     "autor_institucion",
+     "fecha",
+     "archivo",
+     "fondo",
+     "seccion",
+     "serie",
+     "signatura",
+     "folio",
+     "url_permanente",
+     "fecha_consulta",
+     "responsable",
+     "circulacion",
+     "derechos",
+     "revision",
+     "historial"
+    ],
+    "properties": {
+     "fuente": {
+      "description": "Identificador de la fuente",
+      "type": "string"
+     },
+     "autor_institucion": {
+      "description": "Autoría o institución productora",
+      "type": "string"
+     },
+     "fecha": {
+      "description": "Fecha, en formato AAAA-MM-DD cuando es completa",
+      "type": "string"
+     },
+     "archivo": {
+      "description": "Archivo que conserva el documento",
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "fondo": {
+      "description": "Fondo",
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "seccion": {
+      "description": "Sección",
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "serie": {
+      "description": "Serie",
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "signatura": {
+      "description": "Signatura",
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "folio": {
+      "description": "Folio o página",
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "url_permanente": {
+      "description": "Enlace permanente",
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^https://"
+     },
+     "fecha_consulta": {
+      "description": "Fecha en que se consultó",
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "responsable": {
+      "description": "Quién registró el dato",
+      "type": "string"
+     },
+     "circulacion": {
+      "description": "Condición de circulación",
+      "type": "string",
+      "enum": [
+       "dominio-publico",
+       "licencia-abierta",
+       "reproduccion-autorizada",
+       "restringida",
+       "autorizacion-pendiente",
+       "reserva-comunitaria"
+      ]
+     },
+     "derechos": {
+      "description": "Derechos",
+      "type": "string"
+     },
+     "revision": {
+      "description": "Revisión hecha por una persona",
+      "type": "object",
+      "required": [
+       "estado",
+       "por",
+       "fecha"
+      ],
+      "properties": {
+       "estado": {
+        "description": "Estado",
+        "type": "string"
+       },
+       "por": {
+        "description": "Razón o responsable",
+        "type": "null"
+       },
+       "fecha": {
+        "description": "Fecha, en formato AAAA-MM-DD cuando es completa",
+        "type": "null"
+       }
+      },
+      "additionalProperties": false
+     },
+     "historial": {
+      "description": "Cambios con fecha, responsable y razón",
+      "type": "array"
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ },
+ "additionalProperties": false
+}

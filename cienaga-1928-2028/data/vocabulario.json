@@ -1,0 +1,256 @@
+{
+ "version": "4.0.0-desarrollo",
+ "fecha": "2027-01-01",
+ "entradas": [
+  {
+   "formas": [
+    "Coronell",
+    "Erasmo Coronell"
+   ],
+   "ref": [
+    "P04"
+   ],
+   "tipo": "grafía",
+   "contexto": "El apellido aparece con una y con dos eles.",
+   "f": [
+    "F43"
+   ]
+  },
+  {
+   "formas": [
+    "Betancur",
+    "Arenas Betancur"
+   ],
+   "ref": [
+    "P12"
+   ],
+   "tipo": "grafía",
+   "contexto": "Algunas referencias escriben Betancur.",
+   "f": [
+    "F13"
+   ]
+  },
+  {
+   "formas": [
+    "Aristides",
+    "Aristides López"
+   ],
+   "ref": [
+    "P18"
+   ],
+   "tipo": "grafía",
+   "contexto": "La fuente lo escribe sin tilde.",
+   "f": [
+    "F39"
+   ]
+  },
+  {
+   "formas": [
+    "Río Frío",
+    "Rio Frio"
+   ],
+   "ref": [
+    "L12"
+   ],
+   "tipo": "topónimo",
+   "contexto": "Los documentos lo escriben en dos palabras. El mapa actual, en una.",
+   "f": [
+    "F77"
+   ]
+  },
+  {
+   "formas": [
+    "Sevilla",
+    "Prado Sevilla"
+   ],
+   "ref": [
+    "L04"
+   ],
+   "tipo": "topónimo",
+   "contexto": "Las fuentes de 1928 dicen Sevilla. El nombre actual es Prado-Sevilla.",
+   "f": [
+    "F43"
+   ]
+  },
+  {
+   "formas": [
+    "Pueblo Viejo"
+   ],
+   "ref": [
+    "L15"
+   ],
+   "tipo": "topónimo",
+   "contexto": "También se escribe en dos palabras.",
+   "f": []
+  },
+  {
+   "formas": [
+    "Cristóbal",
+    "Cristobal",
+    "Colon"
+   ],
+   "ref": [
+    "K06"
+   ],
+   "tipo": "topónimo",
+   "contexto": "El puerto estadounidense de Cristóbal estaba junto a la ciudad de Colón.",
+   "f": [
+    "F89"
+   ]
+  },
+  {
+   "formas": [
+    "Port Limon",
+    "Puerto Limón",
+    "Limon"
+   ],
+   "ref": [
+    "K07"
+   ],
+   "tipo": "topónimo",
+   "contexto": "El mapa de 1924 lo llama Port Limón.",
+   "f": [
+    "F89"
+   ]
+  },
+  {
+   "formas": [
+    "Havana"
+   ],
+   "ref": [
+    "K04"
+   ],
+   "tipo": "topónimo",
+   "contexto": "Así aparece en los mapas en inglés.",
+   "f": [
+    "F89"
+   ]
+  },
+  {
+   "formas": [
+    "UFC",
+    "UFCO",
+    "la compañía",
+    "United Fruit",
+    "frutera"
+   ],
+   "ref": [
+    "O01"
+   ],
+   "tipo": "nombre corto",
+   "contexto": "En la zona bastaba decir «la compañía».",
+   "f": [
+    "F15"
+   ]
+  },
+  {
+   "formas": [
+    "USTM",
+    "Unión Sindical"
+   ],
+   "ref": [
+    "O02"
+   ],
+   "tipo": "nombre corto",
+   "contexto": "Siglas de la Unión Sindical de Trabajadores del Magdalena.",
+   "f": []
+  },
+  {
+   "formas": [
+    "yumecas",
+    "yumeca"
+   ],
+   "ref": [
+    "F16"
+   ],
+   "tipo": "categoría de la fuente",
+   "contexto": "Nombre dado a trabajadores de las Antillas de habla inglesa. Aparece en el título de Elías Caro. Es una palabra de la época y no dice cómo se llamaban ellos.",
+   "f": [
+    "F16"
+   ]
+  },
+  {
+   "formas": [
+    "malhechores"
+   ],
+   "ref": [
+    "A07"
+   ],
+   "tipo": "categoría de la fuente",
+   "contexto": "Palabra del decreto del 6 de diciembre de 1928. La usa quien persigue a los huelguistas.",
+   "f": [
+    "F01"
+   ]
+  },
+  {
+   "formas": [
+    "West Indian",
+    "West Indians",
+    "antillanos"
+   ],
+   "ref": [
+    "F31",
+    "F55",
+    "F16"
+   ],
+   "tipo": "categoría de la fuente",
+   "contexto": "Término administrativo británico y de la compañía para gente muy distinta entre sí.",
+   "f": [
+    "F31"
+   ]
+  },
+  {
+   "formas": [
+    "jamaiquino",
+    "jamaiquinos",
+    "jamaicano",
+    "jamaicanos",
+    "Jamaica"
+   ],
+   "ref": [
+    "K01",
+    "A17"
+   ],
+   "tipo": "procedencia",
+   "contexto": "Nombra un origen documentado o atribuido. No equivale a una identidad.",
+   "f": [
+    "F15"
+   ]
+  },
+  {
+   "formas": [
+    "guineo",
+    "banano",
+    "plátano"
+   ],
+   "ref": [
+    "F29"
+   ],
+   "tipo": "vocabulario regional",
+   "contexto": "En el Caribe colombiano el banano se llama guineo.",
+   "f": [
+    "F29"
+   ]
+  },
+  {
+   "formas": [
+    "matanza",
+    "masacre de las bananeras",
+    "los sucesos"
+   ],
+   "ref": [
+    "E07"
+   ],
+   "tipo": "nombre del acontecimiento",
+   "contexto": "«Los sucesos» es el nombre que usó el militar al mando en su libro. «Masacre» y «matanza» son los de quienes la denuncian.",
+   "f": [
+    "F09"
+   ]
+  }
+ ],
+ "idiomas": {
+  "es": "Español",
+  "en": "Inglés",
+  "Silente": "Silente"
+ }
+}

@@ -1,0 +1,371 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://pensamientocaribe.org/cienaga-1928-2028/esquemas/biblioteca.schema.json",
+ "title": "Fuentes de la biblioteca y su ficha crítica",
+ "type": "object",
+ "required": [
+  "version",
+  "fecha",
+  "total",
+  "clases",
+  "epocas",
+  "verificacion",
+  "obras"
+ ],
+ "properties": {
+  "version": {
+   "description": "Versión del conjunto de datos",
+   "type": "string",
+   "pattern": "^\\d+\\.\\d+\\.\\d+"
+  },
+  "fecha": {
+   "description": "Fecha, en formato AAAA-MM-DD cuando es completa",
+   "type": "string"
+  },
+  "total": {
+   "type": "integer"
+  },
+  "clases": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "string"
+   }
+  },
+  "epocas": {
+   "description": "Periodos que representa",
+   "type": "object",
+   "additionalProperties": {
+    "type": "string"
+   }
+  },
+  "verificacion": {
+   "description": "Qué documento se consultó",
+   "type": "object",
+   "required": [
+    "texto",
+    "pagina",
+    "cita",
+    "pend"
+   ],
+   "properties": {
+    "texto": {
+     "type": "string"
+    },
+    "pagina": {
+     "type": "string"
+    },
+    "cita": {
+     "type": "string"
+    },
+    "pend": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "obras": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "tipo",
+     "autor",
+     "titulo",
+     "anio",
+     "disp",
+     "rev",
+     "der",
+     "temas",
+     "inc",
+     "resp",
+     "idioma",
+     "clase",
+     "formato",
+     "epocas",
+     "contexto",
+     "sujetos",
+     "ausentes",
+     "alcance",
+     "limitaciones",
+     "pregunta",
+     "actividad",
+     "ver",
+     "relacionadas"
+    ],
+    "properties": {
+     "id": {
+      "description": "Identificador permanente. No se reutiliza.",
+      "type": "string",
+      "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+     },
+     "tipo": {
+      "description": "Tipo, según el vocabulario del archivo",
+      "type": "string"
+     },
+     "autor": {
+      "description": "Autoría tal como aparece en la fuente",
+      "type": "string"
+     },
+     "titulo": {
+      "description": "Título",
+      "type": "string",
+      "minLength": 1
+     },
+     "anio": {
+      "description": "Año o rango de publicación",
+      "type": [
+       "integer",
+       "string"
+      ]
+     },
+     "disp": {
+      "description": "Disponibilidad del ejemplar",
+      "type": "string"
+     },
+     "rev": {
+      "description": "Estado de la revisión editorial",
+      "type": "string"
+     },
+     "en": {
+      "description": "Obra o publicación que lo contiene",
+      "type": "string"
+     },
+     "ciudad": {
+      "description": "Ciudad de publicación",
+      "type": "string"
+     },
+     "ids": {
+      "description": "ISBN, DOI u otro identificador",
+      "type": "string"
+     },
+     "url": {
+      "description": "Dirección web, siempre https",
+      "type": "string",
+      "pattern": "^https://"
+     },
+     "acceso": {
+      "description": "Condiciones de acceso",
+      "type": "string"
+     },
+     "der": {
+      "description": "Derechos y reproducción",
+      "type": "string"
+     },
+     "problema": {
+      "description": "Problema que plantea la fuente",
+      "type": "string"
+     },
+     "periodo": {
+      "description": "Años en que ocurre. Vacío si no se conocen",
+      "type": "string"
+     },
+     "lugares": {
+      "description": "Lugares relacionados",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "personas": {
+      "description": "Personas relacionadas",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "usa": {
+      "description": "Fuentes que esta fuente utiliza",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "aportes": {
+      "description": "Qué aporta al archivo",
+      "type": "string"
+     },
+     "contra": {
+      "description": "Contradicciones o controversias relacionadas",
+      "type": "string"
+     },
+     "pasajes": {
+      "description": "Pasajes y páginas anotados",
+      "type": "string"
+     },
+     "negros": {
+      "description": "Qué dice sobre trabajadores negros",
+      "type": "string"
+     },
+     "antillas": {
+      "description": "Qué dice sobre migraciones antillanas",
+      "type": "string"
+     },
+     "vacios": {
+      "description": "Qué no responde",
+      "type": "string"
+     },
+     "preguntas": {
+      "description": "Preguntas abiertas",
+      "type": "string"
+     },
+     "temas": {
+      "description": "Temas asignados",
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "nota": {
+      "description": "Nota del equipo",
+      "type": "string"
+     },
+     "inc": {
+      "description": "Fecha de incorporación",
+      "type": "string"
+     },
+     "resp": {
+      "description": "Responsable de la ficha",
+      "type": "string"
+     },
+     "idioma": {
+      "description": "Idioma",
+      "type": "string"
+     },
+     "clase": {
+      "description": "Clase de fuente: prim, hist, fic, rep o div",
+      "type": "string",
+      "enum": [
+       "prim",
+       "hist",
+       "fic",
+       "rep",
+       "div"
+      ]
+     },
+     "formato": {
+      "description": "Formato del material",
+      "type": "string"
+     },
+     "epocas": {
+      "description": "Periodos que representa",
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "contexto": {
+      "description": "Contexto de producción",
+      "type": "string",
+      "minLength": 1
+     },
+     "sujetos": {
+      "description": "Sujetos representados",
+      "type": "string"
+     },
+     "ausentes": {
+      "description": "Voces ausentes",
+      "type": "string"
+     },
+     "alcance": {
+      "description": "Lo que permite sostener",
+      "type": "string"
+     },
+     "limitaciones": {
+      "description": "Lo que no permite sostener",
+      "type": "string",
+      "minLength": 1
+     },
+     "pregunta": {
+      "description": "Pregunta de investigación",
+      "type": "string"
+     },
+     "actividad": {
+      "description": "Actividad propuesta",
+      "type": "string"
+     },
+     "ver": {
+      "description": "Hasta dónde llegó la consulta",
+      "type": "string"
+     },
+     "relacionadas": {
+      "description": "Otras fuentes relacionadas y por qué",
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "id",
+        "por"
+       ],
+       "properties": {
+        "id": {
+         "description": "Identificador permanente. No se reutiliza.",
+         "type": "string",
+         "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+        },
+        "por": {
+         "description": "Razón o responsable",
+         "type": "string"
+        }
+       },
+       "additionalProperties": false
+      }
+     },
+     "fecha": {
+      "description": "Fecha, en formato AAAA-MM-DD cuando es completa",
+      "type": "string"
+     },
+     "pags": {
+      "type": "string"
+     },
+     "via": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "inst": {
+      "type": "string"
+     },
+     "sig": {
+      "type": "string"
+     },
+     "ed": {
+      "description": "Editorial",
+      "type": "string"
+     },
+     "edicion": {
+      "type": "string"
+     },
+     "copia": {
+      "type": "string"
+     },
+     "cambio": {
+      "type": "string"
+     },
+     "vern": {
+      "description": "Nota sobre la verificación",
+      "type": "string"
+     },
+     "argumento": {
+      "description": "Argumento de la fuente",
+      "type": "string"
+     },
+     "img": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ },
+ "additionalProperties": false
+}

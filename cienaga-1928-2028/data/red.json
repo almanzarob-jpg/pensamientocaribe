@@ -1,0 +1,1324 @@
+{
+ "version": "4.0.0-desarrollo",
+ "fecha": "2027-01-01",
+ "tipos": {
+  "persona": "Personas",
+  "familia": "Familias",
+  "comunidad": "Comunidades",
+  "puerto": "Puertos",
+  "lugar": "Pueblos y ciudades",
+  "embarcacion": "Embarcaciones",
+  "plantacion": "Plantaciones",
+  "ferrocarril": "Ferrocarriles",
+  "empresa": "Empresas",
+  "sindicato": "Sindicatos",
+  "politica": "Organizaciones políticas",
+  "institucion": "Instituciones del Estado y prensa",
+  "consejo": "Consejos comunitarios",
+  "religiosa": "Instituciones religiosas",
+  "documento": "Documentos",
+  "acontecimiento": "Acontecimientos",
+  "cancion": "Canciones y décimas",
+  "obra": "Obras literarias y artísticas",
+  "circuito": "Circuitos culturales"
+ },
+ "clases_org": {
+  "O01": "empresa",
+  "O02": "sindicato",
+  "O03": "sindicato",
+  "O04": "institucion",
+  "O05": "institucion",
+  "O06": "institucion"
+ },
+ "puertos": [
+  "L02",
+  "C01",
+  "K01",
+  "K02",
+  "K03",
+  "K06",
+  "K07",
+  "K09",
+  "K08"
+ ],
+ "actores": [
+  {
+   "id": "G01",
+   "tipo": "embarcacion",
+   "n": "Vapor Santa Marta",
+   "f": [
+    "F90"
+   ],
+   "lugar": "K08",
+   "t": "Barco frutero refrigerado construido en 1909."
+  },
+  {
+   "id": "G02",
+   "tipo": "ferrocarril",
+   "n": "Ferrocarril de Santa Marta",
+   "f": [
+    "F96"
+   ],
+   "lugar": "L02",
+   "t": "Llegó a Ciénaga en 1887 y a Fundación en 1906."
+  },
+  {
+   "id": "G03",
+   "tipo": "consejo",
+   "n": "Consejo comunitario de Guacamayal",
+   "f": [
+    "F63"
+   ],
+   "lugar": "L10",
+   "t": "Demandante en la sentencia T-499 de 2018."
+  },
+  {
+   "id": "G04",
+   "tipo": "consejo",
+   "n": "Consejo comunitario de Sevilla",
+   "f": [
+    "F63"
+   ],
+   "lugar": "L04",
+   "t": "Demandante en la sentencia T-499 de 2018."
+  },
+  {
+   "id": "G05",
+   "tipo": "consejo",
+   "n": "Consejo comunitario de Tucurinca",
+   "f": [
+    "F63"
+   ],
+   "lugar": "L11",
+   "t": "Demandante en la sentencia T-499 de 2018."
+  },
+  {
+   "id": "G06",
+   "tipo": "consejo",
+   "n": "Consejo comunitario de Suto Gende",
+   "f": [
+    "F63"
+   ],
+   "lugar": null,
+   "t": "Demandante en la sentencia T-499 de 2018. Falta una coordenada comprobable."
+  },
+  {
+   "id": "G07",
+   "tipo": "empresa",
+   "n": "Discos Fuentes",
+   "f": [
+    "F80"
+   ],
+   "lugar": "C01",
+   "t": "Sello discográfico que grabó a Guillermo Buitrago en Cartagena."
+  },
+  {
+   "id": "G08",
+   "tipo": "circuito",
+   "n": "Música de diciembre",
+   "f": [
+    "F80"
+   ],
+   "lugar": null,
+   "t": "La radio y el disco convirtieron una fiesta de finca en música de diciembre para todo el país."
+  }
+ ],
+ "relaciones": [
+  {
+   "id": "N01",
+   "de": "P03",
+   "a": "O03",
+   "tipo": "preside",
+   "periodo": [
+    1928,
+    1928
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "afirma": "Christian Vengal presidía el sindicato ferroviario.",
+   "quien": "Jorge Elías Caro",
+   "evidencia": "Un artículo académico leído en copia digital. El documento original no se ha visto.",
+   "contradice": [],
+   "falta": "Faltan las actas del sindicato y un documento con su firma."
+  },
+  {
+   "id": "N02",
+   "de": "P03",
+   "a": "K02",
+   "tipo": "procedencia",
+   "periodo": null,
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "afirma": "Vengal era migrante de Curazao.",
+   "quien": "Jorge Elías Caro",
+   "evidencia": "La misma fuente de la relación anterior. No hay una segunda que la confirme.",
+   "contradice": [],
+   "falta": "Se desconocen la fecha del viaje, las escalas y el motivo. Una procedencia no demuestra un itinerario."
+  },
+  {
+   "id": "N03",
+   "de": "O03",
+   "a": "L01",
+   "tipo": "sede",
+   "periodo": [
+    1928,
+    1928
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "afirma": "El comité de huelga se instaló en la sede del sindicato ferroviario, en Ciénaga.",
+   "quien": "Jorge Elías Caro",
+   "evidencia": "Un artículo académico leído en copia digital.",
+   "contradice": [],
+   "falta": "Falta la dirección de la sede."
+  },
+  {
+   "id": "N04",
+   "de": "P01",
+   "a": "O04",
+   "tipo": "mando",
+   "periodo": [
+    1928,
+    1929
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F09",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "afirma": "Carlos Cortés Vargas fue jefe civil y militar de la provincia de Santa Marta.",
+   "quien": "Jorge Elías Caro, y el propio Cortés Vargas en su libro",
+   "evidencia": "Un artículo leído y un libro localizado que falta leer.",
+   "contradice": [
+    "X03"
+   ],
+   "falta": "Falta leer el libro de 1929 y los decretos en su original."
+  },
+  {
+   "id": "N05",
+   "de": "P02",
+   "a": "E05",
+   "tipo": "dirige",
+   "periodo": [
+    1928,
+    1928
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F36",
+     "verificacion": "referencia",
+     "localizador": null
+    },
+    {
+     "fuente": "F10",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "afirma": "Alberto Castrillón fue dirigente de la huelga.",
+   "quien": "José Abelardo Díaz Jaramillo, y el propio Castrillón en su libro",
+   "evidencia": "Un artículo comprobado en su repositorio y un libro conocido por cita.",
+   "contradice": [
+    "X04"
+   ],
+   "falta": "Falta leer la edición de 1929. Se le atribuyen dos cifras incompatibles de muertos."
+  },
+  {
+   "id": "N06",
+   "de": "P16",
+   "a": "O01",
+   "tipo": "dirige",
+   "periodo": [
+    1928,
+    1928
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F43",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "afirma": "Thomas Bradshaw era gerente de la United Fruit en la zona.",
+   "quien": "Kevin Coleman, en una entrevista",
+   "evidencia": "Una entrevista de prensa que resume papeles de la empresa.",
+   "contradice": [],
+   "falta": "Falta ver el documento de la empresa."
+  },
+  {
+   "id": "N07",
+   "de": "P04",
+   "a": "E05",
+   "tipo": "retrato",
+   "periodo": [
+    1928,
+    1928
+   ],
+   "estatuto": "controvertida",
+   "fuentes": [
+    {
+     "fuente": "F43",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F87",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "Erasmo Coronel aparece en el retrato de cinco dirigentes de la huelga.",
+   "quien": "Kevin Coleman y el pie que circula con la fotografía",
+   "evidencia": "Una fotografía con números escritos a mano y el reconocimiento posterior de los nombres.",
+   "contradice": [
+    "X09"
+   ],
+   "falta": "Falta ver la copia que conserva el archivo de la empresa y su reverso."
+  },
+  {
+   "id": "N08",
+   "de": "P07",
+   "a": "E05",
+   "tipo": "retrato",
+   "periodo": [
+    1928,
+    1928
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F43",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F87",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "Raúl Eduardo Mahecha aparece en el retrato de cinco dirigentes de la huelga.",
+   "quien": "Kevin Coleman y el pie que circula con la fotografía",
+   "evidencia": "Una fotografía con números escritos a mano y el reconocimiento posterior de los nombres.",
+   "contradice": [
+    "X09"
+   ],
+   "falta": "Falta ver la copia que conserva el archivo de la empresa y su reverso."
+  },
+  {
+   "id": "N09",
+   "de": "P13",
+   "a": "E05",
+   "tipo": "retrato",
+   "periodo": [
+    1928,
+    1928
+   ],
+   "estatuto": "controvertida",
+   "fuentes": [
+    {
+     "fuente": "F43",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F87",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "Bernardino Guerrero aparece en el retrato de cinco dirigentes de la huelga.",
+   "quien": "Kevin Coleman y el pie que circula con la fotografía",
+   "evidencia": "Una fotografía con números escritos a mano y el reconocimiento posterior de los nombres.",
+   "contradice": [
+    "X09"
+   ],
+   "falta": "Falta ver la copia que conserva el archivo de la empresa y su reverso."
+  },
+  {
+   "id": "N10",
+   "de": "P14",
+   "a": "E05",
+   "tipo": "retrato",
+   "periodo": [
+    1928,
+    1928
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F43",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F87",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "Nicanor Serrano aparece en el retrato de cinco dirigentes de la huelga.",
+   "quien": "Kevin Coleman y el pie que circula con la fotografía",
+   "evidencia": "Una fotografía con números escritos a mano y el reconocimiento posterior de los nombres.",
+   "contradice": [
+    "X09"
+   ],
+   "falta": "Falta ver la copia que conserva el archivo de la empresa y su reverso."
+  },
+  {
+   "id": "N11",
+   "de": "P15",
+   "a": "E05",
+   "tipo": "retrato",
+   "periodo": [
+    1928,
+    1928
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F43",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F87",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "Pedro M. del Río aparece en el retrato de cinco dirigentes de la huelga.",
+   "quien": "Kevin Coleman y el pie que circula con la fotografía",
+   "evidencia": "Una fotografía con números escritos a mano y el reconocimiento posterior de los nombres.",
+   "contradice": [
+    "X09"
+   ],
+   "falta": "Falta ver la copia que conserva el archivo de la empresa y su reverso."
+  },
+  {
+   "id": "N12",
+   "de": "P04",
+   "a": "L04",
+   "tipo": "muerte",
+   "periodo": [
+    1928,
+    1928
+   ],
+   "estatuto": "controvertida",
+   "fuentes": [
+    {
+     "fuente": "F43",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F37",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "afirma": "Erasmo Coronel murió en Sevilla.",
+   "quien": "Papeles de la United Fruit, según Kevin Coleman",
+   "evidencia": "Una entrevista. El papel de la empresa no se ha visto.",
+   "contradice": [
+    "X09"
+   ],
+   "falta": "Falta un registro de defunción. Otro pie de foto da una fecha y un lugar distintos. La coincidencia de un nombre no demuestra identidad."
+  },
+  {
+   "id": "N13",
+   "de": "G02",
+   "a": "L01",
+   "tipo": "llega",
+   "periodo": [
+    1887,
+    1887
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F96",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "afirma": "La vía llegó a Ciénaga en 1887.",
+   "quien": "Adolfo Meisel Roca",
+   "evidencia": "Un estudio económico que se leyó en copia digital. El documento del que toma la fecha no se ha visto.",
+   "contradice": [],
+   "falta": "Falta un plano o un informe del ferrocarril de la época."
+  },
+  {
+   "id": "N14",
+   "de": "G02",
+   "a": "L12",
+   "tipo": "llega",
+   "periodo": [
+    1892,
+    1892
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F96",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "afirma": "La vía llegó a Riofrío en 1892.",
+   "quien": "Adolfo Meisel Roca",
+   "evidencia": "Un estudio económico que se leyó en copia digital. El documento del que toma la fecha no se ha visto.",
+   "contradice": [],
+   "falta": "Falta un plano o un informe del ferrocarril de la época."
+  },
+  {
+   "id": "N15",
+   "de": "G02",
+   "a": "L04",
+   "tipo": "llega",
+   "periodo": [
+    1894,
+    1894
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F96",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "afirma": "La vía llegó a Sevilla en 1894.",
+   "quien": "Adolfo Meisel Roca",
+   "evidencia": "Un estudio económico que se leyó en copia digital. El documento del que toma la fecha no se ha visto.",
+   "contradice": [],
+   "falta": "Falta un plano o un informe del ferrocarril de la época."
+  },
+  {
+   "id": "N16",
+   "de": "G02",
+   "a": "L06",
+   "tipo": "llega",
+   "periodo": [
+    1906,
+    1906
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F96",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "afirma": "La vía llegó a Fundación en 1906.",
+   "quien": "Adolfo Meisel Roca",
+   "evidencia": "Un estudio económico que se leyó en copia digital. El documento del que toma la fecha no se ha visto.",
+   "contradice": [],
+   "falta": "Falta un plano o un informe del ferrocarril de la época."
+  },
+  {
+   "id": "N17",
+   "de": "O01",
+   "a": "L02",
+   "tipo": "ruta comercial",
+   "periodo": [
+    1924,
+    1924
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "La empresa anunciaba Santa Marta como puerto de sus vapores.",
+   "quien": "United Fruit Company, en su propio mapa",
+   "evidencia": "Un mapa impreso para viajeros y cargadores.",
+   "contradice": [],
+   "falta": "Falta una lista de pasajeros. Una ruta comercial no demuestra un desplazamiento humano."
+  },
+  {
+   "id": "N18",
+   "de": "O01",
+   "a": "C01",
+   "tipo": "ruta comercial",
+   "periodo": [
+    1924,
+    1924
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "La empresa anunciaba Cartagena como puerto de sus vapores.",
+   "quien": "United Fruit Company, en su propio mapa",
+   "evidencia": "Un mapa impreso para viajeros y cargadores.",
+   "contradice": [],
+   "falta": "Falta una lista de pasajeros. Una ruta comercial no demuestra un desplazamiento humano."
+  },
+  {
+   "id": "N19",
+   "de": "O01",
+   "a": "K06",
+   "tipo": "ruta comercial",
+   "periodo": [
+    1924,
+    1924
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "La empresa anunciaba Cristóbal como puerto de sus vapores.",
+   "quien": "United Fruit Company, en su propio mapa",
+   "evidencia": "Un mapa impreso para viajeros y cargadores.",
+   "contradice": [],
+   "falta": "Falta una lista de pasajeros. Una ruta comercial no demuestra un desplazamiento humano."
+  },
+  {
+   "id": "N20",
+   "de": "O01",
+   "a": "K01",
+   "tipo": "ruta comercial",
+   "periodo": [
+    1924,
+    1924
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "La empresa anunciaba Kingston como puerto de sus vapores.",
+   "quien": "United Fruit Company, en su propio mapa",
+   "evidencia": "Un mapa impreso para viajeros y cargadores.",
+   "contradice": [],
+   "falta": "Falta una lista de pasajeros. Una ruta comercial no demuestra un desplazamiento humano."
+  },
+  {
+   "id": "N21",
+   "de": "O01",
+   "a": "K07",
+   "tipo": "ruta comercial",
+   "periodo": [
+    1924,
+    1924
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "La empresa anunciaba Limón como puerto de sus vapores.",
+   "quien": "United Fruit Company, en su propio mapa",
+   "evidencia": "Un mapa impreso para viajeros y cargadores.",
+   "contradice": [],
+   "falta": "Falta una lista de pasajeros. Una ruta comercial no demuestra un desplazamiento humano."
+  },
+  {
+   "id": "N22",
+   "de": "G01",
+   "a": "K08",
+   "tipo": "escala",
+   "periodo": [
+    1910,
+    1915
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F90",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "El vapor Santa Marta estuvo amarrado en un muelle de Nueva York.",
+   "quien": "Bain News Service",
+   "evidencia": "Una fotografía de prensa conservada en la Biblioteca del Congreso.",
+   "contradice": [],
+   "falta": "Falta el cuaderno de bitácora o un aviso de llegada con la fecha exacta."
+  },
+  {
+   "id": "N23",
+   "de": "K02",
+   "a": "L01",
+   "tipo": "itinerario",
+   "periodo": null,
+   "estatuto": "hipotetica",
+   "fuentes": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "afirma": "¿Cómo llegó Vengal de Curazao a Ciénaga?",
+   "quien": "Pregunta de este archivo",
+   "evidencia": "Se conocen el punto de partida y el de llegada. El trayecto es una suposición.",
+   "contradice": [
+    "X06"
+   ],
+   "falta": "Falta una lista de pasajeros, un pasaporte o una carta."
+  },
+  {
+   "id": "N24",
+   "de": "K01",
+   "a": "L11",
+   "tipo": "itinerario",
+   "periodo": null,
+   "estatuto": "hipotetica",
+   "fuentes": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "¿Vivieron en Tucurinca personas llegadas de Jamaica?",
+   "quien": "Pregunta del curso",
+   "evidencia": "La red de vapores permitía el viaje con trasbordo. Nadie ha probado que alguien lo hiciera.",
+   "contradice": [
+    "X06"
+   ],
+   "falta": "Faltan nóminas, registros parroquiales, censos y testimonios autorizados."
+  },
+  {
+   "id": "N25",
+   "de": "K06",
+   "a": "L02",
+   "tipo": "itinerario",
+   "periodo": null,
+   "estatuto": "hipotetica",
+   "fuentes": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "¿Pasaron por Colón trabajadores antillanos rumbo a Santa Marta?",
+   "quien": "Pregunta de este archivo",
+   "evidencia": "Había línea de vapores en 1924. Eso prueba una ruta y nada más.",
+   "contradice": [
+    "X06"
+   ],
+   "falta": "Falta una lista de pasajeros entre Colón y Santa Marta."
+  },
+  {
+   "id": "N26",
+   "de": "P17",
+   "a": "K01",
+   "tipo": "carta",
+   "periodo": [
+    1910,
+    1910
+   ],
+   "estatuto": "pendiente",
+   "fuentes": [
+    {
+     "fuente": "F42",
+     "verificacion": "pendiente",
+     "localizador": null
+    }
+   ],
+   "afirma": "Un cónsul habría escrito desde Kingston al resguardo de Santa Marta.",
+   "quien": "Atribución sin localizar",
+   "evidencia": "Solo hay una pista. El documento no se ha encontrado.",
+   "contradice": [],
+   "falta": "Hay que buscar el fondo consular de 1910."
+  },
+  {
+   "id": "N27",
+   "de": "P19",
+   "a": "L01",
+   "tipo": "arresto",
+   "periodo": [
+    1919,
+    1919
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F24",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "afirma": "Gregorio Garzón, cultivador y defensor de los colonos, fue arrestado.",
+   "quien": "Catherine LeGrand",
+   "evidencia": "Un libro académico conocido por cita.",
+   "contradice": [],
+   "falta": "Falta leer la página y ver el expediente."
+  },
+  {
+   "id": "N28",
+   "de": "G03",
+   "a": "L10",
+   "tipo": "territorio",
+   "periodo": [
+    2018,
+    2018
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F63",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "El consejo comunitario de Guacamayal demandó por falta de consulta previa.",
+   "quien": "Corte Constitucional, sentencia T-499 de 2018",
+   "evidencia": "El texto de la sentencia.",
+   "contradice": [
+    "X12"
+   ],
+   "falta": "La sentencia es de 2018. No dice desde cuándo vive allí la comunidad. Una presencia contemporánea no demuestra continuidad histórica."
+  },
+  {
+   "id": "N29",
+   "de": "G04",
+   "a": "L04",
+   "tipo": "territorio",
+   "periodo": [
+    2018,
+    2018
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F63",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "El consejo comunitario de Sevilla demandó por falta de consulta previa.",
+   "quien": "Corte Constitucional, sentencia T-499 de 2018",
+   "evidencia": "El texto de la sentencia.",
+   "contradice": [
+    "X12"
+   ],
+   "falta": "La sentencia es de 2018. No dice desde cuándo vive allí la comunidad. Una presencia contemporánea no demuestra continuidad histórica."
+  },
+  {
+   "id": "N30",
+   "de": "G05",
+   "a": "L11",
+   "tipo": "territorio",
+   "periodo": [
+    2018,
+    2018
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F63",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "El consejo comunitario de Tucurinca demandó por falta de consulta previa.",
+   "quien": "Corte Constitucional, sentencia T-499 de 2018",
+   "evidencia": "El texto de la sentencia.",
+   "contradice": [
+    "X12"
+   ],
+   "falta": "La sentencia es de 2018. No dice desde cuándo vive allí la comunidad. Una presencia contemporánea no demuestra continuidad histórica."
+  },
+  {
+   "id": "N31",
+   "de": "G06",
+   "a": "L13",
+   "tipo": "territorio",
+   "periodo": [
+    2018,
+    2018
+   ],
+   "estatuto": "pendiente",
+   "fuentes": [
+    {
+     "fuente": "F63",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "El consejo comunitario de Suto Gende demandó por falta de consulta previa.",
+   "quien": "Corte Constitucional, sentencia T-499 de 2018",
+   "evidencia": "El texto de la sentencia.",
+   "contradice": [
+    "X12"
+   ],
+   "falta": "La sentencia es de 2018. No dice desde cuándo vive allí la comunidad. Una presencia contemporánea no demuestra continuidad histórica."
+  },
+  {
+   "id": "N32",
+   "de": "P21",
+   "a": "G07",
+   "tipo": "graba",
+   "periodo": [
+    1947,
+    1947
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F80",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "afirma": "Guillermo Buitrago grabó para Discos Fuentes, en Cartagena.",
+   "quien": "Radio Nacional de Colombia",
+   "evidencia": "Un artículo comprobado en su página.",
+   "contradice": [],
+   "falta": "Falta el libro de sesiones del sello."
+  },
+  {
+   "id": "N33",
+   "de": "P21",
+   "a": "F80",
+   "tipo": "interpreta",
+   "periodo": [
+    1947,
+    1947
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F80",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "afirma": "Buitrago canta «La víspera de Año Nuevo».",
+   "quien": "Radio Nacional de Colombia",
+   "evidencia": "Un artículo comprobado en su página.",
+   "contradice": [],
+   "falta": "Falta la ficha del disco."
+  },
+  {
+   "id": "N34",
+   "de": "P22",
+   "a": "F80",
+   "tipo": "compone",
+   "periodo": [
+    1947,
+    1947
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F80",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "afirma": "Tobías Enrique Pumarejo es el autor de la canción.",
+   "quien": "Radio Nacional de Colombia",
+   "evidencia": "Un artículo comprobado en su página.",
+   "contradice": [],
+   "falta": "El año es el de la grabación. El de la composición falta."
+  },
+  {
+   "id": "N35",
+   "de": "F80",
+   "a": "G08",
+   "tipo": "circula",
+   "periodo": null,
+   "estatuto": "inferida",
+   "fuentes": [
+    {
+     "fuente": "F80",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "afirma": "La canción pasó de una fiesta de finca a la radio de todo el país.",
+   "quien": "Lectura de este archivo sobre el artículo de Radio Nacional",
+   "evidencia": "Es una interpretación y no una medición de audiencia.",
+   "contradice": [
+    "X14"
+   ],
+   "falta": "Faltan programaciones de radio y cifras de venta."
+  },
+  {
+   "id": "N36",
+   "de": "P23",
+   "a": "F78",
+   "tipo": "compone",
+   "periodo": null,
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F78",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "afirma": "Santander Durán Escalona es el autor de «Las bananeras».",
+   "quien": "Revista Nova et Vetera",
+   "evidencia": "Un artículo comprobado en su página.",
+   "contradice": [],
+   "falta": "Falta la fecha de composición."
+  },
+  {
+   "id": "N37",
+   "de": "F79",
+   "a": "F78",
+   "tipo": "version",
+   "periodo": [
+    1974,
+    1974
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F79",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "afirma": "Jorge Oñate y los Hermanos López grabaron «Las bananeras» en 1974.",
+   "quien": "Radio Nacional de Colombia",
+   "evidencia": "Un artículo comprobado en su página.",
+   "contradice": [],
+   "falta": "Falta comparar las versiones con el disco en la mano."
+  },
+  {
+   "id": "N38",
+   "de": "P20",
+   "a": "L01",
+   "tipo": "oficio",
+   "periodo": null,
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F98",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "Endaldo Cantillo fue pescador unos treinta años y vendió en el mercado.",
+   "quien": "Annabell Manjarrés Freyle",
+   "evidencia": "Una crónica leída en copia digital.",
+   "contradice": [],
+   "falta": "El artículo no da los años."
+  },
+  {
+   "id": "N39",
+   "de": "P20",
+   "a": "F81",
+   "tipo": "compone",
+   "periodo": null,
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F81",
+     "verificacion": "referencia",
+     "localizador": null
+    },
+    {
+     "fuente": "F98",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "Cantillo llevó la masacre a la décima.",
+   "quien": "Annabell Manjarrés Freyle",
+   "evidencia": "Una crónica leída y una página comprobada.",
+   "contradice": [
+    "X14"
+   ],
+   "falta": "Faltan las fechas y la autorización de la familia para transcribir."
+  },
+  {
+   "id": "N40",
+   "de": "P24",
+   "a": "F38",
+   "tipo": "escribe",
+   "periodo": [
+    1962,
+    1962
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F38",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "afirma": "Álvaro Cepeda Samudio escribió La casa grande.",
+   "quien": "Catálogos bibliográficos",
+   "evidencia": "Un libro identificado que falta cotejar con su primera edición.",
+   "contradice": [],
+   "falta": "Falta ver la edición de 1962."
+  },
+  {
+   "id": "N41",
+   "de": "P24",
+   "a": "F73",
+   "tipo": "participa",
+   "periodo": [
+    1954,
+    1954
+   ],
+   "estatuto": "controvertida",
+   "fuentes": [
+    {
+     "fuente": "F73",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "afirma": "Cepeda Samudio figura entre los directores de La langosta azul.",
+   "quien": "Patrimonio Fílmico Colombiano y Retina Latina",
+   "evidencia": "Dos instituciones que no coinciden en la lista de directores.",
+   "contradice": [
+    "X13"
+   ],
+   "falta": "Falta el expediente de la restauración."
+  },
+  {
+   "id": "N42",
+   "de": "P12",
+   "a": "E20",
+   "tipo": "autoria",
+   "periodo": [
+    1978,
+    1978
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F11",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "Rodrigo Arenas Betancourt es el autor del Prometeo de la Libertad.",
+   "quien": "Sebastián Villamizar Niño",
+   "evidencia": "Un artículo leído en copia digital.",
+   "contradice": [
+    "X15"
+   ],
+   "falta": "Falta el contrato del encargo."
+  },
+  {
+   "id": "N43",
+   "de": "P25",
+   "a": "F87",
+   "tipo": "investiga",
+   "periodo": [
+    2015,
+    2025
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F43",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "afirma": "Kevin Coleman investigó el retrato de los cinco dirigentes.",
+   "quien": "Lina Britto, en una entrevista",
+   "evidencia": "Una entrevista leída.",
+   "contradice": [
+    "X09"
+   ],
+   "falta": "Falta leer el artículo de 2025, de acceso restringido."
+  },
+  {
+   "id": "N44",
+   "de": "P05",
+   "a": "O06",
+   "tipo": "cargo",
+   "periodo": [
+    1928,
+    1929
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F08",
+     "verificacion": "transcripcion",
+     "localizador": null
+    }
+   ],
+   "afirma": "Jefferson Caffery firmó despachos como representante de Estados Unidos en Bogotá.",
+   "quien": "Transcripción publicada en libcom.org",
+   "evidencia": "Una transcripción leída. El despacho original no se ha visto.",
+   "contradice": [],
+   "falta": "Falta la signatura del archivo nacional de Estados Unidos."
+  },
+  {
+   "id": "N45",
+   "de": "O05",
+   "a": "E09",
+   "tipo": "publica",
+   "periodo": [
+    1928,
+    1928
+   ],
+   "estatuto": "documentada",
+   "fuentes": [
+    {
+     "fuente": "F03",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "afirma": "La Prensa publicó la primera cifra el 7 de diciembre de 1928.",
+   "quien": "Jorge Elías Caro",
+   "evidencia": "Un artículo que cita el ejemplar. El ejemplar no se ha visto.",
+   "contradice": [
+    "X01"
+   ],
+   "falta": "Falta consultar La Prensa en hemeroteca."
+  }
+ ],
+ "horizonte": [
+  {
+   "n": "Jamaica",
+   "lugar": "K01",
+   "hay": "Payares la nombra como procedencia. Falta leer su página."
+  },
+  {
+   "n": "Curazao",
+   "lugar": "K02",
+   "hay": "Un nombre propio: Christian Vengal. Falta su viaje."
+  },
+  {
+   "n": "Barbados",
+   "lugar": null,
+   "hay": "Este archivo no tiene todavía ninguna fuente que la una al Magdalena."
+  },
+  {
+   "n": "Trinidad",
+   "lugar": null,
+   "hay": "Este archivo no tiene todavía ninguna fuente que la una al Magdalena."
+  },
+  {
+   "n": "Panamá",
+   "lugar": "K06",
+   "hay": "Había línea de vapores en 1924. Faltan pasajeros."
+  },
+  {
+   "n": "Costa Rica",
+   "lugar": "K07",
+   "hay": "Tiene una historia antillana bien estudiada que sirve para comparar."
+  },
+  {
+   "n": "Cuba",
+   "lugar": "K04",
+   "hay": "Payares la nombra como procedencia. Falta leer su página."
+  },
+  {
+   "n": "Santa Marta",
+   "lugar": "L02",
+   "hay": "Puerto de entrada posible. Falta el registro del resguardo."
+  },
+  {
+   "n": "Ciénaga",
+   "lugar": "L01",
+   "hay": "Aquí presidía Vengal su sindicato."
+  },
+  {
+   "n": "Tucurinca",
+   "lugar": "L11",
+   "hay": "Consejo comunitario documentado en 2018. Lo antillano es una pregunta."
+  },
+  {
+   "n": "Sevilla",
+   "lugar": "L04",
+   "hay": "Consejo comunitario documentado en 2018."
+  },
+  {
+   "n": "Guamachito",
+   "lugar": "L17",
+   "hay": "Señalado por el docente. Falta una fuente pública."
+  },
+  {
+   "n": "Soplador",
+   "lugar": null,
+   "hay": "No está en el atlas. Hace falta una fuente pública y una coordenada comprobable."
+  },
+  {
+   "n": "Fundación",
+   "lugar": "L06",
+   "hay": "Fin de la vía en 1906. Falta saber quién trabajó en ella."
+  },
+  {
+   "n": "Aracataca",
+   "lugar": "L05",
+   "hay": "Pueblo del cultivo. Falta una fuente sobre procedencias."
+  }
+ ],
+ "buscar": [
+  "Listas de pasajeros y registros del resguardo de Santa Marta",
+  "Libros parroquiales de bautismo, matrimonio y defunción",
+  "Nóminas y contratos de la compañía",
+  "Censos de 1912, 1918, 1928 y 1938",
+  "Correspondencia consular británica, holandesa y colombiana",
+  "Expedientes de baldíos",
+  "Testimonios familiares con consentimiento"
+ ],
+ "cautelas": [
+  "Una ruta comercial no demuestra un desplazamiento humano.",
+  "Un apellido no demuestra una procedencia nacional.",
+  "Una coincidencia de nombres no demuestra identidad.",
+  "Una procedencia no demuestra un itinerario.",
+  "Una presencia contemporánea no demuestra continuidad histórica."
+ ]
+}

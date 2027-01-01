@@ -1,0 +1,285 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://pensamientocaribe.org/cienaga-1928-2028/esquemas/red.schema.json",
+ "title": "Relaciones entre personas, lugares y documentos",
+ "type": "object",
+ "required": [
+  "version",
+  "fecha",
+  "tipos",
+  "clases_org",
+  "puertos",
+  "actores",
+  "relaciones",
+  "horizonte",
+  "buscar",
+  "cautelas"
+ ],
+ "properties": {
+  "version": {
+   "description": "Versión del conjunto de datos",
+   "type": "string",
+   "pattern": "^\\d+\\.\\d+\\.\\d+"
+  },
+  "fecha": {
+   "description": "Fecha, en formato AAAA-MM-DD cuando es completa",
+   "type": "string"
+  },
+  "tipos": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "string"
+   }
+  },
+  "clases_org": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "string"
+   }
+  },
+  "puertos": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+   },
+   "uniqueItems": true
+  },
+  "actores": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "tipo",
+     "n",
+     "f",
+     "lugar",
+     "t"
+    ],
+    "properties": {
+     "id": {
+      "description": "Identificador permanente. No se reutiliza.",
+      "type": "string",
+      "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+     },
+     "tipo": {
+      "description": "Tipo, según el vocabulario del archivo",
+      "type": "string"
+     },
+     "n": {
+      "description": "Nombre visible",
+      "type": "string"
+     },
+     "f": {
+      "description": "Fuentes que lo sostienen, por identificador",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "lugar": {
+      "description": "Lugar",
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "t": {
+      "description": "Título o texto visible",
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "relaciones": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "de",
+     "a",
+     "tipo",
+     "periodo",
+     "estatuto",
+     "fuentes",
+     "afirma",
+     "quien",
+     "evidencia",
+     "contradice",
+     "falta"
+    ],
+    "properties": {
+     "id": {
+      "description": "Identificador permanente. No se reutiliza.",
+      "type": "string",
+      "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+     },
+     "de": {
+      "description": "Extremo inicial",
+      "type": "string"
+     },
+     "a": {
+      "description": "Extremo final",
+      "type": "string"
+     },
+     "tipo": {
+      "description": "Tipo, según el vocabulario del archivo",
+      "type": "string"
+     },
+     "periodo": {
+      "description": "Años en que ocurre. Vacío si no se conocen",
+      "type": [
+       "array",
+       "null"
+      ],
+      "items": {
+       "type": "integer"
+      },
+      "minItems": 2,
+      "maxItems": 2
+     },
+     "estatuto": {
+      "description": "Qué tan firme es la afirmación",
+      "type": "string",
+      "enum": [
+       "documentada",
+       "inferida",
+       "hipotetica",
+       "controvertida",
+       "refutada",
+       "pendiente",
+       "representacion"
+      ]
+     },
+     "fuentes": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "fuente",
+        "verificacion",
+        "localizador"
+       ],
+       "properties": {
+        "fuente": {
+         "description": "Identificador de la fuente",
+         "type": "string"
+        },
+        "verificacion": {
+         "description": "Qué documento se consultó",
+         "type": "string",
+         "enum": [
+          "original",
+          "digital",
+          "transcripcion",
+          "referencia",
+          "indirecta",
+          "pendiente"
+         ]
+        },
+        "localizador": {
+         "description": "Página, folio o minuto",
+         "type": "null"
+        }
+       },
+       "additionalProperties": false
+      }
+     },
+     "afirma": {
+      "description": "Qué se afirma",
+      "type": "string",
+      "minLength": 1
+     },
+     "quien": {
+      "description": "Quién lo afirma",
+      "type": "string",
+      "minLength": 1
+     },
+     "evidencia": {
+      "description": "Con qué evidencia",
+      "type": "string"
+     },
+     "contradice": {
+      "description": "Controversias en las que participa",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "falta": {
+      "description": "Qué falta comprobar",
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "additionalProperties": false,
+    "allOf": [
+     {
+      "if": {
+       "properties": {
+        "estatuto": {
+         "const": "documentada"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "fuentes": {
+         "minItems": 1
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  "horizonte": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "n",
+     "lugar",
+     "hay"
+    ],
+    "properties": {
+     "n": {
+      "description": "Nombre visible",
+      "type": "string"
+     },
+     "lugar": {
+      "description": "Lugar",
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "hay": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "buscar": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "cautelas": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ },
+ "additionalProperties": false
+}

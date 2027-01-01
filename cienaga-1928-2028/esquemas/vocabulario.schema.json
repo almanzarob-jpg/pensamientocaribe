@@ -1,0 +1,80 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://pensamientocaribe.org/cienaga-1928-2028/esquemas/vocabulario.schema.json",
+ "title": "Variantes de nombres y categorías de las fuentes",
+ "type": "object",
+ "required": [
+  "version",
+  "fecha",
+  "entradas",
+  "idiomas"
+ ],
+ "properties": {
+  "version": {
+   "description": "Versión del conjunto de datos",
+   "type": "string",
+   "pattern": "^\\d+\\.\\d+\\.\\d+"
+  },
+  "fecha": {
+   "description": "Fecha, en formato AAAA-MM-DD cuando es completa",
+   "type": "string"
+  },
+  "entradas": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "formas",
+     "ref",
+     "tipo",
+     "contexto",
+     "f"
+    ],
+    "properties": {
+     "formas": {
+      "description": "Formas que aparecen en los documentos",
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "ref": {
+      "description": "Registro al que remite",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "tipo": {
+      "description": "Tipo, según el vocabulario del archivo",
+      "type": "string"
+     },
+     "contexto": {
+      "description": "Contexto de producción",
+      "type": "string",
+      "minLength": 1
+     },
+     "f": {
+      "description": "Fuentes que lo sostienen, por identificador",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "idiomas": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "string"
+   }
+  }
+ },
+ "additionalProperties": false
+}

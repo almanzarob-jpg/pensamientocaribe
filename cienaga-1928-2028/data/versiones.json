@@ -1,0 +1,194 @@
+{
+ "version": "4.0.0-desarrollo",
+ "fecha": "2027-01-01",
+ "temas": [
+  {
+   "k": "victimas",
+   "t": "Número de víctimas",
+   "q": "¿Qué contaba cada quien?",
+   "contra": [
+    "X01",
+    "X04"
+   ],
+   "afirm": [
+    "A01",
+    "A02",
+    "A03",
+    "A10",
+    "A20"
+   ],
+   "vacio": "No hay una lista de muertos con nombre. Ninguna cifra parte de un registro civil consultado."
+  },
+  {
+   "k": "lugar",
+   "t": "Lugar de los acontecimientos",
+   "q": "¿La estación, los campamentos o las dos cosas?",
+   "contra": [
+    "X02"
+   ],
+   "afirm": [
+    "A21",
+    "A08",
+    "A09"
+   ],
+   "vacio": "Falta un plano de la estación y de la plaza."
+  },
+  {
+   "k": "responsables",
+   "t": "Responsabilidades institucionales",
+   "q": "¿Quién dio cada orden?",
+   "contra": [
+    "X03"
+   ],
+   "afirm": [
+    "A06",
+    "A07"
+   ],
+   "vacio": "Los decretos no se han visto en su original. Falta el consejo de guerra."
+  },
+  {
+   "k": "fuerza",
+   "t": "Composición de la fuerza de trabajo",
+   "q": "¿Quiénes cargaban el banano?",
+   "contra": [
+    "X06"
+   ],
+   "afirm": [
+    "A22",
+    "A23",
+    "A32"
+   ],
+   "vacio": "Falta una nómina de la compañía."
+  },
+  {
+   "k": "procedencia",
+   "t": "Procedencia de los trabajadores",
+   "q": "¿De dónde venían?",
+   "contra": [
+    "X06"
+   ],
+   "afirm": [
+    "A12",
+    "A13",
+    "A16",
+    "A17",
+    "A31"
+   ],
+   "vacio": "Faltan listas de pasajeros y registros del puerto."
+  },
+  {
+   "k": "negras",
+   "t": "Presencia de poblaciones negras",
+   "q": "¿Quién las nombra y quién las niega?",
+   "contra": [
+    "X05",
+    "X15"
+   ],
+   "afirm": [
+    "A13",
+    "A14",
+    "A19",
+    "A30"
+   ],
+   "vacio": "Ninguna fuente reunida identifica a una persona negra entre las víctimas."
+  },
+  {
+   "k": "mujeres",
+   "t": "Participación de mujeres",
+   "q": "¿Dónde están?",
+   "contra": [],
+   "afirm": [
+    "A33"
+   ],
+   "vacio": "No hay todavía en la biblioteca una fuente sobre las mujeres de la zona en 1928. Ese silencio es de este archivo. No prueba que ellas faltaran."
+  },
+  {
+   "k": "sindical",
+   "t": "Organización sindical",
+   "q": "¿Quién decidía y dónde se reunía?",
+   "contra": [
+    "X09"
+   ],
+   "afirm": [
+    "A04",
+    "A12",
+    "A18"
+   ],
+   "vacio": "Faltan actas, listas de delegados y el pliego en su original."
+  },
+  {
+   "k": "cuerpos",
+   "t": "Destino de los cuerpos",
+   "q": "¿Qué se hizo con los muertos?",
+   "contra": [
+    "X01"
+   ],
+   "afirm": [
+    "A10",
+    "A11"
+   ],
+   "vacio": "Hay relatos y ninguna fosa documentada. Este archivo no marca ningún lugar de enterramiento."
+  },
+  {
+   "k": "territorio",
+   "t": "Transformaciones territoriales",
+   "q": "¿De quién eran la tierra y el agua?",
+   "contra": [
+    "X10",
+    "X11",
+    "X12"
+   ],
+   "afirm": [
+    "A25",
+    "A26",
+    "A27",
+    "A34"
+   ],
+   "vacio": "Faltan planos de fincas y canales."
+  }
+ ],
+ "trouillot": {
+  "fuente": "F65",
+  "cita": "Michel-Rolph Trouillot, Silencing the Past: Power and the Production of History, Boston, Beacon Press, 1995, pp. 26-27.",
+  "verificada": "Formulación comprobada en el diccionario de la Society of American Archivists, que cita esas páginas. Falta cotejarla en el libro y en la traducción de 2017.",
+  "url": "https://dictionary.archivists.org/entry/archival-silence.html",
+  "momentos": [
+   {
+    "k": "fuente",
+    "n": "Al crear el hecho",
+    "d": "Cuando se hacen las fuentes",
+    "ej": "Un conteo de cuerpos sin un solo nombre.",
+    "ref": "A10"
+   },
+   {
+    "k": "archivo",
+    "n": "Al reunir los hechos",
+    "d": "Cuando se hacen los archivos",
+    "ej": "Lo que se sabe de Erasmo Coronel viene de los papeles de la empresa. Esta biblioteca no tiene todavía papeles del sindicato.",
+    "ref": "A18"
+   },
+   {
+    "k": "relato",
+    "n": "Al recuperar los hechos",
+    "d": "Cuando se hacen los relatos",
+    "ej": "Los libros de esta biblioteca saben mucho de jornales y poco de cocinas.",
+    "ref": "A33"
+   },
+   {
+    "k": "sentido",
+    "n": "Al darles importancia después",
+    "d": "Cuando se hace la historia en última instancia",
+    "ej": "Una estatua negra en la plaza y una conferencia que dice que nunca hubo negros.",
+    "ref": "A14"
+   }
+  ]
+ },
+ "registro": {
+  "documentado": "Lo documentado",
+  "omitido": "Lo omitido",
+  "destruido": "Lo destruido",
+  "inaccesible": "Lo inaccesible",
+  "sin_investigar": "Lo no investigado",
+  "hipotesis": "Lo que sigue como hipótesis"
+ }
+}

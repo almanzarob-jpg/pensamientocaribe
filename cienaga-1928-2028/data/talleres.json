@@ -1,0 +1,158 @@
+{
+ "version": "4.0.0-desarrollo",
+ "fecha": "2027-01-01",
+ "mirada": {
+  "preguntas": [
+   {
+    "k": "observo",
+    "n": "Qué observo",
+    "a": "Solo lo que cualquiera podría señalar con el dedo."
+   },
+   {
+    "k": "interpreto",
+    "n": "Qué interpreto",
+    "a": "Lo que tú sostienes a partir de eso."
+   },
+   {
+    "k": "evidencia",
+    "n": "Qué evidencia sostiene mi interpretación",
+    "a": "Un documento, otro detalle o una fuente con página."
+   },
+   {
+    "k": "fuera",
+    "n": "Qué permanece fuera del encuadre",
+    "a": "Quién sostuvo la cámara, quién no cabía y qué pasaba al lado."
+   },
+   {
+    "k": "desconozco",
+    "n": "Qué desconozco",
+    "a": "Lo que no se puede saber con esta imagen."
+   },
+   {
+    "k": "buscar",
+    "n": "Qué otra fuente necesito consultar",
+    "a": "Nómbrala lo mejor que puedas."
+   }
+  ],
+  "ejes": [
+   {
+    "n": "La mirada colonial",
+    "q": "¿Para quién se hizo esta imagen? ¿Qué quería vender, probar o archivar?"
+   },
+   {
+    "n": "La representación racial",
+    "q": "¿Qué palabra usa el pie para nombrar a la gente? ¿Quién la escribió? No deduzcas una identidad por el aspecto."
+   },
+   {
+    "n": "El trabajo",
+    "q": "¿Qué trabajo se ve y cuál se necesitó para que esa escena existiera?"
+   },
+   {
+    "n": "El género",
+    "q": "¿Quién falta en la foto y quién hizo la comida ese día?"
+   },
+   {
+    "n": "Las jerarquías en el espacio",
+    "q": "¿Quién está sentado, quién de pie, quién en el centro y quién en el borde?"
+   },
+   {
+    "n": "Las condiciones de producción",
+    "q": "¿Qué cámara, qué empresa, qué archivo y qué dinero hicieron posible esta imagen?"
+   }
+  ],
+  "regla": "No se identifica la raza, la etnia ni el origen de nadie por su aspecto. Si una fuente lo hace, se copia su palabra entre comillas y se dice quién la escribió.",
+  "imagenes": [
+   {
+    "id": "h-cinco",
+    "tipo": "historico"
+   },
+   {
+    "id": "h-vapor",
+    "tipo": "historico"
+   },
+   {
+    "id": "h-mapa-completo",
+    "tipo": "historico",
+    "t": "Líneas de vapores de la United Fruit, 1924. Mapa completo",
+    "de": "h-mapa"
+   },
+   {
+    "id": "g-vapores-1924",
+    "tipo": "reconstruccion",
+    "t": "El mapa de 1924 ajustado a coordenadas actuales",
+    "de": "h-mapa",
+    "pie": "Transformación hecha en 2027 para este archivo sobre el mapa de 1924. La forma original cambió para que coincida con el mapa de hoy."
+   },
+   {
+    "id": "01-estacion",
+    "tipo": "ilustracion"
+   },
+   {
+    "id": "05-puerto",
+    "tipo": "ilustracion"
+   },
+   {
+    "id": "03-trabajadores",
+    "tipo": "ilustracion"
+   },
+   {
+    "id": "07-casa",
+    "tipo": "ilustracion"
+   }
+  ]
+ },
+ "escucha": {
+  "ejercicios": [
+   {
+    "n": "Ritmo",
+    "q": "Marca con el dedo el golpe que se repite. ¿En qué segundo cambia?"
+   },
+   {
+    "n": "Improvisación",
+    "q": "¿Dónde crees que la voz o el instrumento se salió de lo ensayado? ¿Qué te hace pensarlo?"
+   },
+   {
+    "n": "Silencio",
+    "q": "Marca la pausa más larga. ¿Qué se oye durante ella?"
+   },
+   {
+    "n": "Respiración",
+    "q": "Oye a quien canta tomar aire. ¿Qué frase le costó más?"
+   },
+   {
+    "n": "Repetición",
+    "q": "¿Qué palabra vuelve? ¿Vuelve igual?"
+   },
+   {
+    "n": "Oralidad",
+    "q": "¿Qué partes solo funcionan dichas en voz alta?"
+   },
+   {
+    "n": "Voz",
+    "q": "Describe la voz sin decir si es bonita. Usa palabras de textura, altura y distancia."
+   },
+   {
+    "n": "Memoria",
+    "q": "¿Qué recuerda la pieza, quién lo recuerda y qué deja afuera?"
+   },
+   {
+    "n": "Circulación musical",
+    "q": "¿Dónde se oyó primero y dónde se oye ahora? Separa lo que sabes de lo que supones."
+   },
+   {
+    "n": "Sonido y territorio",
+    "q": "¿Qué se oye del lugar? Agua, motor, calle, estudio. ¿Cómo lo sabes?"
+   }
+  ],
+  "piezas": [
+   "F81",
+   "F82",
+   "F80",
+   "F78",
+   "F79",
+   "F83",
+   "F84",
+   "F85"
+  ]
+ }
+}

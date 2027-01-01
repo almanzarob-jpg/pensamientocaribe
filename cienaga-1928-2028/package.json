@@ -1,0 +1,24 @@
+{
+ "name": "cienaga-1928-2028",
+ "version": "4.0.0-desarrollo",
+ "private": true,
+ "description": "Herramientas de validación y prueba. El sitio publicado no necesita Node ni instalación.",
+ "type": "module",
+ "scripts": {
+  "datos": "node herramientas/validar.mjs",
+  "esquemas": "node herramientas/validar-esquemas.mjs",
+  "privados": "node herramientas/privados.mjs",
+  "validador": "node herramientas/compilar-validador.mjs",
+  "pendientes": "node herramientas/pendientes.mjs",
+  "diccionario": "node herramientas/diccionario.mjs",
+  "comprobar": "npm run datos && npm run esquemas && node herramientas/compilar-validador.mjs --comprobar && node herramientas/diccionario.mjs --comprobar && node herramientas/pendientes.mjs --comprobar && npm run privados",
+  "pruebas": "playwright test -c pruebas/playwright.config.mjs",
+  "servidor": "python3 -m http.server 8702"
+ },
+ "devDependencies": {
+  "@playwright/test": "1.66.1",
+  "ajv": "8.21.0",
+  "axe-core": "4.14.1",
+  "esbuild": "0.28.2"
+ }
+}

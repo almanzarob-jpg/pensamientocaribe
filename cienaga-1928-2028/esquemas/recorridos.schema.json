@@ -1,0 +1,111 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://pensamientocaribe.org/cienaga-1928-2028/esquemas/recorridos.schema.json",
+ "title": "Recorridos guiados",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "required": [
+   "id",
+   "t",
+   "q",
+   "intro",
+   "img",
+   "est",
+   "contra",
+   "acts",
+   "pend",
+   "sem"
+  ],
+  "properties": {
+   "id": {
+    "description": "Identificador permanente. No se reutiliza.",
+    "type": "string"
+   },
+   "t": {
+    "description": "Título o texto visible",
+    "type": "string"
+   },
+   "q": {
+    "description": "Pregunta",
+    "type": "string"
+   },
+   "intro": {
+    "type": "string"
+   },
+   "img": {
+    "type": "string"
+   },
+   "est": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "t",
+      "p",
+      "f",
+      "l",
+      "o"
+     ],
+     "properties": {
+      "t": {
+       "description": "Título o texto visible",
+       "type": "string"
+      },
+      "p": {
+       "description": "Personas o párrafos, según el archivo",
+       "type": "string"
+      },
+      "f": {
+       "description": "Fuentes que lo sostienen, por identificador",
+       "type": "array",
+       "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+       },
+       "uniqueItems": true
+      },
+      "l": {
+       "description": "Lugares",
+       "type": "array",
+       "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+       },
+       "uniqueItems": true
+      },
+      "o": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "contra": {
+    "description": "Contradicciones o controversias relacionadas",
+    "type": "array",
+    "items": {
+     "type": "string",
+     "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+    },
+    "uniqueItems": true
+   },
+   "acts": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "pend": {
+    "type": "string"
+   },
+   "sem": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   }
+  },
+  "additionalProperties": false
+ }
+}

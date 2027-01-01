@@ -1,0 +1,277 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://pensamientocaribe.org/cienaga-1928-2028/esquemas/atlas.schema.json",
+ "title": "Escalas, capas, lugares y relaciones del mapa",
+ "type": "object",
+ "required": [
+  "estados",
+  "capas",
+  "escalas",
+  "lugares",
+  "relaciones"
+ ],
+ "properties": {
+  "estados": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "n",
+     "d"
+    ],
+    "properties": {
+     "n": {
+      "description": "Nombre visible",
+      "type": "string"
+     },
+     "d": {
+      "description": "Definición",
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "capas": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "k",
+     "n",
+     "q",
+     "t",
+     "f"
+    ],
+    "properties": {
+     "k": {
+      "description": "Clave corta",
+      "type": "string"
+     },
+     "n": {
+      "description": "Nombre visible",
+      "type": "string"
+     },
+     "q": {
+      "description": "Pregunta",
+      "type": "string"
+     },
+     "t": {
+      "description": "Título o texto visible",
+      "type": "string"
+     },
+     "f": {
+      "description": "Fuentes que lo sostienen, por identificador",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "escalas": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "k",
+     "n",
+     "b",
+     "base"
+    ],
+    "properties": {
+     "k": {
+      "description": "Clave corta",
+      "type": "string"
+     },
+     "n": {
+      "description": "Nombre visible",
+      "type": "string"
+     },
+     "b": {
+      "type": "array",
+      "items": {}
+     },
+     "base": {
+      "description": "Origen de la coordenada o de la base cartográfica",
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "lugares": {
+   "description": "Lugares relacionados",
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "n",
+     "lat",
+     "lon",
+     "ex",
+     "base",
+     "txt",
+     "pres",
+     "capas",
+     "f"
+    ],
+    "properties": {
+     "id": {
+      "description": "Identificador permanente. No se reutiliza.",
+      "type": "string",
+      "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+     },
+     "n": {
+      "description": "Nombre visible",
+      "type": "string"
+     },
+     "lat": {
+      "description": "Latitud del lugar actual. Vacía si no es comprobable",
+      "type": [
+       "number",
+       "null"
+      ],
+      "minimum": -90,
+      "maximum": 90
+     },
+     "lon": {
+      "description": "Longitud del lugar actual",
+      "type": [
+       "number",
+       "null"
+      ],
+      "minimum": -180,
+      "maximum": 180
+     },
+     "ex": {
+      "type": "string"
+     },
+     "base": {
+      "description": "Origen de la coordenada o de la base cartográfica",
+      "type": "string"
+     },
+     "txt": {
+      "description": "Texto",
+      "type": "string",
+      "minLength": 1
+     },
+     "pres": {
+      "description": "Presencias del lugar en cada capa",
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "c",
+        "e",
+        "t",
+        "f"
+       ],
+       "properties": {
+        "c": {
+         "description": "Clave de la capa",
+         "type": "string"
+        },
+        "e": {
+         "description": "Estado de evidencia en el atlas",
+         "type": "string"
+        },
+        "t": {
+         "description": "Título o texto visible",
+         "type": "string"
+        },
+        "f": {
+         "description": "Fuentes que lo sostienen, por identificador",
+         "type": "array",
+         "items": {
+          "type": "string",
+          "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+         },
+         "uniqueItems": true
+        }
+       },
+       "additionalProperties": false
+      }
+     },
+     "capas": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "f": {
+      "description": "Fuentes que lo sostienen, por identificador",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "relaciones": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "c",
+     "e",
+     "de",
+     "a",
+     "t",
+     "f"
+    ],
+    "properties": {
+     "id": {
+      "description": "Identificador permanente. No se reutiliza.",
+      "type": "string",
+      "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+     },
+     "c": {
+      "description": "Clave de la capa",
+      "type": "string"
+     },
+     "e": {
+      "description": "Estado de evidencia en el atlas",
+      "type": "string"
+     },
+     "de": {
+      "description": "Extremo inicial",
+      "type": "string"
+     },
+     "a": {
+      "description": "Extremo final",
+      "type": "string"
+     },
+     "via": {
+      "type": "integer"
+     },
+     "t": {
+      "description": "Título o texto visible",
+      "type": "string"
+     },
+     "f": {
+      "description": "Fuentes que lo sostienen, por identificador",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ },
+ "additionalProperties": false
+}

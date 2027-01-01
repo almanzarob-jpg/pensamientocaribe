@@ -1,0 +1,305 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://pensamientocaribe.org/cienaga-1928-2028/esquemas/tiempos.schema.json",
+ "title": "Periodos, carriles, fechas y mapas históricos",
+ "type": "object",
+ "required": [
+  "version",
+  "fecha",
+  "periodos",
+  "carriles",
+  "marcas",
+  "sin_fecha",
+  "presencias",
+  "relaciones",
+  "mapas",
+  "faltan"
+ ],
+ "properties": {
+  "version": {
+   "description": "Versión del conjunto de datos",
+   "type": "string",
+   "pattern": "^\\d+\\.\\d+\\.\\d+"
+  },
+  "fecha": {
+   "description": "Fecha, en formato AAAA-MM-DD cuando es completa",
+   "type": "string"
+  },
+  "periodos": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "k",
+     "desde",
+     "hasta",
+     "n",
+     "q"
+    ],
+    "properties": {
+     "k": {
+      "description": "Clave corta",
+      "type": "string"
+     },
+     "desde": {
+      "description": "Comienzo",
+      "type": "integer"
+     },
+     "hasta": {
+      "description": "Final",
+      "type": "integer"
+     },
+     "n": {
+      "description": "Nombre visible",
+      "type": "string"
+     },
+     "q": {
+      "description": "Pregunta",
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "carriles": {
+   "description": "Hilos a los que pertenece",
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "k",
+     "n",
+     "q"
+    ],
+    "properties": {
+     "k": {
+      "description": "Clave corta",
+      "type": "string"
+     },
+     "n": {
+      "description": "Nombre visible",
+      "type": "string"
+     },
+     "q": {
+      "description": "Pregunta",
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "marcas": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "desde",
+     "hasta",
+     "prec",
+     "carriles"
+    ],
+    "properties": {
+     "id": {
+      "description": "Identificador permanente. No se reutiliza.",
+      "type": "string",
+      "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+     },
+     "desde": {
+      "description": "Comienzo",
+      "type": "string"
+     },
+     "hasta": {
+      "description": "Final",
+      "type": "string"
+     },
+     "prec": {
+      "description": "Precisión de la fecha",
+      "type": "string",
+      "enum": [
+       "dia",
+       "mes",
+       "anio",
+       "aprox",
+       "intervalo",
+       "disputada"
+      ]
+     },
+     "carriles": {
+      "description": "Hilos a los que pertenece",
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "nota": {
+      "description": "Nota del equipo",
+      "type": "string"
+     },
+     "disputa": {
+      "description": "Controversia sobre la fecha",
+      "type": "string"
+     },
+     "alternativas": {
+      "description": "Otras fechas propuestas",
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "sin_fecha": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "ref",
+     "carril",
+     "por"
+    ],
+    "properties": {
+     "ref": {
+      "description": "Registro al que remite",
+      "type": "string"
+     },
+     "carril": {
+      "type": "string"
+     },
+     "por": {
+      "description": "Razón o responsable",
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "presencias": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    },
+    "minItems": 2,
+    "maxItems": 2
+   }
+  },
+  "relaciones": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   }
+  },
+  "mapas": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "t",
+     "f",
+     "img",
+     "anio",
+     "caja",
+     "escalas",
+     "georef",
+     "metodo",
+     "error_control_km",
+     "error_prueba_km",
+     "advertencia"
+    ],
+    "properties": {
+     "id": {
+      "description": "Identificador permanente. No se reutiliza.",
+      "type": "string"
+     },
+     "t": {
+      "description": "Título o texto visible",
+      "type": "string"
+     },
+     "f": {
+      "description": "Fuentes que lo sostienen, por identificador",
+      "type": "string"
+     },
+     "img": {
+      "type": "string"
+     },
+     "anio": {
+      "description": "Año o rango de publicación",
+      "type": "integer"
+     },
+     "caja": {
+      "description": "Oeste, este, sur y norte, en grados",
+      "type": "array",
+      "items": {
+       "type": "number"
+      },
+      "minItems": 4,
+      "maxItems": 4
+     },
+     "escalas": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "georef": {
+      "description": "Archivo con los puntos de control",
+      "type": "string"
+     },
+     "metodo": {
+      "description": "Cómo se obtuvo",
+      "type": "string"
+     },
+     "error_control_km": {
+      "description": "Error medio en los puntos de control",
+      "type": "number"
+     },
+     "error_prueba_km": {
+      "description": "Error medio en puntos que no entraron al cálculo",
+      "type": "number"
+     },
+     "advertencia": {
+      "description": "Lo que no debe leerse en el mapa",
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "faltan": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "escala",
+     "que",
+     "para"
+    ],
+    "properties": {
+     "escala": {
+      "type": "string"
+     },
+     "que": {
+      "type": "string"
+     },
+     "para": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ },
+ "additionalProperties": false
+}

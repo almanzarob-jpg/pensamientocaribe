@@ -1,0 +1,293 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://pensamientocaribe.org/cienaga-1928-2028/esquemas/aula.schema.json",
+ "title": "Curso de diecisiete semanas",
+ "type": "object",
+ "required": [
+  "curso",
+  "unidades",
+  "semanas",
+  "evaluacion",
+  "libreta"
+ ],
+ "properties": {
+  "curso": {
+   "type": "object",
+   "required": [
+    "nombre",
+    "programa",
+    "docente",
+    "creditos",
+    "semanas",
+    "presencial",
+    "independiente",
+    "pregunta",
+    "inicial",
+    "final"
+   ],
+   "properties": {
+    "nombre": {
+     "type": "string"
+    },
+    "programa": {
+     "type": "string"
+    },
+    "docente": {
+     "type": "string"
+    },
+    "creditos": {
+     "type": "integer"
+    },
+    "semanas": {
+     "type": "integer"
+    },
+    "presencial": {
+     "type": "integer"
+    },
+    "independiente": {
+     "type": "integer"
+    },
+    "pregunta": {
+     "description": "Pregunta de investigación",
+     "type": "string"
+    },
+    "inicial": {
+     "type": "string"
+    },
+    "final": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "unidades": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "n",
+     "t",
+     "p"
+    ],
+    "properties": {
+     "n": {
+      "description": "Nombre visible",
+      "type": "string"
+     },
+     "t": {
+      "description": "Título o texto visible",
+      "type": "string"
+     },
+     "p": {
+      "description": "Personas o párrafos, según el archivo",
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "semanas": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "n",
+     "u",
+     "t",
+     "q",
+     "c",
+     "ct",
+     "lec",
+     "comp",
+     "prep",
+     "h",
+     "ej",
+     "reg",
+     "atl",
+     "bib",
+     "herr",
+     "prod",
+     "acc",
+     "rec",
+     "x",
+     "ev"
+    ],
+    "properties": {
+     "n": {
+      "description": "Nombre visible",
+      "type": "integer"
+     },
+     "u": {
+      "type": "integer"
+     },
+     "t": {
+      "description": "Título o texto visible",
+      "type": "string"
+     },
+     "q": {
+      "description": "Pregunta",
+      "type": "string"
+     },
+     "c": {
+      "description": "Clave de la capa",
+      "type": "string"
+     },
+     "ct": {
+      "type": "string"
+     },
+     "lec": {
+      "type": "object",
+      "required": [
+       "f",
+       "t"
+      ],
+      "properties": {
+       "f": {
+        "description": "Fuentes que lo sostienen, por identificador",
+        "type": "string"
+       },
+       "t": {
+        "description": "Título o texto visible",
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     },
+     "comp": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "prep": {
+      "type": "string"
+     },
+     "h": {
+      "description": "Alto en píxeles, u horas de la semana en el aula",
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "ej": {
+      "type": "string"
+     },
+     "reg": {
+      "type": "string"
+     },
+     "atl": {
+      "type": "string"
+     },
+     "bib": {
+      "type": "string"
+     },
+     "herr": {
+      "type": "string"
+     },
+     "prod": {
+      "type": "string"
+     },
+     "acc": {
+      "type": "string"
+     },
+     "rec": {
+      "type": "string"
+     },
+     "x": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "ev": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "evaluacion": {
+   "type": "object",
+   "required": [
+    "total",
+    "partes",
+    "parcial",
+    "rubrica",
+    "talleres",
+    "otras",
+    "notaotras"
+   ],
+   "properties": {
+    "total": {
+     "type": "integer"
+    },
+    "partes": {
+     "type": "array",
+     "items": {
+      "type": "array",
+      "items": {}
+     }
+    },
+    "parcial": {
+     "type": "object",
+     "required": [
+      "pregunta",
+      "texto",
+      "pide"
+     ],
+     "properties": {
+      "pregunta": {
+       "description": "Pregunta de investigación",
+       "type": "string"
+      },
+      "texto": {
+       "type": "string"
+      },
+      "pide": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "additionalProperties": false
+    },
+    "rubrica": {
+     "type": "array",
+     "items": {
+      "type": "array",
+      "items": {}
+     }
+    },
+    "talleres": {
+     "type": "array",
+     "items": {
+      "type": "array",
+      "items": {}
+     }
+    },
+    "otras": {
+     "type": "array",
+     "items": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "notaotras": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "libreta": {
+   "type": "string"
+  }
+ },
+ "additionalProperties": false
+}

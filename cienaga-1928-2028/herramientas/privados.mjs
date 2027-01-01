@@ -1,0 +1,15 @@
+/* Busca material que no debe estar en el código público: nombres de archivos reservados, claves, correos, teléfonos y coordenadas de lugares reservados.
+   La lista local de términos reservados va en privados.local.txt, fuera de Git. Aquí solo hay patrones generales. Uso: npm run privados */
+import fs from 'node:fs';import path from 'node:path';import{fileURLToPath}from'node:url';import{execFileSync}from'node:child_process';
+const raiz=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),mal=[];
+const SALTA=/^(node_modules|test-results|playwright-report|vendor|\.git)$/,TEXTO=/\.(js|mjs|json|css|html|md|txt|svg|yml|py|csv)$/,PROHIBIDO=/\.(docx?|pdf|xlsx?|pptx?|zip|tar|gz|mp3|wav|m4a|mp4|mov|key|pem|env|sqlite|db)$/i;
+const REGLAS=[['correo',/[\w.+-]+@(?!annotorious\b|playwright\b|context\b)[\w-]+\.(?:com|co|org|edu|net)(?:\.\w+)?\b/gi],['teléfono celular',/(?<![\d.\-/])(?:\+57[ -]?)?3[0-2]\d[ -]?\d{3}[ -]?\d{4}(?![\d.])/g],['clave',/(?:api[_-]?key|secret|token|password|contraseña)\s*[:=]\s*['"][^'"\s]{12,}['"]/gi],['clave de servicio',/\b(?:sk-[A-Za-z0-9-]{20,}|ghp_[A-Za-z0-9]{30,}|AKIA[A-Z0-9]{16}|AIza[\w-]{30,})\b/g],['ruta de un equipo',/\/Users\/[a-z]\w+|\/home\/(?!user\b)[a-z]\w+|C:\\Users\\/g]];
+const loc=path.join(raiz,'privados.local.txt');const T=fs.existsSync(loc)?fs.readFileSync(loc,'utf8').split('\n').map(x=>x.trim()).filter(x=>x&&!x.startsWith('#')):[];
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();let n=0;
+(function anda(d){for(const e of fs.readdirSync(d,{withFileTypes:true})){if(SALTA.test(e.name)||e.isSymbolicLink()||e.name==='privados.local.txt')continue;const f=path.join(d,e.name),r=path.relative(raiz,f);if(e.isDirectory()){anda(f);continue}n++;if(PROHIBIDO.test(e.name)){mal.push(`${r}: tipo de archivo que no se publica`);continue}if(!TEXTO.test(e.name)||e.name==='package-lock.json')continue;const t=fs.readFileSync(f,'utf8');
+ if(r!=='herramientas/privados.mjs')for(const[q,x]of REGLAS)for(const m of t.matchAll(x))mal.push(`${r}: ${q} (${m[0].slice(0,4)}…)`);const z=norm(t);for(const w of T)if(z.includes(norm(w)))mal.push(`${r}: término de la lista reservada`)}})(raiz);
+const E=JSON.parse(fs.readFileSync(path.join(raiz,'data/evidencias.json'),'utf8')),A=JSON.parse(fs.readFileSync(path.join(raiz,'data/atlas.json'),'utf8'));
+for(const l of E.lugares.filter(x=>x.precision==='reservada'))if(A.lugares.find(x=>x.id===l.lugar)?.lat!=null)mal.push(`${l.lugar}: lugar reservado con coordenada`);
+/* Historial: nombres de archivo que alguna vez entraron a esta carpeta */
+if(process.argv.includes('--historial'))try{const h=execFileSync('git',['log','--all','--pretty=format:','--name-only','--','.'],{cwd:raiz,encoding:'utf8',maxBuffer:1e8});for(const f of new Set(h.split('\n').filter(Boolean)))if(PROHIBIDO.test(f))mal.push(`historial: ${f}`)}catch(e){console.warn('No se pudo leer el historial de Git.')}
+if(mal.length){console.error([...new Set(mal)].join('\n'));process.exitCode=1}else console.log(`${n} archivos revisados. ${T.length?T.length+' términos reservados buscados. ':'Sin lista local de términos reservados. '}Nada privado a la vista.`);

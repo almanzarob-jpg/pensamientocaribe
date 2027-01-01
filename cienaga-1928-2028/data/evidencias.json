@@ -1,0 +1,4734 @@
+{
+ "version": "4.0.0-desarrollo",
+ "fecha": "2027-01-01",
+ "migracion": {
+  "fecha": "2027-01-01",
+  "desde": "3.1.0",
+  "por": "Claude, a petición de Roberto Almanza Hernández",
+  "regla": "Traslado automático de las etiquetas anteriores. Ninguna afirmación sube de categoría. Todo registro entra sin revisar y conserva en «heredado» su etiqueta original."
+ },
+ "vocabulario": {
+  "verificacion": {
+   "original": {
+    "n": "Original consultado",
+    "d": "Alguien del equipo tuvo el documento delante."
+   },
+   "digital": {
+    "n": "Reproducción digital consultada",
+    "d": "Se leyó una copia digital de la fuente citada."
+   },
+   "transcripcion": {
+    "n": "Transcripción consultada",
+    "d": "Se leyó el texto copiado por otra persona."
+   },
+   "referencia": {
+    "n": "Referencia bibliográfica",
+    "d": "Se comprobó el registro del catálogo o del repositorio. El contenido falta por leer."
+   },
+   "indirecta": {
+    "n": "Cita indirecta",
+    "d": "Lo dice otra obra. El documento de donde sale no se ha visto."
+   },
+   "pendiente": {
+    "n": "Pendiente de consulta",
+    "d": "Hay una pista concreta que nadie ha seguido todavía."
+   }
+  },
+  "precision": {
+   "verificada": {
+    "n": "Coordenada verificada",
+    "d": "El punto se comparó con un plano, una visita o un registro de la época."
+   },
+   "aproximada": {
+    "n": "Localización aproximada",
+    "d": "El lugar es conocido. El punto marca la localidad actual o el centro de un área."
+   },
+   "inferida": {
+    "n": "Localización inferida",
+    "d": "El punto representa algo mayor, como una isla representada por su capital."
+   },
+   "desconocida": {
+    "n": "Localización desconocida",
+    "d": "No hay punto comprobable. Aparece solo en la lista."
+   },
+   "reservada": {
+    "n": "Localización reservada",
+    "d": "Una comunidad pidió no mostrarla. La coordenada no se guarda aquí."
+   },
+   "no-aplica": {
+    "n": "Sin dimensión geográfica",
+    "d": "La afirmación no depende de un punto."
+   }
+  },
+  "estatuto": {
+   "documentada": {
+    "n": "Documentada",
+    "d": "Una fuente identificada la sostiene. Eso no la vuelve cierta: una fuente puede mentir o equivocarse."
+   },
+   "inferida": {
+    "n": "Inferida",
+    "d": "Es una lectura de quien investiga a partir de varias fuentes."
+   },
+   "hipotetica": {
+    "n": "Hipotética",
+    "d": "Es una pregunta de trabajo. Ninguna fuente reunida la prueba."
+   },
+   "controvertida": {
+    "n": "Controvertida",
+    "d": "Hay fuentes que dicen cosas incompatibles."
+   },
+   "refutada": {
+    "n": "Refutada",
+    "d": "Un documento posterior o mejor la descarta. Se conserva para contar el error."
+   },
+   "pendiente": {
+    "n": "Pendiente de investigación",
+    "d": "Lo reunido no alcanza para decidir."
+   },
+   "representacion": {
+    "n": "Representación literaria",
+    "d": "Pertenece a una obra de ficción. Se estudia como memoria y no como dato."
+   }
+  },
+  "circulacion": {
+   "dominio-publico": {
+    "n": "Dominio público",
+    "d": "Se puede reproducir con crédito."
+   },
+   "licencia-abierta": {
+    "n": "Licencia abierta",
+    "d": "Se puede reproducir según su licencia."
+   },
+   "reproduccion-autorizada": {
+    "n": "Reproducción autorizada",
+    "d": "Hay permiso o la ley permite reproducirla."
+   },
+   "restringida": {
+    "n": "Consulta restringida",
+    "d": "Se consulta en su sede o con suscripción."
+   },
+   "autorizacion-pendiente": {
+    "n": "Autorización pendiente",
+    "d": "Se cita y se enlaza. No se reproduce."
+   },
+   "reserva-comunitaria": {
+    "n": "Reserva comunitaria",
+    "d": "Solo circula con acuerdo de la comunidad."
+   }
+  }
+ },
+ "lugares": [
+  {
+   "lugar": "L01",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "L02",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "L03",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "L04",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "L05",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "L06",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "L07",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "L08",
+   "precision": "aproximada",
+   "metodo": "Natural Earth. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "L09",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "L10",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "L11",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "L12",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "L13",
+   "precision": "desconocida",
+   "metodo": "Sin punto comprobable.",
+   "radio_km": null
+  },
+  {
+   "lugar": "L14",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "L15",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "L16",
+   "precision": "desconocida",
+   "metodo": "Sin punto comprobable.",
+   "radio_km": null
+  },
+  {
+   "lugar": "L17",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "L18",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "L19",
+   "precision": "desconocida",
+   "metodo": "Sin punto comprobable.",
+   "radio_km": null
+  },
+  {
+   "lugar": "L20",
+   "precision": "aproximada",
+   "metodo": "Centro aproximado, leído sobre la base de Natural Earth. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 14
+  },
+  {
+   "lugar": "L21",
+   "precision": "desconocida",
+   "metodo": "Sin punto comprobable.",
+   "radio_km": null
+  },
+  {
+   "lugar": "L22",
+   "precision": "desconocida",
+   "metodo": "Sin punto comprobable.",
+   "radio_km": null
+  },
+  {
+   "lugar": "L23",
+   "precision": "inferida",
+   "metodo": "GeoNames. El punto es una ciudad y la fuente nombra algo mayor o distinto.",
+   "radio_km": null
+  },
+  {
+   "lugar": "C01",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": 2
+  },
+  {
+   "lugar": "K01",
+   "precision": "inferida",
+   "metodo": "Natural Earth. El punto es una ciudad y la fuente nombra algo mayor o distinto.",
+   "radio_km": null
+  },
+  {
+   "lugar": "K02",
+   "precision": "inferida",
+   "metodo": "Natural Earth. El punto es una ciudad y la fuente nombra algo mayor o distinto.",
+   "radio_km": null
+  },
+  {
+   "lugar": "K03",
+   "precision": "inferida",
+   "metodo": "Natural Earth. El punto es una ciudad y la fuente nombra algo mayor o distinto.",
+   "radio_km": null
+  },
+  {
+   "lugar": "K04",
+   "precision": "inferida",
+   "metodo": "Natural Earth. El punto es una ciudad y la fuente nombra algo mayor o distinto.",
+   "radio_km": null
+  },
+  {
+   "lugar": "K05",
+   "precision": "inferida",
+   "metodo": "Natural Earth. El punto es una ciudad y la fuente nombra algo mayor o distinto.",
+   "radio_km": null
+  },
+  {
+   "lugar": "K06",
+   "precision": "aproximada",
+   "metodo": "Natural Earth. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": null
+  },
+  {
+   "lugar": "K07",
+   "precision": "aproximada",
+   "metodo": "Natural Earth. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": null
+  },
+  {
+   "lugar": "K09",
+   "precision": "aproximada",
+   "metodo": "GeoNames. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": null
+  },
+  {
+   "lugar": "K08",
+   "precision": "aproximada",
+   "metodo": "Natural Earth. Punto de la localidad actual, sin comparar con un plano de época.",
+   "radio_km": null
+  }
+ ],
+ "registros": [
+  {
+   "id": "V-A01",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A01"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F08",
+     "verificacion": "transcripcion",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "trans",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A02",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A02"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F03",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F02",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A03",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A03"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F04",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A04",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A04"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A05",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A05"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F02",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A06",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A06"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F02",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X03"
+   ],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A07",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A07"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X03"
+   ],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A08",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A08"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F04",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F02",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X02"
+   ],
+   "heredado": "test",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A09",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A09"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F02",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A10",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A10"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F09",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "pen",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A11",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A11"
+   },
+   "estatuto": "pendiente",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "test",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A12",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A12"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A13",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A13"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F12",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F11",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X05",
+    "X06"
+   ],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A14",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A14"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F12",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F11",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X05"
+   ],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A15",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A15"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F13",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F11",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X15"
+   ],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A16",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A16"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F16",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X06"
+   ],
+   "heredado": "pen",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A17",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A17"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F15",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X06"
+   ],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A18",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A18"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F43",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F37",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X09"
+   ],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A19",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A19"
+   },
+   "estatuto": "hipotetica",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F11",
+     "verificacion": "digital",
+     "localizador": null
+    },
+    {
+     "fuente": "F01",
+     "verificacion": "digital",
+     "localizador": null
+    },
+    {
+     "fuente": "F02",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X15"
+   ],
+   "heredado": "hip",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A20",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A20"
+   },
+   "estatuto": "representacion",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F17",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F14",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "lit",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A21",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A21"
+   },
+   "estatuto": "inferida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "int",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A22",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A22"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F49",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F15",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X06"
+   ],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A23",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A23"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F02",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F39",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A24",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A24"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F96",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A25",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A25"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F15",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X11"
+   ],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A26",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A26"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F15",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A27",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A27"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F15",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A28",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A28"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "prim",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A29",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A29"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F63",
+     "verificacion": "transcripcion",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "trans",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A30",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A30"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F97",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A31",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A31"
+   },
+   "estatuto": "hipotetica",
+   "precision": "no-aplica",
+   "sostiene": [],
+   "contradice": [],
+   "heredado": "hip",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A32",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A32"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F15",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X06"
+   ],
+   "heredado": "int",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A33",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A33"
+   },
+   "estatuto": "hipotetica",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F15",
+     "verificacion": "digital",
+     "localizador": null
+    },
+    {
+     "fuente": "F71",
+     "verificacion": "referencia",
+     "localizador": null
+    },
+    {
+     "fuente": "F63",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "hip",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-A34",
+   "sobre": {
+    "tipo": "afirmacion",
+    "id": "A34"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F15",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C01",
+   "sobre": {
+    "tipo": "cifra",
+    "id": "C01"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F03",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F02",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "fuente trazada",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C02",
+   "sobre": {
+    "tipo": "cifra",
+    "id": "C02"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F06",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "fuente trazada",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C03",
+   "sobre": {
+    "tipo": "cifra",
+    "id": "C03"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F04",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F02",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "fuente trazada",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C04",
+   "sobre": {
+    "tipo": "cifra",
+    "id": "C04"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F04",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "fuente trazada",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C05",
+   "sobre": {
+    "tipo": "cifra",
+    "id": "C05"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F05",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F02",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "fuente trazada",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C06",
+   "sobre": {
+    "tipo": "cifra",
+    "id": "C06"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F07",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "fuente trazada",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C07",
+   "sobre": {
+    "tipo": "cifra",
+    "id": "C07"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F08",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F39",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "fuente trazada",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C08",
+   "sobre": {
+    "tipo": "cifra",
+    "id": "C08"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F09",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "por cotejar",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C09",
+   "sobre": {
+    "tipo": "cifra",
+    "id": "C09"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F09",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "por cotejar",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C10",
+   "sobre": {
+    "tipo": "cifra",
+    "id": "C10"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F09",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "por cotejar",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C11",
+   "sobre": {
+    "tipo": "cifra",
+    "id": "C11"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "por cotejar",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C12",
+   "sobre": {
+    "tipo": "cifra",
+    "id": "C12"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "por cotejar",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C13",
+   "sobre": {
+    "tipo": "cifra",
+    "id": "C13"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F10",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01",
+    "X04"
+   ],
+   "heredado": "por cotejar",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C14",
+   "sobre": {
+    "tipo": "cifra",
+    "id": "C14"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F10",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01",
+    "X04"
+   ],
+   "heredado": "por cotejar",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C15",
+   "sobre": {
+    "tipo": "cifra",
+    "id": "C15"
+   },
+   "estatuto": "controvertida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X01"
+   ],
+   "heredado": "fuente trazada",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C16",
+   "sobre": {
+    "tipo": "cifra",
+    "id": "C16"
+   },
+   "estatuto": "representacion",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F17",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F14",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "por cotejar",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E27",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E27"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F96",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E01",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E01"
+   },
+   "estatuto": "pendiente",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F25",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E28",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E28"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F96",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E02",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E02"
+   },
+   "estatuto": "pendiente",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F15",
+     "verificacion": "digital",
+     "localizador": null
+    },
+    {
+     "fuente": "F23",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "pen",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E03",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E03"
+   },
+   "estatuto": "pendiente",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F42",
+     "verificacion": "pendiente",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "pen",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E29",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E29"
+   },
+   "estatuto": "pendiente",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F24",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E30",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E30"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F89",
+     "verificacion": "transcripcion",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "trans",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E04",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E04"
+   },
+   "estatuto": "pendiente",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F39",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E05",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E05"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E06",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E06"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F02",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E07",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E07"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F02",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F09",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E08",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E08"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E09",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E09"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F03",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F06",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E10",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E10"
+   },
+   "estatuto": "pendiente",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F04",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E11",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E11"
+   },
+   "estatuto": "pendiente",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F05",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E12",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E12"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F07",
+     "verificacion": "transcripcion",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "trans",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E13",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E13"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F08",
+     "verificacion": "transcripcion",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "trans",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E14",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E14"
+   },
+   "estatuto": "pendiente",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F09",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E15",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E15"
+   },
+   "estatuto": "pendiente",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F41",
+     "verificacion": "referencia",
+     "localizador": null
+    },
+    {
+     "fuente": "F10",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E16",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E16"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F44",
+     "verificacion": "transcripcion",
+     "localizador": null
+    },
+    {
+     "fuente": "F19",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "trans",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E17",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E17"
+   },
+   "estatuto": "inferida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F36",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "int",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E31",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E31"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F15",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E32",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E32"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F96",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E33",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E33"
+   },
+   "estatuto": "pendiente",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F80",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E34",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E34"
+   },
+   "estatuto": "pendiente",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F73",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E18",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E18"
+   },
+   "estatuto": "pendiente",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F38",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "lit",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E19",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E19"
+   },
+   "estatuto": "pendiente",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F17",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "lit",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E35",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E35"
+   },
+   "estatuto": "pendiente",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F79",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E20",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E20"
+   },
+   "estatuto": "inferida",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F11",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "int",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E21",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E21"
+   },
+   "estatuto": "pendiente",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F21",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F22",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E36",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E36"
+   },
+   "estatuto": "documentada",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F64",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "trans",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E22",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E22"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F11",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F12",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E23",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E23"
+   },
+   "estatuto": "inferida",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F12",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F46",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F36",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "int",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E24",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E24"
+   },
+   "estatuto": "inferida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "digital",
+     "localizador": null
+    },
+    {
+     "fuente": "F02",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "int",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E37",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E37"
+   },
+   "estatuto": "documentada",
+   "precision": "desconocida",
+   "sostiene": [
+    {
+     "fuente": "F63",
+     "verificacion": "transcripcion",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "trans",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E25",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E25"
+   },
+   "estatuto": "inferida",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F16",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "int",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E38",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E38"
+   },
+   "estatuto": "pendiente",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F74",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E39",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E39"
+   },
+   "estatuto": "pendiente",
+   "precision": "no-aplica",
+   "sostiene": [
+    {
+     "fuente": "F75",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "ind",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-E26",
+   "sobre": {
+    "tipo": "acontecimiento",
+    "id": "E26"
+   },
+   "estatuto": "hipotetica",
+   "precision": "aproximada",
+   "sostiene": [],
+   "contradice": [],
+   "heredado": "hip",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L01-tren",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L01",
+    "capa": "tren"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F96",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L01-huelga",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L01",
+    "capa": "huelga"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L01-violencia",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L01",
+    "capa": "violencia"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "digital",
+     "localizador": null
+    },
+    {
+     "fuente": "F04",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L01-antillas",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L01",
+    "capa": "antillas"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L01-negras",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L01",
+    "capa": "negras"
+   },
+   "estatuto": "pendiente",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F12",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F11",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "pend",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L01-oficios",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L01",
+    "capa": "oficios"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F98",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L01-memoria",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L01",
+    "capa": "memoria"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F11",
+     "verificacion": "digital",
+     "localizador": null
+    },
+    {
+     "fuente": "F94",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L01-musica",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L01",
+    "capa": "musica"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F80",
+     "verificacion": "referencia",
+     "localizador": null
+    },
+    {
+     "fuente": "F98",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L02-tren",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L02",
+    "capa": "tren"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    },
+    {
+     "fuente": "F96",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L02-violencia",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L02",
+    "capa": "violencia"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F06",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L02-antillas",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L02",
+    "capa": "antillas"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    },
+    {
+     "fuente": "F34",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "aprox",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L03-violencia",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L03",
+    "capa": "violencia"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "digital",
+     "localizador": null
+    },
+    {
+     "fuente": "F03",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F04",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F05",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L03-musica",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L03",
+    "capa": "musica"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F80",
+     "verificacion": "referencia",
+     "localizador": null
+    },
+    {
+     "fuente": "F73",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L04-tierra",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L04",
+    "capa": "tierra"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L04-tren",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L04",
+    "capa": "tren"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F96",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L04-violencia",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L04",
+    "capa": "violencia"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F43",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L04-negras",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L04",
+    "capa": "negras"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F63",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L04-oficios",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L04",
+    "capa": "oficios"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F92",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L05-tierra",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L05",
+    "capa": "tierra"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F49",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L05-violencia",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L05",
+    "capa": "violencia"
+   },
+   "estatuto": "pendiente",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F09",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "pend",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L05-memoria",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L05",
+    "capa": "memoria"
+   },
+   "estatuto": "hipotetica",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F17",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F14",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "hip",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L06-tren",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L06",
+    "capa": "tren"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F96",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L07-tierra",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L07",
+    "capa": "tierra"
+   },
+   "estatuto": "pendiente",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F93",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "pend",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L08-violencia",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L08",
+    "capa": "violencia"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F07",
+     "verificacion": "digital",
+     "localizador": null
+    },
+    {
+     "fuente": "F08",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L09-tierra",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L09",
+    "capa": "tierra"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F49",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L09-tren",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L09",
+    "capa": "tren"
+   },
+   "estatuto": "pendiente",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F96",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "pend",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L10-negras",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L10",
+    "capa": "negras"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F63",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L10-tierra",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L10",
+    "capa": "tierra"
+   },
+   "estatuto": "pendiente",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F93",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "pend",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L11-negras",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L11",
+    "capa": "negras"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F63",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L11-tierra",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L11",
+    "capa": "tierra"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F49",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L11-agua",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L11",
+    "capa": "agua"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F97",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L11-antillas",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L11",
+    "capa": "antillas"
+   },
+   "estatuto": "hipotetica",
+   "precision": "aproximada",
+   "sostiene": [],
+   "contradice": [],
+   "heredado": "hip",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L12-tierra",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L12",
+    "capa": "tierra"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F96",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L12-tren",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L12",
+    "capa": "tren"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F96",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L12-agua",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L12",
+    "capa": "agua"
+   },
+   "estatuto": "pendiente",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F77",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "pend",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L13-negras",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L13",
+    "capa": "negras"
+   },
+   "estatuto": "pendiente",
+   "precision": "desconocida",
+   "sostiene": [
+    {
+     "fuente": "F63",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "sin",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L14-oficios",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L14",
+    "capa": "oficios"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F71",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L14-agua",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L14",
+    "capa": "agua"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F71",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L15-oficios",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L15",
+    "capa": "oficios"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F71",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L16-oficios",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L16",
+    "capa": "oficios"
+   },
+   "estatuto": "pendiente",
+   "precision": "desconocida",
+   "sostiene": [
+    {
+     "fuente": "F92",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "sin",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L17-negras",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L17",
+    "capa": "negras"
+   },
+   "estatuto": "pendiente",
+   "precision": "aproximada",
+   "sostiene": [],
+   "contradice": [],
+   "heredado": "pend",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L17-tierra",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L17",
+    "capa": "tierra"
+   },
+   "estatuto": "pendiente",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F93",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "pend",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L18-negras",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L18",
+    "capa": "negras"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F58",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L19-violencia",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L19",
+    "capa": "violencia"
+   },
+   "estatuto": "pendiente",
+   "precision": "desconocida",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "digital",
+     "localizador": null
+    },
+    {
+     "fuente": "F04",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "sin",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L19-huelga",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L19",
+    "capa": "huelga"
+   },
+   "estatuto": "pendiente",
+   "precision": "desconocida",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "sin",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L20-agua",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L20",
+    "capa": "agua"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F85",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "aprox",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L20-oficios",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L20",
+    "capa": "oficios"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F85",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "aprox",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L21-oficios",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L21",
+    "capa": "oficios"
+   },
+   "estatuto": "pendiente",
+   "precision": "desconocida",
+   "sostiene": [
+    {
+     "fuente": "F15",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "sin",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L22-violencia",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L22",
+    "capa": "violencia"
+   },
+   "estatuto": "pendiente",
+   "precision": "desconocida",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "sin",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L22-oficios",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L22",
+    "capa": "oficios"
+   },
+   "estatuto": "pendiente",
+   "precision": "desconocida",
+   "sostiene": [
+    {
+     "fuente": "F40",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "sin",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-L23-musica",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "L23",
+    "capa": "musica"
+   },
+   "estatuto": "documentada",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F78",
+     "verificacion": "referencia",
+     "localizador": null
+    },
+    {
+     "fuente": "F67",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "aprox",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C01-musica",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "C01",
+    "capa": "musica"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F80",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-C01-tren",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "C01",
+    "capa": "tren"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-K01-tren",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "K01",
+    "capa": "tren"
+   },
+   "estatuto": "documentada",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-K01-antillas",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "K01",
+    "capa": "antillas"
+   },
+   "estatuto": "pendiente",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F12",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F42",
+     "verificacion": "pendiente",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "pend",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-K02-antillas",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "K02",
+    "capa": "antillas"
+   },
+   "estatuto": "documentada",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-K03-antillas",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "K03",
+    "capa": "antillas"
+   },
+   "estatuto": "pendiente",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F12",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "pend",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-K04-antillas",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "K04",
+    "capa": "antillas"
+   },
+   "estatuto": "pendiente",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F12",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "pend",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-K05-antillas",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "K05",
+    "capa": "antillas"
+   },
+   "estatuto": "pendiente",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F12",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "pend",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-K06-tren",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "K06",
+    "capa": "tren"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-K06-antillas",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "K06",
+    "capa": "antillas"
+   },
+   "estatuto": "hipotetica",
+   "precision": "aproximada",
+   "sostiene": [],
+   "contradice": [],
+   "heredado": "hip",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-K07-antillas",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "K07",
+    "capa": "antillas"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F31",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F33",
+     "verificacion": "indirecta",
+     "localizador": null
+    },
+    {
+     "fuente": "F56",
+     "verificacion": "referencia",
+     "localizador": null
+    },
+    {
+     "fuente": "F57",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-K07-tren",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "K07",
+    "capa": "tren"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-K09-tren",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "K09",
+    "capa": "tren"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    },
+    {
+     "fuente": "F34",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-K08-tren",
+   "sobre": {
+    "tipo": "presencia",
+    "id": "K08",
+    "capa": "tren"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F90",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-R01",
+   "sobre": {
+    "tipo": "relacion",
+    "id": "R01"
+   },
+   "estatuto": "documentada",
+   "precision": "aproximada",
+   "sostiene": [
+    {
+     "fuente": "F96",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "aprox",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-R02",
+   "sobre": {
+    "tipo": "relacion",
+    "id": "R02"
+   },
+   "estatuto": "documentada",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-R03",
+   "sobre": {
+    "tipo": "relacion",
+    "id": "R03"
+   },
+   "estatuto": "documentada",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-R04",
+   "sobre": {
+    "tipo": "relacion",
+    "id": "R04"
+   },
+   "estatuto": "documentada",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-R05",
+   "sobre": {
+    "tipo": "relacion",
+    "id": "R05"
+   },
+   "estatuto": "documentada",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-R06",
+   "sobre": {
+    "tipo": "relacion",
+    "id": "R06"
+   },
+   "estatuto": "pendiente",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F34",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "pend",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-R07",
+   "sobre": {
+    "tipo": "relacion",
+    "id": "R07"
+   },
+   "estatuto": "hipotetica",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "hip",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-R08",
+   "sobre": {
+    "tipo": "relacion",
+    "id": "R08"
+   },
+   "estatuto": "hipotetica",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F89",
+     "verificacion": "digital",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X06"
+   ],
+   "heredado": "hip",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-R09",
+   "sobre": {
+    "tipo": "relacion",
+    "id": "R09"
+   },
+   "estatuto": "pendiente",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F42",
+     "verificacion": "pendiente",
+     "localizador": null
+    },
+    {
+     "fuente": "F12",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [
+    "X06"
+   ],
+   "heredado": "pend",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-R10",
+   "sobre": {
+    "tipo": "relacion",
+    "id": "R10"
+   },
+   "estatuto": "documentada",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F01",
+     "verificacion": "digital",
+     "localizador": null
+    },
+    {
+     "fuente": "F04",
+     "verificacion": "indirecta",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-R11",
+   "sobre": {
+    "tipo": "relacion",
+    "id": "R11"
+   },
+   "estatuto": "documentada",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F80",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-R12",
+   "sobre": {
+    "tipo": "relacion",
+    "id": "R12"
+   },
+   "estatuto": "documentada",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F80",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "doc",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  },
+  {
+   "id": "V-R13",
+   "sobre": {
+    "tipo": "relacion",
+    "id": "R13"
+   },
+   "estatuto": "hipotetica",
+   "precision": "inferida",
+   "sostiene": [
+    {
+     "fuente": "F78",
+     "verificacion": "referencia",
+     "localizador": null
+    },
+    {
+     "fuente": "F79",
+     "verificacion": "referencia",
+     "localizador": null
+    }
+   ],
+   "contradice": [],
+   "heredado": "hip",
+   "revision": {
+    "estado": "sin-revisar",
+    "por": null,
+    "fecha": null
+   },
+   "historial": []
+  }
+ ]
+}
