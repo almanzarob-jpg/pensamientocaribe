@@ -1,6 +1,6 @@
 # Registro de cambios
 
-## 4.0.0 en desarrollo, 1 de enero de 2027. Sin publicar
+## 4.0.0, 1 de enero de 2027
 
 **Nuevo**
 
@@ -10,7 +10,7 @@
 - Esquemas públicos, pruebas automáticas y comprobación en GitHub Actions.
 - Manuales de fuentes, docente y de contribución estudiantil.
 
-**Afinado antes de publicar**
+**Afinado**
 
 - La imagen sigue a la vista mientras se escribe la nota.
 - La propuesta de fuentes se reparte en cuatro partes y cuenta lo escrito.

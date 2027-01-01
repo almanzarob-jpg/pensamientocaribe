@@ -1,6 +1,6 @@
 # Informe de accesibilidad y rendimiento
 
-Medido el 1 de enero de 2027 en Chromium, con la versión 4.0.0 en desarrollo.
+Medido el 1 de enero de 2027 en Chromium, con la versión 4.0.0.
 
 ## Accesibilidad
 

@@ -1,6 +1,6 @@
 # Arquitectura del sitio
 
-Versión 4.0.0 en desarrollo. Las secciones y los datos de la 3.1 siguen igual. Lo nuevo se suma en módulos que se pueden apagar.
+Versión 4.0.0. Las secciones y los datos de la 3.1 siguen igual. Lo nuevo se suma en módulos que se pueden apagar.
 
 ## Secciones
 

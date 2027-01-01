@@ -12,7 +12,7 @@ Las claves son `evidencia`, `mirada`, `relaciones`, `tiempos`, `escucha`, `versi
 
 ## Volver a la 3.1.0
 
-- **Con Git.** El trabajo nuevo está en la rama `cienaga/aula-atlas-4`. La rama principal no cambió: basta con no unirlas. Si ya se hubieran unido, se revierte ese cambio con `git revert`, que no borra historia.
+- **Con Git.** La versión 4 entró a la rama principal en una sola unión. Para deshacerla se busca su número con `git log --merges --oneline -- cienaga-1928-2028` y se usa `git revert -m 1 NÚMERO`. Eso no borra historia.
 - **Con una copia.** `cienaga-aula-3.1.0.zip` contiene la carpeta completa de la versión publicada.
 
 ## Datos de las personas

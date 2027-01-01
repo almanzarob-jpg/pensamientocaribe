@@ -1,6 +1,6 @@
 # Ciénaga, 1928-2028. Archivo crítico y aula-atlas
 
-Versión 4.0.0 en desarrollo, 1 de enero de 2027. La publicada es la 3.1.0. Ninguna fuente primaria se ha cotejado aún en su original.
+Versión 4.0.0, 1 de enero de 2027. Ninguna fuente primaria se ha cotejado aún en su original.
 
 Sitio estático en HTML, CSS y JavaScript. Publicarlo no exige instalar ni compilar nada. Node solo hace falta para las pruebas. Funciona en GitHub Pages dentro de `pensamientocaribe.org/cienaga-1928-2028/`.
 

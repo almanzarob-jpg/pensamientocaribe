@@ -1,6 +1,6 @@
 {
  "name": "cienaga-1928-2028",
- "version": "4.0.0-desarrollo",
+ "version": "4.0.0",
  "private": true,
  "description": "Herramientas de validación y prueba. El sitio publicado no necesita Node ni instalación.",
  "type": "module",
