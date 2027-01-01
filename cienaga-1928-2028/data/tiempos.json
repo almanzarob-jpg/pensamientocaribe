@@ -1,0 +1,952 @@
+{
+ "version": "4.0.0",
+ "fecha": "2027-01-01",
+ "periodos": [
+  {
+   "k": "ferrocarril",
+   "desde": 1887,
+   "hasta": 1906,
+   "n": "Expansión ferroviaria",
+   "q": "¿Quién vivía donde pasó la vía?"
+  },
+  {
+   "k": "enclave",
+   "desde": 1900,
+   "hasta": 1928,
+   "n": "Consolidación del enclave bananero",
+   "q": "¿Qué se hacía en la zona además de banano?"
+  },
+  {
+   "k": "huelga",
+   "desde": 1928,
+   "hasta": 1929,
+   "n": "Huelga, masacre y represión",
+   "q": "¿Quién aparece con nombre y quién no?"
+  },
+  {
+   "k": "agrario",
+   "desde": 1930,
+   "hasta": 1960,
+   "n": "Transformaciones agrarias y laborales",
+   "q": "¿Qué pasó con la tierra cuando la compañía se fue retirando?"
+  },
+  {
+   "k": "cultura",
+   "desde": 1960,
+   "hasta": 1978,
+   "n": "Transformaciones sociales y culturales",
+   "q": "¿Cómo llegó la matanza a la novela y a la canción?"
+  },
+  {
+   "k": "memoria",
+   "desde": 1978,
+   "hasta": 2028,
+   "n": "Memoria, monumentalización y disputas territoriales",
+   "q": "¿Quién puede hablar por el pasado de la zona?"
+  }
+ ],
+ "carriles": [
+  {
+   "k": "plantacion",
+   "n": "Historia de la plantación",
+   "q": "Tierra, tren, compañía y retirada"
+  },
+  {
+   "k": "ambiente",
+   "n": "Transformaciones ambientales",
+   "q": "Ríos, canales y ciénagas"
+  },
+  {
+   "k": "movilidades",
+   "n": "Movilidades y migraciones",
+   "q": "Quién llegó, desde dónde y con qué prueba"
+  },
+  {
+   "k": "obrera",
+   "n": "Organización obrera",
+   "q": "Sindicatos, pliegos y delegados"
+  },
+  {
+   "k": "violencia",
+   "n": "Violencia y represión",
+   "q": "Disparos, decretos, cárcel y cifras"
+  },
+  {
+   "k": "cotidiana",
+   "n": "Vida cotidiana",
+   "q": "Comida, oficio, cuidado y casa"
+  },
+  {
+   "k": "negras",
+   "n": "Poblaciones negras",
+   "q": "Presencia, negación y territorio"
+  },
+  {
+   "k": "musica",
+   "n": "Producción musical y cultural",
+   "q": "Canciones, décimas y fiestas"
+  },
+  {
+   "k": "literatura",
+   "n": "Literatura y ficción",
+   "q": "Novela, radio y pantalla"
+  },
+  {
+   "k": "memoria",
+   "n": "Memoria pública y monumentalización",
+   "q": "Estatuas, conferencias y aniversarios"
+  },
+  {
+   "k": "historia",
+   "n": "Historia de la investigación",
+   "q": "Quién ha estudiado la masacre y cuándo"
+  }
+ ],
+ "marcas": [
+  {
+   "id": "E27",
+   "desde": "1887",
+   "hasta": "1887",
+   "prec": "anio",
+   "carriles": [
+    "plantacion"
+   ]
+  },
+  {
+   "id": "E01",
+   "desde": "1899",
+   "hasta": "1899",
+   "prec": "anio",
+   "carriles": [
+    "plantacion"
+   ]
+  },
+  {
+   "id": "E28",
+   "desde": "1906",
+   "hasta": "1906",
+   "prec": "anio",
+   "carriles": [
+    "plantacion"
+   ]
+  },
+  {
+   "id": "E02",
+   "desde": "1908",
+   "hasta": "1908",
+   "prec": "aprox",
+   "carriles": [
+    "movilidades"
+   ],
+   "nota": "LeGrand escribe «hacia 1908»."
+  },
+  {
+   "id": "E03",
+   "desde": "1910-10-06",
+   "hasta": "1910-10-06",
+   "prec": "dia",
+   "carriles": [
+    "movilidades"
+   ]
+  },
+  {
+   "id": "E29",
+   "desde": "1919",
+   "hasta": "1919",
+   "prec": "anio",
+   "carriles": [
+    "plantacion",
+    "violencia"
+   ]
+  },
+  {
+   "id": "E30",
+   "desde": "1924",
+   "hasta": "1924",
+   "prec": "anio",
+   "carriles": [
+    "plantacion",
+    "movilidades"
+   ],
+   "nota": "El mapa prueba rutas de barcos. No prueba viajes de personas."
+  },
+  {
+   "id": "E04",
+   "desde": "1928-10-05",
+   "hasta": "1928-10-06",
+   "prec": "intervalo",
+   "carriles": [
+    "obrera"
+   ]
+  },
+  {
+   "id": "E05",
+   "desde": "1928-11-12",
+   "hasta": "1928-11-12",
+   "prec": "dia",
+   "carriles": [
+    "obrera"
+   ]
+  },
+  {
+   "id": "E06",
+   "desde": "1928-12-01",
+   "hasta": "1928-12-02",
+   "prec": "intervalo",
+   "carriles": [
+    "violencia"
+   ]
+  },
+  {
+   "id": "E07",
+   "desde": "1928-12-05",
+   "hasta": "1928-12-06",
+   "prec": "intervalo",
+   "carriles": [
+    "violencia"
+   ],
+   "disputa": "X02",
+   "nota": "La hora del despliegue está en discusión."
+  },
+  {
+   "id": "E08",
+   "desde": "1928-12-06",
+   "hasta": "1928-12-06",
+   "prec": "dia",
+   "carriles": [
+    "violencia"
+   ]
+  },
+  {
+   "id": "E09",
+   "desde": "1928-12-07",
+   "hasta": "1928-12-07",
+   "prec": "dia",
+   "carriles": [
+    "violencia"
+   ]
+  },
+  {
+   "id": "E10",
+   "desde": "1928-12-08",
+   "hasta": "1928-12-08",
+   "prec": "dia",
+   "carriles": [
+    "violencia"
+   ]
+  },
+  {
+   "id": "E11",
+   "desde": "1928-12-14",
+   "hasta": "1928-12-14",
+   "prec": "dia",
+   "carriles": [
+    "violencia"
+   ]
+  },
+  {
+   "id": "E12",
+   "desde": "1928-12-29",
+   "hasta": "1928-12-29",
+   "prec": "dia",
+   "carriles": [
+    "violencia"
+   ]
+  },
+  {
+   "id": "E13",
+   "desde": "1929-01-16",
+   "hasta": "1929-01-16",
+   "prec": "dia",
+   "carriles": [
+    "violencia"
+   ]
+  },
+  {
+   "id": "E14",
+   "desde": "1929-03-15",
+   "hasta": "1929-03-15",
+   "prec": "dia",
+   "carriles": [
+    "violencia"
+   ]
+  },
+  {
+   "id": "E15",
+   "desde": "1929-07",
+   "hasta": "1929-07",
+   "prec": "mes",
+   "carriles": [
+    "obrera"
+   ]
+  },
+  {
+   "id": "E16",
+   "desde": "1929-09-04",
+   "hasta": "1929-09-04",
+   "prec": "dia",
+   "carriles": [
+    "violencia"
+   ]
+  },
+  {
+   "id": "E17",
+   "desde": "1929-11",
+   "hasta": "1929-11",
+   "prec": "mes",
+   "carriles": [
+    "obrera"
+   ]
+  },
+  {
+   "id": "E31",
+   "desde": "1930",
+   "hasta": "1935",
+   "prec": "intervalo",
+   "carriles": [
+    "plantacion"
+   ]
+  },
+  {
+   "id": "E32",
+   "desde": "1932",
+   "hasta": "1932",
+   "prec": "anio",
+   "carriles": [
+    "plantacion"
+   ]
+  },
+  {
+   "id": "E33",
+   "desde": "1947",
+   "hasta": "1947",
+   "prec": "anio",
+   "carriles": [
+    "musica"
+   ]
+  },
+  {
+   "id": "E34",
+   "desde": "1954",
+   "hasta": "1954",
+   "prec": "anio",
+   "carriles": [
+    "literatura"
+   ]
+  },
+  {
+   "id": "E18",
+   "desde": "1962",
+   "hasta": "1962",
+   "prec": "anio",
+   "carriles": [
+    "literatura"
+   ]
+  },
+  {
+   "id": "E19",
+   "desde": "1967",
+   "hasta": "1967",
+   "prec": "anio",
+   "carriles": [
+    "literatura"
+   ]
+  },
+  {
+   "id": "E35",
+   "desde": "1974",
+   "hasta": "1974",
+   "prec": "anio",
+   "carriles": [
+    "musica"
+   ]
+  },
+  {
+   "id": "E20",
+   "desde": "1978",
+   "hasta": "1978",
+   "prec": "anio",
+   "carriles": [
+    "memoria",
+    "negras"
+   ]
+  },
+  {
+   "id": "E36",
+   "desde": "1993",
+   "hasta": "1993",
+   "prec": "anio",
+   "carriles": [
+    "negras"
+   ]
+  },
+  {
+   "id": "E22",
+   "desde": "2005",
+   "hasta": "2005",
+   "prec": "anio",
+   "carriles": [
+    "memoria",
+    "negras"
+   ]
+  },
+  {
+   "id": "E23",
+   "desde": "2008",
+   "hasta": "2008",
+   "prec": "anio",
+   "carriles": [
+    "memoria"
+   ]
+  },
+  {
+   "id": "E37",
+   "desde": "2018",
+   "hasta": "2018",
+   "prec": "anio",
+   "carriles": [
+    "negras"
+   ]
+  },
+  {
+   "id": "E39",
+   "desde": "2026",
+   "hasta": "2026",
+   "prec": "anio",
+   "carriles": [
+    "literatura"
+   ]
+  },
+  {
+   "id": "E38",
+   "desde": "2024",
+   "hasta": "2024",
+   "prec": "anio",
+   "carriles": [
+    "memoria"
+   ]
+  },
+  {
+   "id": "E26",
+   "desde": "2028-12",
+   "hasta": "2028-12",
+   "prec": "mes",
+   "carriles": [
+    "memoria"
+   ],
+   "nota": "Es un horizonte de trabajo. Todavía no ha ocurrido."
+  },
+  {
+   "id": "F83",
+   "desde": "1962",
+   "hasta": "1979",
+   "prec": "disputada",
+   "carriles": [
+    "literatura"
+   ],
+   "disputa": "X08",
+   "nota": "Dos artículos de la misma institución dan fechas distintas: cerca de 1962, o los años setenta.",
+   "alternativas": [
+    [
+     "1962",
+     "1962"
+    ],
+    [
+     "1970",
+     "1979"
+    ]
+   ]
+  },
+  {
+   "id": "F82",
+   "desde": "1996",
+   "hasta": "1996",
+   "prec": "anio",
+   "carriles": [
+    "musica"
+   ]
+  },
+  {
+   "id": "F71",
+   "desde": "2022",
+   "hasta": "2022",
+   "prec": "anio",
+   "carriles": [
+    "cotidiana"
+   ]
+  },
+  {
+   "id": "F92",
+   "desde": "2019",
+   "hasta": "2019",
+   "prec": "anio",
+   "carriles": [
+    "cotidiana"
+   ]
+  },
+  {
+   "id": "F58",
+   "desde": "2004",
+   "hasta": "2012",
+   "prec": "intervalo",
+   "carriles": [
+    "negras"
+   ],
+   "nota": "Los consejos Kusuto Magende, de 2004, y Matamba, de 2012, en Luruaco. Entre una fecha y otra pasan ocho años."
+  },
+  {
+   "id": "F27",
+   "desde": "1977",
+   "hasta": "1977",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F26",
+   "desde": "1978",
+   "hasta": "1978",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F18",
+   "desde": "1979",
+   "hasta": "1979",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F21",
+   "desde": "1980",
+   "hasta": "1980",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F22",
+   "desde": "1981",
+   "hasta": "1981",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F15",
+   "desde": "1983",
+   "hasta": "1983",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F24",
+   "desde": "1986",
+   "hasta": "1986",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F23",
+   "desde": "1989",
+   "hasta": "1989",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F14",
+   "desde": "1998",
+   "hasta": "1998",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F60",
+   "desde": "2004",
+   "hasta": "2004",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F25",
+   "desde": "2005",
+   "hasta": "2005",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F12",
+   "desde": "2008",
+   "hasta": "2008",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F28",
+   "desde": "2009",
+   "hasta": "2009",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F01",
+   "desde": "2011",
+   "hasta": "2011",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F02",
+   "desde": "2012",
+   "hasta": "2012",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F53",
+   "desde": "2015",
+   "hasta": "2015",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F97",
+   "desde": "2018",
+   "hasta": "2018",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F36",
+   "desde": "2019",
+   "hasta": "2019",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F16",
+   "desde": "2021",
+   "hasta": "2021",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F30",
+   "desde": "2023",
+   "hasta": "2023",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  },
+  {
+   "id": "F54",
+   "desde": "2025",
+   "hasta": "2025",
+   "prec": "anio",
+   "carriles": [
+    "historia"
+   ]
+  }
+ ],
+ "sin_fecha": [
+  {
+   "ref": "A25",
+   "carril": "ambiente",
+   "por": "LeGrand describe canales y cambios en los ríos sin fijar un año en el pasaje anotado."
+  },
+  {
+   "ref": "F77",
+   "carril": "ambiente",
+   "por": "La película sitúa una disputa reciente por el agua en Río Frío. Falta su fecha."
+  },
+  {
+   "ref": "F81",
+   "carril": "musica",
+   "por": "Las décimas de Endaldo Cantillo no tienen fecha de composición en lo consultado."
+  },
+  {
+   "ref": "F78",
+   "carril": "musica",
+   "por": "Se conoce la grabación de 1974. La fecha de composición de «Las bananeras» falta."
+  },
+  {
+   "ref": "F98",
+   "carril": "cotidiana",
+   "por": "Cantillo fue pescador unos treinta años. El artículo no dice cuáles."
+  },
+  {
+   "ref": "A11",
+   "carril": "violencia",
+   "por": "Los relatos sobre cuerpos llevados en tren no precisan la hora ni el recorrido."
+  }
+ ],
+ "presencias": {
+  "L01-tren": [
+   1887,
+   1887
+  ],
+  "L01-huelga": [
+   1928,
+   1928
+  ],
+  "L01-violencia": [
+   1928,
+   1928
+  ],
+  "L01-antillas": [
+   1928,
+   1928
+  ],
+  "L01-memoria": [
+   1978,
+   2008
+  ],
+  "L02-tren": [
+   1924,
+   1924
+  ],
+  "L02-violencia": [
+   1928,
+   1928
+  ],
+  "L02-antillas": [
+   1910,
+   1924
+  ],
+  "L03-violencia": [
+   1928,
+   1928
+  ],
+  "L03-musica": [
+   1947,
+   1954
+  ],
+  "L04-tierra": [
+   1928,
+   1929
+  ],
+  "L04-tren": [
+   1894,
+   1894
+  ],
+  "L04-violencia": [
+   1928,
+   1928
+  ],
+  "L04-negras": [
+   2018,
+   2018
+  ],
+  "L04-oficios": [
+   2019,
+   2019
+  ],
+  "L06-tren": [
+   1906,
+   1906
+  ],
+  "L08-violencia": [
+   1928,
+   1929
+  ],
+  "L10-negras": [
+   2018,
+   2018
+  ],
+  "L11-negras": [
+   2018,
+   2018
+  ],
+  "L12-tierra": [
+   1887,
+   1887
+  ],
+  "L12-tren": [
+   1892,
+   1892
+  ],
+  "L13-negras": [
+   2018,
+   2018
+  ],
+  "L14-oficios": [
+   2022,
+   2022
+  ],
+  "L14-agua": [
+   2022,
+   2022
+  ],
+  "L15-oficios": [
+   2022,
+   2022
+  ],
+  "L16-oficios": [
+   2019,
+   2019
+  ],
+  "L18-negras": [
+   2004,
+   2012
+  ],
+  "L19-violencia": [
+   1928,
+   1928
+  ],
+  "L19-huelga": [
+   1928,
+   1928
+  ],
+  "L22-violencia": [
+   1928,
+   1928
+  ],
+  "C01-musica": [
+   1947,
+   1947
+  ],
+  "C01-tren": [
+   1924,
+   1924
+  ],
+  "K01-tren": [
+   1924,
+   1924
+  ],
+  "K01-antillas": [
+   1910,
+   1910
+  ],
+  "K06-tren": [
+   1924,
+   1924
+  ],
+  "K07-tren": [
+   1924,
+   1924
+  ],
+  "K09-tren": [
+   1924,
+   1924
+  ],
+  "K08-tren": [
+   1910,
+   1915
+  ]
+ },
+ "relaciones": {
+  "R01": [
+   1887,
+   1906
+  ],
+  "R02": [
+   1924,
+   1924
+  ],
+  "R03": [
+   1924,
+   1924
+  ],
+  "R04": [
+   1924,
+   1924
+  ],
+  "R05": [
+   1924,
+   1924
+  ],
+  "R09": [
+   1910,
+   1910
+  ],
+  "R10": [
+   1928,
+   1928
+  ],
+  "R12": [
+   1947,
+   1947
+  ]
+ },
+ "mapas": [
+  {
+   "id": "vapores-1924",
+   "t": "Líneas de vapores de la United Fruit, 1924",
+   "f": "F89",
+   "img": "g-vapores-1924",
+   "anio": 1924,
+   "caja": [
+    -87.5,
+    -58.5,
+    7.2,
+    24.2
+   ],
+   "escalas": [
+    "caribe"
+   ],
+   "georef": "data/mapas/vapores-1924.georef.json",
+   "metodo": "Polinomio de segundo orden con diez puntos de control, tomados de los cruces de la retícula impresa. Se comprobó con diez cabos y puertos que no entraron en el cálculo.",
+   "error_control_km": 8.6,
+   "error_prueba_km": 35.5,
+   "advertencia": "Un punto del mapa puede caer a unos 35 kilómetros del lugar actual, y en Colón a más de 60. Las líneas rojas son rutas anunciadas por la empresa. No son viajes de personas."
+  }
+ ],
+ "faltan": [
+  {
+   "escala": "zona",
+   "que": "Un plano del ferrocarril de Santa Marta fechado entre 1887 y 1928",
+   "para": "Corregir la vía, que hoy usa el trazado actual."
+  },
+  {
+   "escala": "zona",
+   "que": "Planos de fincas, canales y distritos de riego de la compañía",
+   "para": "Ver qué tierra ocupó y qué agua movió."
+  },
+  {
+   "escala": "cienaga",
+   "que": "Un plano urbano de Ciénaga de la década de 1920",
+   "para": "Ubicar la estación, la plaza y el sindicato."
+  },
+  {
+   "escala": "zona",
+   "que": "Expedientes de baldíos con croquis, en el Archivo General de la Nación",
+   "para": "Ubicar colonos, linderos y desalojos."
+  }
+ ]
+}

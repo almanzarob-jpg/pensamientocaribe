@@ -1,0 +1,146 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://pensamientocaribe.org/cienaga-1928-2028/esquemas/versiones.schema.json",
+ "title": "Asuntos en disputa y momentos del silencio",
+ "type": "object",
+ "required": [
+  "version",
+  "fecha",
+  "temas",
+  "trouillot",
+  "registro"
+ ],
+ "properties": {
+  "version": {
+   "description": "Versión del conjunto de datos",
+   "type": "string",
+   "pattern": "^\\d+\\.\\d+\\.\\d+"
+  },
+  "fecha": {
+   "description": "Fecha, en formato AAAA-MM-DD cuando es completa",
+   "type": "string"
+  },
+  "temas": {
+   "description": "Temas asignados",
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "k",
+     "t",
+     "q",
+     "contra",
+     "afirm",
+     "vacio"
+    ],
+    "properties": {
+     "k": {
+      "description": "Clave corta",
+      "type": "string"
+     },
+     "t": {
+      "description": "Título o texto visible",
+      "type": "string"
+     },
+     "q": {
+      "description": "Pregunta",
+      "type": "string"
+     },
+     "contra": {
+      "description": "Contradicciones o controversias relacionadas",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "afirm": {
+      "description": "Afirmaciones relacionadas",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "vacio": {
+      "description": "Qué falta en el archivo sobre este asunto",
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "trouillot": {
+   "type": "object",
+   "required": [
+    "fuente",
+    "cita",
+    "verificada",
+    "url",
+    "momentos"
+   ],
+   "properties": {
+    "fuente": {
+     "description": "Identificador de la fuente",
+     "type": "string"
+    },
+    "cita": {
+     "type": "string"
+    },
+    "verificada": {
+     "type": "string"
+    },
+    "url": {
+     "description": "Dirección web, siempre https",
+     "type": "string",
+     "pattern": "^https://"
+    },
+    "momentos": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "k",
+       "n",
+       "d",
+       "ej",
+       "ref"
+      ],
+      "properties": {
+       "k": {
+        "description": "Clave corta",
+        "type": "string"
+       },
+       "n": {
+        "description": "Nombre visible",
+        "type": "string"
+       },
+       "d": {
+        "description": "Definición",
+        "type": "string"
+       },
+       "ej": {
+        "type": "string"
+       },
+       "ref": {
+        "description": "Registro al que remite",
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     }
+    }
+   },
+   "additionalProperties": false
+  },
+  "registro": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "string"
+   }
+  }
+ },
+ "additionalProperties": false
+}

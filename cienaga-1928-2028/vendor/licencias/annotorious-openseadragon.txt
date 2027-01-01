@@ -1,0 +1,4 @@
+@annotorious/openseadragon 3.10.1. BSD 3-Clause.
+El paquete declara la licencia en su package.json y en su README, pero no incluye el archivo LICENSE.
+Texto completo en https://github.com/annotorious/annotorious/blob/main/LICENSE
+Incluye pixi.js 7.4.3 (MIT), rbush y otras dependencias menores.

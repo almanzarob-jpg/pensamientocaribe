@@ -1,0 +1,307 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://pensamientocaribe.org/cienaga-1928-2028/esquemas/propuesta-borrador.schema.json",
+ "title": "Propuesta en borrador",
+ "description": "La misma estructura, con campos que pueden estar vacíos. Sirve para leer un archivo importado sin aceptar datos extraños.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "tipo",
+  "version",
+  "id",
+  "curso",
+  "estado",
+  "datos",
+  "sustentacion",
+  "revisiones",
+  "historial",
+  "versiones"
+ ],
+ "properties": {
+  "tipo": {
+   "const": "cienaga-propuesta"
+  },
+  "version": {
+   "const": 1
+  },
+  "id": {
+   "type": "string",
+   "pattern": "^PR-[a-z0-9]{6,24}$"
+  },
+  "curso": {
+   "enum": [
+    "identidad-regional",
+    "epistemologias",
+    "estudios-afrocolombianos"
+   ]
+  },
+  "estado": {
+   "enum": [
+    "borrador",
+    "validada",
+    "sustentada",
+    "en-revision",
+    "con-ajustes",
+    "aprobada",
+    "incorporada"
+   ]
+  },
+  "datos": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "identificacion",
+    "procedencia",
+    "descripcion",
+    "fragmento",
+    "localizador",
+    "contexto",
+    "pregunta",
+    "argumento",
+    "relaciones",
+    "ubicacion",
+    "contradicciones",
+    "silencios",
+    "limitaciones",
+    "derechos",
+    "autoria"
+   ],
+   "properties": {
+    "identificacion": {
+     "description": "Identificación bibliográfica",
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "titulo",
+      "autor",
+      "anio",
+      "tipo",
+      "enlace"
+     ],
+     "properties": {
+      "titulo": {
+       "description": "Título",
+       "type": "string",
+       "maxLength": 400
+      },
+      "autor": {
+       "description": "Autoría, o «desconocida»",
+       "type": "string",
+       "maxLength": 300
+      },
+      "anio": {
+       "description": "Año o «sin fecha»",
+       "type": "string",
+       "maxLength": 60
+      },
+      "tipo": {
+       "description": "Tipo de documento",
+       "type": "string",
+       "maxLength": 80
+      },
+      "enlace": {
+       "description": "Enlace permanente, si existe",
+       "type": "string",
+       "pattern": "^$|^https://\\S+$",
+       "maxLength": 600
+      }
+     }
+    },
+    "procedencia": {
+     "description": "Archivo, fondo, colección o persona que lo conserva",
+     "type": "string",
+     "maxLength": 6000
+    },
+    "descripcion": {
+     "description": "Qué es y qué se ve, se lee o se oye",
+     "type": "string",
+     "maxLength": 6000
+    },
+    "fragmento": {
+     "description": "Fragmento relevante, copiado como está",
+     "type": "string",
+     "maxLength": 3000
+    },
+    "localizador": {
+     "description": "Página, folio o minuto",
+     "type": "string",
+     "maxLength": 120
+    },
+    "contexto": {
+     "description": "Quién lo hizo, cuándo, para qué y con qué medios",
+     "type": "string",
+     "maxLength": 6000
+    },
+    "pregunta": {
+     "description": "Pregunta de investigación",
+     "type": "string",
+     "maxLength": 600
+    },
+    "argumento": {
+     "description": "Por qué debería entrar al archivo",
+     "type": "string",
+     "maxLength": 6000
+    },
+    "relaciones": {
+     "description": "Relaciones con otras fuentes del archivo",
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "ids",
+      "texto"
+     ],
+     "properties": {
+      "ids": {
+       "type": "array",
+       "uniqueItems": true,
+       "items": {
+        "type": "string",
+        "pattern": "^[A-Z]\\d{2,3}$"
+       }
+      },
+      "texto": {
+       "description": "Qué confirma, discute o cambia",
+       "type": "string",
+       "maxLength": 6000
+      }
+     }
+    },
+    "ubicacion": {
+     "description": "Dónde ocurre, con la precisión que dé la fuente",
+     "type": "string",
+     "maxLength": 600
+    },
+    "contradicciones": {
+     "description": "Con qué choca, dentro o fuera del archivo",
+     "type": "string",
+     "maxLength": 6000
+    },
+    "silencios": {
+     "description": "Quién o qué no aparece",
+     "type": "string",
+     "maxLength": 6000
+    },
+    "limitaciones": {
+     "description": "Qué no permite sostener",
+     "type": "string",
+     "maxLength": 6000
+    },
+    "derechos": {
+     "description": "De quién son los derechos y qué condiciones éticas tiene",
+     "type": "string",
+     "maxLength": 6000
+    },
+    "autoria": {
+     "description": "Nombre, iniciales o grupo, como quieran figurar",
+     "type": "string",
+     "maxLength": 200
+    }
+   }
+  },
+  "sustentacion": {
+   "description": "Defensa de la propuesta ante el grupo",
+   "type": "string",
+   "maxLength": 8000
+  },
+  "revisiones": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "fecha",
+     "quien",
+     "decision",
+     "comentario"
+    ],
+    "properties": {
+     "fecha": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+     },
+     "quien": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 200
+     },
+     "decision": {
+      "enum": [
+       "ajustes",
+       "aprobada",
+       "incorporada"
+      ]
+     },
+     "comentario": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 6000
+     },
+     "registro": {
+      "description": "Identificador que recibió al incorporarse",
+      "type": "string",
+      "pattern": "^$|^F\\d{2,3}$"
+     }
+    }
+   }
+  },
+  "historial": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "estado",
+     "fecha",
+     "nota"
+    ],
+    "properties": {
+     "estado": {
+      "enum": [
+       "borrador",
+       "validada",
+       "sustentada",
+       "en-revision",
+       "con-ajustes",
+       "aprobada",
+       "incorporada"
+      ]
+     },
+     "fecha": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+     },
+     "nota": {
+      "type": "string",
+      "maxLength": 1000
+     }
+    }
+   }
+  },
+  "versiones": {
+   "description": "Copia de la propuesta cada vez que se envió",
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "n",
+     "fecha",
+     "datos"
+    ],
+    "properties": {
+     "n": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "fecha": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+     },
+     "datos": {
+      "type": "object"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://pensamientocaribe.org/cienaga-1928-2028/esquemas/imagenes.schema.json",
+ "title": "Imágenes históricas",
+ "type": "object",
+ "additionalProperties": {
+  "type": "object",
+  "required": [
+   "w",
+   "h",
+   "t",
+   "alt",
+   "pie",
+   "der",
+   "f"
+  ],
+  "properties": {
+   "w": {
+    "description": "Ancho en píxeles",
+    "type": "integer"
+   },
+   "h": {
+    "description": "Alto en píxeles, u horas de la semana en el aula",
+    "type": "integer"
+   },
+   "t": {
+    "description": "Título o texto visible",
+    "type": "string"
+   },
+   "alt": {
+    "description": "Descripción de la imagen",
+    "type": "string"
+   },
+   "pie": {
+    "description": "Pie de la imagen",
+    "type": "string"
+   },
+   "der": {
+    "description": "Derechos y reproducción",
+    "type": "string"
+   },
+   "f": {
+    "description": "Fuentes que lo sostienen, por identificador",
+    "type": "string"
+   }
+  },
+  "additionalProperties": false
+ }
+}

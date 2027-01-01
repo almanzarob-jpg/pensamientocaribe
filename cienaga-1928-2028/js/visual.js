@@ -40,7 +40,7 @@ function grafCifras(el,L,lin){
  let y=34,h='';const gr=Object.keys(D.alcances).filter(k=>k!=='literaria');
  for(const g of gr){const f=L.filter(c=>c.al===g);if(!f.length)continue;h+=`<text x="0" y="${y+22}" style="font:400 24px var(--tit)">${esc(D.alcances[g])}</text>`;y+=38;
   for(const c of f){const H=ch?66:50,cy=y+(ch?46:25),a=X(c.v),b=X(c.w||c.v),der=b<x1-(ch?95:150);
-   h+=`<g role="button" tabindex="0" data-cifra="${c.id}" aria-label="${esc(`${c.t}. ${c.quien}. ${c.cuando}. ${c.ok?'Fuente trazada':'Por cotejar'}. Abrir ficha`)}"><rect class="fd" x="-6" y="${y}" width="${W+12}" height="${H}" fill="transparent"/>
+   h+=`<g role="button" tabindex="0" data-cifra="${c.id}"><rect class="fd" x="-6" y="${y}" width="${W+12}" height="${H}" fill="transparent"/>
    <text x="0" y="${y+(ch?16:20)}" style="font-weight:600">${esc(c.quien.length>43&&ch?c.quien.slice(0,41)+'…':c.quien)}</text>${ch?'':`<text x="0" y="${y+39}" class="me">${esc(c.cuando.length>38?c.cuando.slice(0,36)+'…':c.cuando)}</text>`}
    <line x1="${x0}" x2="${x1}" y1="${cy}" y2="${cy}" stroke="var(--linea)"/>`;
    if(c.mas)h+=`<path d="M${a+8} ${cy}H${Math.min(a+56,x1)}m-9 -6l9 6l-9 6" fill="none" stroke="var(--acento)" stroke-width="2.5"/>`;

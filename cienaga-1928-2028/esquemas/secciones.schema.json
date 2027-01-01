@@ -1,0 +1,122 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://pensamientocaribe.org/cienaga-1928-2028/esquemas/secciones.schema.json",
+ "title": "Textos de las secciones temáticas",
+ "type": "object",
+ "additionalProperties": {
+  "type": "object",
+  "required": [
+   "t",
+   "i",
+   "intro",
+   "b"
+  ],
+  "properties": {
+   "t": {
+    "description": "Título o texto visible",
+    "type": "string"
+   },
+   "i": {
+    "type": "string"
+   },
+   "intro": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "b": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "t",
+      "p",
+      "f",
+      "l",
+      "x"
+     ],
+     "properties": {
+      "t": {
+       "description": "Título o texto visible",
+       "type": "string"
+      },
+      "p": {
+       "description": "Personas o párrafos, según el archivo",
+       "type": "string"
+      },
+      "f": {
+       "description": "Fuentes que lo sostienen, por identificador",
+       "type": "array",
+       "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+       },
+       "uniqueItems": true
+      },
+      "l": {
+       "description": "Lugares",
+       "type": "array",
+       "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+       },
+       "uniqueItems": true
+      },
+      "x": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "tabla": {
+    "type": "object",
+    "required": [
+     "t",
+     "p",
+     "f"
+    ],
+    "properties": {
+     "t": {
+      "description": "Título o texto visible",
+      "type": "string"
+     },
+     "p": {
+      "description": "Personas o párrafos, según el archivo",
+      "type": "string"
+     },
+     "f": {
+      "description": "Fuentes que lo sostienen, por identificador",
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "additionalProperties": false
+   },
+   "piezas": {
+    "type": "array",
+    "items": {
+     "type": "string",
+     "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+    },
+    "uniqueItems": true
+   },
+   "guia": {
+    "type": "array",
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "additionalProperties": false
+ }
+}

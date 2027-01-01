@@ -1,0 +1,109 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://pensamientocaribe.org/cienaga-1928-2028/esquemas/travesia.schema.json",
+ "title": "Escenas de la travesía",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "required": [
+   "k",
+   "a",
+   "t",
+   "cam",
+   "p",
+   "n",
+   "r",
+   "l",
+   "f",
+   "ir"
+  ],
+  "properties": {
+   "k": {
+    "description": "Clave corta",
+    "type": "string"
+   },
+   "a": {
+    "description": "Extremo final",
+    "type": "string"
+   },
+   "t": {
+    "description": "Título o texto visible",
+    "type": "string"
+   },
+   "cam": {
+    "type": "array",
+    "items": {}
+   },
+   "p": {
+    "description": "Personas o párrafos, según el archivo",
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "n": {
+    "description": "Nombre visible",
+    "type": "string"
+   },
+   "r": {
+    "type": "array",
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "l": {
+    "description": "Lugares",
+    "type": "array",
+    "items": {
+     "type": "array",
+     "items": {
+      "type": [
+       "string",
+       "integer"
+      ]
+     }
+    }
+   },
+   "f": {
+    "description": "Fuentes que lo sostienen, por identificador",
+    "type": "array",
+    "items": {
+     "type": "string",
+     "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+    },
+    "uniqueItems": true
+   },
+   "ir": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "via": {
+    "type": "integer"
+   },
+   "noche": {
+    "type": "integer"
+   },
+   "nums": {
+    "type": "array",
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "img": {
+    "type": "string"
+   },
+   "fin": {
+    "type": "integer"
+   }
+  },
+  "additionalProperties": false
+ }
+}

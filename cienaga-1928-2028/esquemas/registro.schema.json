@@ -1,0 +1,564 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://pensamientocaribe.org/cienaga-1928-2028/esquemas/registro.schema.json",
+ "title": "Personas, organizaciones, cifras, afirmaciones, acontecimientos, controversias y misiones",
+ "type": "object",
+ "required": [
+  "version",
+  "fechaVersion",
+  "fecha",
+  "alcances",
+  "cifras",
+  "tipos",
+  "periodos",
+  "noche",
+  "orgs",
+  "misiones",
+  "afirm",
+  "eventos",
+  "personas",
+  "contra"
+ ],
+ "properties": {
+  "version": {
+   "description": "Versión del conjunto de datos",
+   "type": "string",
+   "pattern": "^\\d+\\.\\d+\\.\\d+"
+  },
+  "fechaVersion": {
+   "description": "Fecha de la versión, para mostrarla",
+   "type": "string"
+  },
+  "fecha": {
+   "description": "Fecha, en formato AAAA-MM-DD cuando es completa",
+   "type": "string"
+  },
+  "alcances": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "string"
+   }
+  },
+  "cifras": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "v",
+     "w",
+     "t",
+     "quien",
+     "cuando",
+     "fecha",
+     "inst",
+     "al",
+     "ok",
+     "f",
+     "nota",
+     "cad",
+     "inv",
+     "her",
+     "mas",
+     "pos"
+    ],
+    "properties": {
+     "id": {
+      "description": "Identificador permanente. No se reutiliza.",
+      "type": "string",
+      "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+     },
+     "v": {
+      "description": "Valor o versiones, según el archivo",
+      "type": "integer"
+     },
+     "w": {
+      "description": "Ancho en píxeles",
+      "type": [
+       "null",
+       "integer"
+      ]
+     },
+     "t": {
+      "description": "Título o texto visible",
+      "type": "string"
+     },
+     "quien": {
+      "description": "Quién lo afirma",
+      "type": "string",
+      "minLength": 1
+     },
+     "cuando": {
+      "type": "string"
+     },
+     "fecha": {
+      "description": "Fecha, en formato AAAA-MM-DD cuando es completa",
+      "type": "string"
+     },
+     "inst": {
+      "type": "string"
+     },
+     "al": {
+      "type": "string"
+     },
+     "ok": {
+      "type": "boolean"
+     },
+     "f": {
+      "description": "Fuentes que lo sostienen, por identificador",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "nota": {
+      "description": "Nota del equipo",
+      "type": "string"
+     },
+     "cad": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "inv": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "her": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "mas": {
+      "type": "boolean"
+     },
+     "pos": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "tipos": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "string"
+   }
+  },
+  "periodos": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "noche": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "h",
+     "m",
+     "d",
+     "txt",
+     "con",
+     "f"
+    ],
+    "properties": {
+     "h": {
+      "description": "Alto en píxeles, u horas de la semana en el aula",
+      "type": "string"
+     },
+     "m": {
+      "type": "integer"
+     },
+     "d": {
+      "description": "Definición",
+      "type": "integer"
+     },
+     "txt": {
+      "description": "Texto",
+      "type": "string",
+      "minLength": 1
+     },
+     "con": {
+      "type": "string"
+     },
+     "f": {
+      "description": "Fuentes que lo sostienen, por identificador",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "orgs": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "n",
+     "t"
+    ],
+    "properties": {
+     "id": {
+      "description": "Identificador permanente. No se reutiliza.",
+      "type": "string",
+      "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+     },
+     "n": {
+      "description": "Nombre visible",
+      "type": "string"
+     },
+     "t": {
+      "description": "Título o texto visible",
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "misiones": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "t",
+     "obra",
+     "pri",
+     "por",
+     "obj",
+     "pista",
+     "tema",
+     "estado"
+    ],
+    "properties": {
+     "id": {
+      "description": "Identificador permanente. No se reutiliza.",
+      "type": "string",
+      "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+     },
+     "t": {
+      "description": "Título o texto visible",
+      "type": "string"
+     },
+     "obra": {
+      "type": "string"
+     },
+     "pri": {
+      "type": "integer"
+     },
+     "por": {
+      "description": "Razón o responsable",
+      "type": "string"
+     },
+     "obj": {
+      "description": "Objetivos",
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "pista": {
+      "description": "Dónde empezar a buscar",
+      "type": "string"
+     },
+     "tema": {
+      "type": "string"
+     },
+     "estado": {
+      "description": "Estado",
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "afirm": {
+   "description": "Afirmaciones relacionadas",
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "tipo",
+     "txt",
+     "f"
+    ],
+    "properties": {
+     "id": {
+      "description": "Identificador permanente. No se reutiliza.",
+      "type": "string",
+      "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+     },
+     "tipo": {
+      "description": "Tipo, según el vocabulario del archivo",
+      "type": "string"
+     },
+     "txt": {
+      "description": "Texto",
+      "type": "string",
+      "minLength": 1
+     },
+     "f": {
+      "description": "Fuentes que lo sostienen, por identificador",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "eventos": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "f",
+     "per",
+     "txt",
+     "src",
+     "tipo",
+     "p",
+     "l"
+    ],
+    "properties": {
+     "id": {
+      "description": "Identificador permanente. No se reutiliza.",
+      "type": "string",
+      "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+     },
+     "f": {
+      "description": "Fuentes que lo sostienen, por identificador",
+      "type": "string"
+     },
+     "per": {
+      "description": "Periodo",
+      "type": "string"
+     },
+     "txt": {
+      "description": "Texto",
+      "type": "string",
+      "minLength": 1
+     },
+     "src": {
+      "description": "Fuentes",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "tipo": {
+      "description": "Tipo, según el vocabulario del archivo",
+      "type": "string"
+     },
+     "p": {
+      "description": "Personas o párrafos, según el archivo",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "l": {
+      "description": "Lugares",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "personas": {
+   "description": "Personas relacionadas",
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "n",
+     "rol",
+     "oc",
+     "part",
+     "f",
+     "cert",
+     "var",
+     "org",
+     "proc"
+    ],
+    "properties": {
+     "id": {
+      "description": "Identificador permanente. No se reutiliza.",
+      "type": "string",
+      "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+     },
+     "n": {
+      "description": "Nombre visible",
+      "type": "string"
+     },
+     "rol": {
+      "description": "Papel en el archivo",
+      "type": "string"
+     },
+     "oc": {
+      "description": "Ocupación o cargo",
+      "type": "string"
+     },
+     "part": {
+      "description": "Participación",
+      "type": "string"
+     },
+     "f": {
+      "description": "Fuentes que lo sostienen, por identificador",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "cert": {
+      "description": "Certeza de la identificación",
+      "type": "string"
+     },
+     "var": {
+      "description": "Variantes y contradicciones",
+      "type": "string"
+     },
+     "org": {
+      "description": "Organizaciones",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "proc": {
+      "description": "Procedencia documentada",
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "contra": {
+   "description": "Contradicciones o controversias relacionadas",
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "t",
+     "q",
+     "v",
+     "f",
+     "l",
+     "p",
+     "c",
+     "m"
+    ],
+    "properties": {
+     "id": {
+      "description": "Identificador permanente. No se reutiliza.",
+      "type": "string",
+      "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+     },
+     "t": {
+      "description": "Título o texto visible",
+      "type": "string"
+     },
+     "q": {
+      "description": "Pregunta",
+      "type": "string"
+     },
+     "v": {
+      "description": "Valor o versiones, según el archivo",
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "f": {
+      "description": "Fuentes que lo sostienen, por identificador",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "l": {
+      "description": "Lugares",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "p": {
+      "description": "Personas o párrafos, según el archivo",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "c": {
+      "description": "Clave de la capa",
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z]{1,2}\\d{2,3}$"
+      },
+      "uniqueItems": true
+     },
+     "m": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ },
+ "additionalProperties": false
+}

@@ -1,0 +1,192 @@
+{
+ "@context": [
+  "http://iiif.io/api/extension/georef/1/context.json",
+  "http://iiif.io/api/presentation/3/context.json"
+ ],
+ "type": "Annotation",
+ "motivation": "georeferencing",
+ "target": {
+  "type": "SpecificResource",
+  "source": {
+   "id": "https://upload.wikimedia.org/wikipedia/commons/0/01/Map_of_United_Fruit_Company_Steam_Ship_Routes.png",
+   "type": "Image",
+   "width": 1376,
+   "height": 1900
+  },
+  "selector": {
+   "type": "SvgSelector",
+   "value": "<svg width=\"1376\" height=\"1900\"><polygon points=\"490,640 895,640 895,880 490,880\" /></svg>"
+  }
+ },
+ "body": {
+  "type": "FeatureCollection",
+  "transformation": {
+   "type": "polynomial",
+   "options": {
+    "order": 2
+   }
+  },
+  "features": [
+   {
+    "type": "Feature",
+    "properties": {
+     "resourceCoords": [
+      491.5,
+      703
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -90,
+      20
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "resourceCoords": [
+      619.5,
+      703
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -80,
+      20
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "resourceCoords": [
+      744,
+      700.5
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -70,
+      20
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "resourceCoords": [
+      873,
+      693.5
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -60,
+      20
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "resourceCoords": [
+      487,
+      840.5
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -90,
+      10
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "resourceCoords": [
+      620.5,
+      840
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -80,
+      10
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "resourceCoords": [
+      750.5,
+      837
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -70,
+      10
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "resourceCoords": [
+      883,
+      834.5
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -60,
+      10
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "resourceCoords": [
+      619.3,
+      656.3
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -80,
+      23.44
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "resourceCoords": [
+      494.5,
+      655
+     ]
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -90,
+      23.44
+     ]
+    }
+   }
+  ]
+ }
+}
