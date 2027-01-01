@@ -26,7 +26,8 @@ Cinco categorías. «Probada» quiere decir que una prueba automática la recorr
 
 - La comprobación automática en GitHub Actions. Está escrita. Solo corre cuando la rama llegue a GitHub.
 - IIIF con repositorios reales. Algunos no permiten abrir sus imágenes desde otro sitio.
-- Safari, Firefox, teléfonos físicos y lector de pantalla.
+- Safari en un equipo de Apple. Su motor, WebKit, sí se recorrió sin errores.
+- Firefox, teléfonos físicos y lector de pantalla.
 
 ## Prototipo
 

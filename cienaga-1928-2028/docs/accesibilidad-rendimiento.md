@@ -46,6 +46,10 @@ Arqueología de la mirada es el espacio pesado. Annotorious dibuja con aceleraci
 
 Para repetir la medición: `npm run servidor` y, en otra ventana, `node herramientas/peso.mjs`.
 
+## Motor de Safari
+
+Se recorrieron 21 pantallas en WebKitGTK 2.52, el motor que usa Safari, sin errores ni desbordes. También se marcó y se recuperó una nota sobre una imagen, se abrió un audio y se superpuso el mapa de 1924. No es Safari en un equipo de Apple, así que falta abrirlo allí.
+
 ## Lo que no se probó
 
-Safari y Firefox, teléfonos físicos, lector de pantalla y una red móvil real.
+Firefox, teléfonos físicos, lector de pantalla y una red móvil real.

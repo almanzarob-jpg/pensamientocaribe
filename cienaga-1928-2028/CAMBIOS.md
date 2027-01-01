@@ -10,6 +10,16 @@
 - Esquemas públicos, pruebas automáticas y comprobación en GitHub Actions.
 - Manuales de fuentes, docente y de contribución estudiantil.
 
+**Afinado antes de publicar**
+
+- La imagen sigue a la vista mientras se escribe la nota.
+- La propuesta de fuentes se reparte en cuatro partes y cuenta lo escrito.
+- Los hilos sin fechas se reúnen en una línea. En el teléfono, la cronología se abre en la fecha escogida.
+- El glosario de la evidencia se lee a dos columnas y el cruce usa tonos según la cantidad.
+- La portada muestra cinco puertas en una sola franja.
+- La red propone por dónde empezar.
+- Se corrigió un error al cambiar la segunda imagen mientras las dos se movían juntas.
+
 **Corregido de la 3.1.0**
 
 - Nombres accesibles del cruce de temas, las cifras y el botón «1:1» del atlas.
